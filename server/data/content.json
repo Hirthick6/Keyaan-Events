@@ -1,0 +1,519 @@
+{
+  "studio": {
+    "name": "Josh Photography",
+    "tagline": "Timeless Stories Worth Remembering — Masterfully Preserved",
+    "description": "Fine-art documentary storytelling preserving authentic raw emotion and sacred heirlooms across the United Kingdom and Europe.",
+    "location": "KG House – Northampton, United Kingdom",
+    "address": "Unit H5/J, KG House, Northampton, Northamptonshire, NN5 7QS, United Kingdom",
+    "email": "joshyjose282@gmail.com",
+    "phone": "+44 7988 827057",
+    "whatsapp": "+44 7988 827057",
+    "openingHours": "Monday – Saturday: 9:00 AM – 6:00 PM | Sunday: By Private Appointment",
+    "announcement": {
+      "badge": "04 — COMING SOON",
+      "title": "Our New Studio Space",
+      "description": "We are delighted to announce that we are preparing to open our dedicated photography studio space next month!",
+      "disclaimer": "Studio Preview Notice: The imagery below represents an illustrative visual concept of our upcoming studio facilities, specialized lighting configurations, and consultation spaces. Actual studio premises photographs will be released upon our grand opening next month. Consultations and commissions are currently available on-location and by private appointment.",
+      "ctaText": "Join Studio Opening Guestlist",
+      "ctaLink": "/contact",
+      "published": true
+    },
+    "previewImages": [
+      {
+        "id": "studio-lighting-suite",
+        "title": "Professional Studio Lighting & Modifiers",
+        "subtitle": "Studio Concept · Opening Next Month",
+        "desc": "Equipped with multi-point Godox studio strobes, parabolic umbrellas, octaboxes, and precision diffusers for immaculate light control.",
+        "src": "/uploads/content-1793406213026-ca928376.jpg",
+        "alt": "Professional studio strobe lights, umbrellas, and softbox modifier equipment",
+        "order": 1,
+        "published": true
+      },
+      {
+        "id": "studio-consultation",
+        "title": "Client Consultation & Lounge",
+        "subtitle": "Welcoming Meeting Space",
+        "desc": "A calm, comfortable meeting space to review heirloom album swatches, screen cinema films, and plan your photoshoot in total relaxation.",
+        "src": "/uploads/content-1793406088823-944cc708.jpg",
+        "alt": "Welcoming client consultation lounge with cozy sofa, green plant, and modern decor",
+        "order": 2,
+        "published": true
+      },
+      {
+        "id": "studio-portrait-stage",
+        "title": "Dedicated Portrait & Editorial Stage",
+        "subtitle": "Sculptural Light Setup",
+        "desc": "Large parabolic softboxes, continuous overhead grid illumination, and seamless backdrops configured for flattering skin tones.",
+        "src": "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=1000&q=80",
+        "alt": "Dedicated studio portrait lighting area with overhead grid and softboxes",
+        "order": 3,
+        "published": true
+      }
+    ],
+    "facilities": [
+      "Natural light shooting bay with high ceilings",
+      "Parabolic portrait lighting suite",
+      "Client consultation and album design lounge",
+      "High-speed color-calibrated tethering station"
+    ],
+    "equipment": [
+      "Dual-card full-frame cinema bodies",
+      "High-speed prime lenses (35mm, 50mm, 85mm f/1.2)",
+      "Color-calibrated proofing monitors",
+      "Silent electronic shutter optics for church ceremonies"
+    ],
+    "social": {
+      "instagram": {
+        "url": "https://instagram.com/joshphotography.uk",
+        "name": "Instagram",
+        "enabled": true
+      },
+      "facebook": {
+        "url": "https://facebook.com/joshphotography.uk",
+        "name": "Facebook",
+        "enabled": true
+      },
+      "whatsapp": {
+        "url": "https://wa.me/447988827057",
+        "name": "WhatsApp",
+        "enabled": true
+      }
+    },
+    "settings": {
+      "siteName": "Josh Photography",
+      "tagline": "Luxury Wedding & Celebration Photography",
+      "logo": "/logo.png",
+      "logoBlack": "/logo-black.png",
+      "ctaButtonText": "Check Availability",
+      "ctaButtonLink": "/check-availability",
+      "copyrightText": "© 2026 Josh Photography. All rights reserved.",
+      "footerDescription": "Josh Photography is an editorial wedding, celebration, and family photography studio serving London and the United Kingdom. We preserve the emotions, the laughter, and the quiet moments that make your celebrations unforgettable.",
+      "seoDefaultTitle": "Josh Photography | Luxury Wedding & Celebration Photography",
+      "seoDescription": "Josh Photography — Elegant, warm, and cinematic wedding and celebration photography in the United Kingdom."
+    }
+  },
+  "about": {
+    "heroBadge": "BEHIND THE LENS · JOSH PHOTOGRAPHY",
+    "heroTitle": "Preserving the Moments That Make Us Human",
+    "heroDescription": "We believe that photography is an art of quiet observation. It is about being present in the sacred, the joyful, and the tender moments that define a lifetime.",
+    "storyBadge": "01 — OUR STORY",
+    "storyTitle": "Capturing What Cannot Be Replaced",
+    "storyParagraph1": "Josh Photography was founded with a singular conviction: that life’s most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, the tear on a father’s cheek, and the warmth of hands held over decades.",
+    "storyParagraph2": "We believe that great photography is not about perfection or artificial performance; it is about presence. We observe with quiet reverence and gentle direction, giving couples and families the freedom to be wholly themselves while we capture heirloom imagery they will treasure for a lifetime.",
+    "storyImage": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=900&q=80",
+    "storyQuote": "Every unspoken breath, preserved forever.",
+    "stats": [
+      {
+        "value": "250+",
+        "label": "Weddings Captured"
+      },
+      {
+        "value": "250+",
+        "label": "Happy Families"
+      },
+      {
+        "value": "200+",
+        "label": "Celebrations Covered"
+      },
+      {
+        "value": "20+",
+        "label": "Features & Awards"
+      }
+    ],
+    "photographerBadge": "02 — MEET THE PHOTOGRAPHER",
+    "photographerHeadline": "Editorial Mastery & Quiet Presence",
+    "photographerName": "Josh",
+    "photographerRole": "Lead Photographer & Founder",
+    "photographerImage": "/Fonder.jpeg",
+    "photographerBio1": "Hello, I am Josh. As a photographer, my goal is simple: to document your most meaningful milestones so faithfully that every time you revisit your photographs, you are instantly transported back to how the moment truly felt.",
+    "photographerBio2": "My approach combines quiet photojournalism with refined, editorial portraiture. Whether documenting a sacred church ceremony in the English countryside, a historic countryside manor celebration, or a joyful family garden gathering, I bring patience, warmth, and keen observation to every commission.",
+    "photographerQuote": "I don't just photograph what things look like — I photograph what they feel like. Your family's unique laughter, sacred vows, and candid joys deserve to be captured with dignity and timeless care.",
+    "pillars": [
+      {
+        "title": "Emotional Authenticity",
+        "desc": "We never force artificial poses or stiff smiles. The truest beauty lives in honest tears, spontaneous laughter, and quiet glances between loved ones."
+      },
+      {
+        "title": "Unobtrusive Documentary Approach",
+        "desc": "We blend seamlessly into your wedding or family celebration, capturing the natural rhythm of your day without interrupting sacred rituals."
+      },
+      {
+        "title": "Timeless Warmth & Elegant Composition",
+        "desc": "Every image is individually color-graded with rich, organic tones that honor true skin tones and fabric textures without fading trends."
+      },
+      {
+        "title": "Archival Heirloom Longevity",
+        "desc": "We design our photographs and handcrafted albums to outlive generations. Fifty years from now, your family will look at these frames with awe."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How far in advance should we inquire for dates?",
+        "a": "We recommend inquiring 6 to 12 months in advance for peak UK wedding dates and weekend celebrations. For newborn, family, and birthday sessions, 3 to 6 weeks notice is ideal."
+      },
+      {
+        "q": "Which areas do you cover for commissions?",
+        "a": "We regularly photograph weddings and celebrations across regional venues, private countryside estates, and select destination commissions."
+      },
+      {
+        "q": "When will our photography gallery be delivered?",
+        "a": "You will receive a curated preview of 25–30 hand-graded highlight frames within 48 to 72 hours of your celebration. Your full, high-resolution digital gallery is delivered within 3 to 4 weeks."
+      },
+      {
+        "q": "Can we visit your studio for an in-person consultation?",
+        "a": "Our new dedicated studio premises will be officially opening next month! In the meantime, we are delighted to meet with couples and families virtually or by private appointment to review portfolio collections and discuss your plans."
+      }
+    ]
+  },
+  "heroSlides": [
+    {
+      "id": 1,
+      "shortName": "Weddings",
+      "category": "Wedding Photography",
+      "badge": "01 / 12 — SACRED VOWS",
+      "image": "/images/hero-church-wedding.jpg",
+      "title": "Stories Worth Remembering",
+      "subtitle": "Capturing Sacred Vows, Pure Emotion & Timeless Elegance",
+      "alt": "Traditional British church wedding ceremony with bride and groom at the altar",
+      "explorePath": "/weddings",
+      "exploreText": "Explore Weddings",
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": 2,
+      "shortName": "Birthdays",
+      "category": "Birthday Celebrations",
+      "badge": "02 / 12 — JOYFUL MILESTONES",
+      "image": "/images/birthday_01.png",
+      "title": "Every Celebration Deserves Art",
+      "subtitle": "From Milestone First Birthdays to Grand Family Jubilees",
+      "alt": "Joyful birthday celebration with colorful balloons, glowing sparkler candles and celebratory party decor",
+      "explorePath": "/birthday-photography",
+      "exploreText": "Explore Birthdays",
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": 3,
+      "shortName": "Maternity",
+      "category": "Maternity Photography",
+      "badge": "03 / 12 — THE MIRACLE OF LIFE",
+      "image": "/images/maternity-editorial-portrait.jpg",
+      "title": "Elegance & Expecting Wonder",
+      "subtitle": "Poetic Fine-Art Portraits Celebrating the Sacred Anticipation of New Life",
+      "alt": "Expectant mother in flowing couture gown holding baby bump at sunset meadow",
+      "explorePath": "/maternity",
+      "exploreText": "Explore Maternity",
+      "order": 3,
+      "published": true
+    },
+    {
+      "id": 10,
+      "shortName": "Father's Day",
+      "category": "Father's Day Photography",
+      "badge": "10 / 12 — PILLARS OF OUR LIVES",
+      "image": "/uploads/content-1793397346503-12c1d508.jpg",
+      "title": "Strength, Guidance & Warmth",
+      "subtitle": "Capturing Camaraderie, Quiet Pride & Lifelong Bonds",
+      "alt": "Proud father with children sharing joyful candid moments outdoors",
+      "explorePath": "/fathers-day",
+      "exploreText": "Explore Father's Day",
+      "order": 10,
+      "published": true
+    },
+    {
+      "id": 4,
+      "shortName": "Family",
+      "category": "Family Photography",
+      "badge": "04 / 12 — GENERATIONS UNITED",
+      "image": "/images/family-photography-img-5.jpg",
+      "title": "Timeless Family Legacies",
+      "subtitle": "Natural Lifestyle Portraits & Heirlooms That Outlive Generations",
+      "alt": "Grand estate multi-generational family legacy portrait standing together under ancient trees",
+      "explorePath": "/family",
+      "exploreText": "Explore Family",
+      "order": 4,
+      "published": true
+    },
+    {
+      "id": 5,
+      "shortName": "Anniversaries",
+      "category": "Anniversary Photography",
+      "badge": "05 / 12 — ENDURING DEVOTION",
+      "image": "/images/Anniversary-img-2.jpg",
+      "title": "Honoring Years of Love",
+      "subtitle": "Enduring Companionship, Golden Vow Renewals & A Blossoming Legacy",
+      "alt": "Affectionate couple smiling together in open countryside meadow during golden hour vow renewal",
+      "explorePath": "/anniversary",
+      "exploreText": "Explore Anniversaries",
+      "order": 5,
+      "published": true
+    },
+    {
+      "id": 6,
+      "shortName": "Engagement",
+      "category": "Engagement Photography",
+      "badge": "06 / 12 — THE SACRED PROMISE",
+      "image": "/images/engagement-img-1.jpg",
+      "title": "Romantic Vows & The Proposal",
+      "subtitle": "Preserving the Heartbeat of the Question & The Radiance of the Answer",
+      "alt": "Romantic surprise proposal on bended knee with candlelit rooftop terrace setting",
+      "explorePath": "/engagement",
+      "exploreText": "Explore Engagement",
+      "order": 6,
+      "published": true
+    },
+    {
+      "id": 7,
+      "shortName": "Baby & Newborn",
+      "category": "Baby & Newborn Photography",
+      "badge": "07 / 12 — GENTLE BEGINNINGS",
+      "image": "/images/baby-family-img-3.jpg",
+      "title": "Tiny Fingers & Soft Wonder",
+      "subtitle": "Unhurried Sessions Preserving the Delicate Innocence of First Days",
+      "alt": "Parents joyfully holding baby up in blooming spring garden",
+      "explorePath": "/baby-family",
+      "exploreText": "Explore Newborns",
+      "order": 7,
+      "published": true
+    },
+    {
+      "id": 8,
+      "shortName": "Festivals",
+      "category": "Festival & Cultural Celebrations",
+      "badge": "08 / 12 — BRITISH HERITAGE & SEASONS",
+      "image": "/images/christmas-festival.jpg",
+      "title": "Festivals & Seasonal Magic",
+      "subtitle": "Illuminated Christmas Markets, Twilight Glowing Lanterns & Joy",
+      "alt": "Traditional British Christmas market illuminated by warm golden lights",
+      "explorePath": "/festivals",
+      "exploreText": "Explore Festivals",
+      "order": 8,
+      "published": true
+    },
+    {
+      "id": 9,
+      "shortName": "Mother's Day",
+      "category": "Mother's Day Photography",
+      "badge": "09 / 12 — HEART OF THE HOME",
+      "image": "/images/mothersday-img-2.jpg",
+      "title": "Celebrating Unconditional Love",
+      "subtitle": "Tender Multi-Generational Portraits Honoring Mothers & Grandmothers",
+      "alt": "Loving mother with children enjoying tender moments together in soft sunlight",
+      "explorePath": "/mothers-day",
+      "exploreText": "Explore Mother's Day",
+      "order": 9,
+      "published": true
+    },
+    {
+      "id": 11,
+      "shortName": "Corporate",
+      "category": "Corporate Event Photography",
+      "badge": "11 / 12 — PRESTIGE & EXCELLENCE",
+      "image": "/images/corporate-img-2.jpg",
+      "title": "Elevating Brand Excellence",
+      "subtitle": "High-Impact Visual Storytelling for Conferences, Galas & Summits",
+      "alt": "Polished corporate gala event and conference session with attendees",
+      "explorePath": "/corporate-events",
+      "exploreText": "Explore Corporate",
+      "order": 11,
+      "published": true
+    },
+    {
+      "id": 12,
+      "shortName": "Graduations",
+      "category": "Graduation Photography",
+      "badge": "12 / 12 — ACADEMIC TRIUMPH",
+      "image": "/images/grad_photo.jpg",
+      "title": "The Pinnacle of Achievement",
+      "subtitle": "Honoring Milestone Degrees, Historic Regalia & Hard-Earned Pride",
+      "alt": "Proud university graduate holding diploma scroll in historic campus regalia",
+      "explorePath": "/graduations",
+      "exploreText": "Explore Graduations",
+      "order": 12,
+      "published": true
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "num": "01",
+      "title": "Wedding Photography",
+      "quote": "Every ritual, every glance, every unrepeatable emotion.",
+      "desc": "Full-day documentary coverage of sacred wedding celebrations. From historic British church ceremonies and cathedral aisles to countryside manor receptions, intimate couple portraits, and authentic family tears of joy.",
+      "image": "/images/hero-church-wedding.jpg",
+      "alt": "Traditional British church wedding ceremony with floral arch at altar",
+      "path": "/weddings",
+      "ctaText": "EXPLORE WEDDING STORIES",
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": 2,
+      "num": "02",
+      "title": "Birthday Celebrations",
+      "quote": "Every birthday has a story — far beyond the cake cutting.",
+      "desc": "From milestone first birthdays to energetic themed parties, we document the anticipation, bespoke stage decor, joyous games, family embraces, and the quiet moments in between.",
+      "image": "/images/birthday_01.png",
+      "alt": "Joyful birthday celebration with children, glowing candles, balloons, and cake",
+      "path": "/birthday-photography",
+      "ctaText": "EXPLORE BIRTHDAY STORIES",
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": 3,
+      "num": "03",
+      "title": "Maternity Photography",
+      "quote": "Carrying life, radiating grace, embracing tomorrow.",
+      "desc": "Gentle, empowering fine-art maternity sessions celebrating the profound beauty of motherhood. Conducted either on-location in tranquil natural light or in private comfort.",
+      "image": "/images/maternity-editorial-portrait.jpg",
+      "alt": "Serene expectant mother in flowing ivory gown bathed in warm afternoon sunlight",
+      "path": "/maternity",
+      "ctaText": "EXPLORE MATERNITY STORIES",
+      "order": 3,
+      "published": true
+    },
+    {
+      "id": 4,
+      "num": "04",
+      "title": "Family & Heirloom Portraits",
+      "quote": "A legacy of connection, preserved across generations.",
+      "desc": "Thoughtful, unscripted family portraiture capturing genuine interaction, warm laughter, and the distinctive personalities of children and parents alike.",
+      "image": "/images/family-photography-img-5.jpg",
+      "alt": "Happy family embracing outdoors in gentle natural lighting",
+      "path": "/family",
+      "ctaText": "EXPLORE FAMILY STORIES",
+      "order": 4,
+      "published": true
+    },
+    {
+      "id": 5,
+      "num": "05",
+      "title": "Anniversary Photography",
+      "quote": "Honoring years of love, enduring devotion, and a blossoming legacy.",
+      "desc": "From intimate first-year milestones to Silver (25th) and Golden (50th) Jubilees, we document enduring companionship, private vow renewals, and the timeless beauty of love that deepens over time.",
+      "image": "/images/Anniversary-img-2.jpg",
+      "alt": "Affectionate couple smiling together in open countryside meadow during golden hour vow renewal",
+      "path": "/anniversary",
+      "ctaText": "EXPLORE ANNIVERSARY STORIES",
+      "order": 5,
+      "published": true
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Eleanor & James",
+      "event": "Church Wedding",
+      "location": "Church & Countryside Manor",
+      "rating": 5,
+      "review": "Josh documented our church ceremony and manor reception with such breathtaking sensitivity. Looking through the gallery feels like reliving every vow, every tear, and every burst of laughter with our family.",
+      "image": "/images/church-wedding-ceremony.jpg",
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": 2,
+      "name": "Eleanor & Oliver",
+      "event": "Church Wedding & Countryside Reception",
+      "location": "Cathedral & Country Estate",
+      "rating": 5,
+      "review": "Finding a photographer who understands both fine-art aesthetics and the quiet reverence of a traditional church ceremony was essential. Josh and his team captured every holy moment and candid glance flawlessly.",
+      "image": "/images/church-wedding-ceremony.jpg",
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": 3,
+      "name": "Charlotte & Family",
+      "event": "First Birthday & Cake Smash",
+      "location": "First Milestone Celebration",
+      "rating": 5,
+      "review": "They captured our son’s first birthday with such patience. Not just the cake cutting, but the grandparents laughing, cousins playing on the lawn, and the little expressions we never want to forget.",
+      "image": "/images/birthday_01.png",
+      "order": 3,
+      "published": true
+    },
+    {
+      "id": 4,
+      "name": "David & Margaret",
+      "event": "30th Pearl Anniversary",
+      "location": "Anniversary Gathering",
+      "rating": 5,
+      "review": "Our children organized a surprise anniversary lunch and booked Josh to photograph it. The multi-generational family portraits and candid moments now hold pride of place in our home.",
+      "image": "/images/Anniversary-img-2.jpg",
+      "order": 4,
+      "published": true
+    },
+    {
+      "id": 5,
+      "name": "Harrison & Victoria",
+      "event": "Countryside Manor Wedding",
+      "location": "Cotswolds Estate, UK",
+      "rating": 5,
+      "review": "From our morning preparations to the candlelight sparkler exit, Josh captured every fleeting glance and emotion with sheer editorial mastery. The gallery brought our entire family to tears.",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
+      "order": 5,
+      "published": true
+    },
+    {
+      "id": 6,
+      "name": "Sophie & Alexander",
+      "event": "Secret Proposal & Golden Hour Engagement",
+      "location": "Surrey Hills Estate, UK",
+      "rating": 5,
+      "review": "Josh helped coordinate the surprise proposal timing and secret vantage point flawlessly. The raw emotion captured in the golden hour light is beyond anything we imagined. Truly unforgettable artistry.",
+      "image": "/images/engagement-img-1.jpg",
+      "order": 6,
+      "published": true
+    }
+  ],
+  "collaborators": [],
+  "social": {
+    "instagram": "https://www.instagram.com/josh.photography87/",
+    "facebook": "",
+    "whatsapp": {
+      "url": "https://wa.me/447988827057",
+      "name": "WhatsApp",
+      "enabled": true
+    }
+  },
+  "settings": {
+    "siteName": "Josh Photography",
+    "tagline": "Luxury Wedding & Celebration Photography",
+    "logo": "/logo.png",
+    "logoBlack": "/logo-black.png",
+    "ctaButtonText": "Check Availability",
+    "ctaButtonLink": "/check-availability",
+    "copyrightText": "© 2026 Josh Photography. All rights reserved.",
+    "footerDescription": "Josh Photography is an editorial wedding, celebration, and family photography studio serving London and the United Kingdom. We preserve the emotions, the laughter, and the quiet moments that make your celebrations unforgettable.",
+    "seoDefaultTitle": "Josh Photography | Luxury Wedding & Celebration Photography",
+    "seoDescription": "Josh Photography — Elegant, warm, and cinematic wedding and celebration photography in the United Kingdom.",
+    "studioName": "Josh Photography",
+    "lightLogo": "/logo.png",
+    "bookingButtonText": "Check Availability",
+    "bookingButtonLink": "/check-availability",
+    "seoTitle": "Josh Photography | Luxury Wedding & Celebration Photography"
+  },
+  "anotherStudio": {
+    "enabled": true,
+    "studioName": "De Fab Studio",
+    "eyebrow": "OUR ANOTHER STUDIO — UNITED KINGDOM",
+    "heading": "Introducing De Fab Studio",
+    "subheading": "A New Space for Extraordinary Stories.",
+    "posterImage": "/another_studio.png",
+    "paragraphs": [
+      "We are delighted to introduce De Fab Studio, our additional photography studio in the United Kingdom, expanding our commitment to capturing life's most meaningful moments with creativity, artistry, and professionalism.",
+      "From beautiful weddings and engagement sessions to birthdays, anniversaries, maternity shoots, newborn portraits, and family celebrations, we create timeless photographs that preserve genuine emotions and unforgettable memories.",
+      "We also capture graduations, corporate events, professional portraits, and special occasions, including Mother's Day and Father's Day. Every session is approached with thoughtful composition, beautiful lighting, creative direction, and meticulous editing to ensure every photograph tells a meaningful story.",
+      "Whether it is an intimate family gathering or a grand celebration, our goal is to preserve the moments that matter most, creating photographs you and your loved ones will treasure for generations."
+    ],
+    "tagline": "Every Moment Has a Story. Let Us Capture Yours.",
+    "exploreButtonText": "Explore Our Studio",
+    "exploreButtonLink": "/portfolio",
+    "availabilityButtonText": "Check Availability",
+    "availabilityButtonLink": "/check-availability"
+  }
+}
