@@ -102,7 +102,7 @@ export default function About() {
     published: true,
   }
 
-  const heroBadge = about.heroBadge || 'BEHIND THE LENS · JOSH PHOTOGRAPHY'
+  const heroBadge = about.heroBadge || 'BEHIND THE LENS · Keyaan Events'
   const heroTitle = about.heroTitle || 'Preserving the Moments That Make Us Human'
   const heroDescription = about.heroDescription || 'Dedicated to chronicling weddings, milestone celebrations, and family connections with timeless artistry.'
 

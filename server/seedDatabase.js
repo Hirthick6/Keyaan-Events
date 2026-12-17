@@ -46,7 +46,7 @@ fs.writeFileSync(
 // 2. Content
 const contentData = {
   studio: {
-    name: 'Josh Photography',
+    name: 'Keyaan Events',
     tagline: 'Stories Worth Remembering',
     description:
       'Crafting visual stories that transcend time. Every frame, a masterpiece.',
@@ -124,14 +124,14 @@ const contentData = {
     ],
   },
   about: {
-    heroBadge: 'BEHIND THE LENS · JOSH PHOTOGRAPHY',
+    heroBadge: 'BEHIND THE LENS · Keyaan Events',
     heroTitle: 'Preserving the Moments That Make Us Human',
     heroDescription:
       'We believe that photography is an art of quiet observation. It is about being present in the sacred, the joyful, and the tender moments that define a lifetime.',
     storyBadge: '01 — OUR STORY',
     storyTitle: 'Capturing What Cannot Be Replaced',
     storyParagraph1:
-      'Josh Photography was founded with a singular conviction: that life’s most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, the tear on a father’s cheek, and the warmth of hands held over decades.',
+      'Keyaan Events was founded with a singular conviction: that life’s most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, the tear on a father’s cheek, and the warmth of hands held over decades.',
     storyParagraph2:
       'We believe that great photography is not about perfection or artificial performance; it is about presence. We observe with quiet reverence and gentle direction, giving couples and families the freedom to be wholly themselves while we capture heirloom imagery they will treasure for a lifetime.',
     storyImage:
@@ -402,19 +402,19 @@ const contentData = {
     },
   },
   settings: {
-    siteName: 'Josh Photography',
+    siteName: 'Keyaan Events',
     tagline: 'Luxury Wedding & Celebration Photography',
     logo: '/logo.png',
     logoBlack: '/logo-black.png',
     ctaButtonText: 'Check Availability',
     ctaButtonLink: '/check-availability',
-    copyrightText: '© 2026 Josh Photography. All rights reserved.',
+    copyrightText: '© 2026 Keyaan Events. All rights reserved.',
     footerDescription:
-      'Josh Photography is an editorial wedding, celebration, and family photography studio serving London and the United Kingdom. We preserve the emotions, the laughter, and the quiet moments that make your celebrations unforgettable.',
+      'Keyaan Events is an editorial wedding, celebration, and family photography studio serving London and the United Kingdom. We preserve the emotions, the laughter, and the quiet moments that make your celebrations unforgettable.',
     seoDefaultTitle:
-      'Josh Photography | Luxury Wedding & Celebration Photography',
+      'Keyaan Events | Luxury Wedding & Celebration Photography',
     seoDescription:
-      'Josh Photography — Elegant, warm, and cinematic wedding and celebration photography in the United Kingdom.',
+      'Keyaan Events — Elegant, warm, and cinematic wedding and celebration photography in the United Kingdom.',
   },
 }
 
@@ -427,7 +427,7 @@ fs.writeFileSync(
 const initialActivity = [
   {
     id: 'act-1',
-    action: 'System initialized: Dynamic Josh Photography CMS',
+    action: 'System initialized: Dynamic Keyaan Events CMS',
     user: 'Admin',
     timestamp: new Date().toISOString(),
   },

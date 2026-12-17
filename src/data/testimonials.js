@@ -1,5 +1,5 @@
 // ============================================================
-// TESTIMONIALS DATA — JOSH PHOTOGRAPHY
+// TESTIMONIALS DATA — Keyaan Events
 // Client feedback & reviews
 // ============================================================
 

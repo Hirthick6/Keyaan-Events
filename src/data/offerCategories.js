@@ -1,5 +1,5 @@
 // ============================================================
-// OFFER CATEGORIES & DEFAULT HERO IMAGES — JOSH PHOTOGRAPHY
+// OFFER CATEGORIES & DEFAULT HERO IMAGES — Keyaan Events
 // All 12 primary photography categories + 5 additional shoot types
 // ============================================================
 

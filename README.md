@@ -1,8 +1,8 @@
-# Fused Lens Studio - Photography Portfolio Website
+# Keyaan Events - Photography Portfolio Website
 
 A high-performance, minimalist photography studio website with premium Apple-style design, built using React, Framer Motion, and GSAP. Features a complete admin panel for content management.
 
-![Fused Lens Studio](https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1200&q=80)
+![Keyaan Events](https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1200&q=80)
 
 ## ✨ Features
 
@@ -174,4 +174,4 @@ MIT License - feel free to use for personal or commercial projects.
 
 ---
 
-**Fused Lens Studio** - *Timeless Memories*
+**Keyaan Events** - *Timeless Memories*

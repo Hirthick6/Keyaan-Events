@@ -194,7 +194,7 @@ function resolveContext(history = []) {
     const about = kb.about
     const studioPhone = studio.phone || '+44 7988 827057'
     const studioWhatsapp = studio.whatsapp || '+44 7988 827057'
-    const studioEmail = studio.email || 'joshyjose282@gmail.com'
+    const studioEmail = studio.email || 'Keyaan Eventsjose282@gmail.com'
     const studioAddress =
       studio.address || 'Unit H5/J, KG House, Northampton, Northamptonshire, NN5 7QS, United Kingdom'
 
@@ -241,14 +241,14 @@ function resolveContext(history = []) {
       ]) || norm === 'booking'
     ) {
       return {
-        reply: `### How to Book with Josh Photography 📅\n\nBooking your celebration is clear and straightforward:\n\n1. **Check Dates / Inquire:** Visit our [Check Availability](/check-availability) page or submit your details on our [Contact page](/contact).\n2. **Consultation:** We’ll arrange an unhurried consultation (video call, phone, or in person) to review your itinerary and aesthetic preferences.\n3. **Reservation:** To officially secure your date on our calendar, a service agreement and date retainer are completed.\n\n**Advance Booking Guidelines:**\n- **Weddings & Peak Weekend Dates:** We recommend inquiring **6 to 12 months in advance** as peak British summer and autumn dates fill quickly.\n- **Birthdays, Newborns, Family & Commercial Sessions:** **3 to 6 weeks notice** is ideal.\n\n*Please note: Calendar dates are only officially reserved once your consultation is held and the retainer is received.*`,
+        reply: `### How to Book with Keyaan Events 📅\n\nBooking your celebration is clear and straightforward:\n\n1. **Check Dates / Inquire:** Visit our [Check Availability](/check-availability) page or submit your details on our [Contact page](/contact).\n2. **Consultation:** We’ll arrange an unhurried consultation (video call, phone, or in person) to review your itinerary and aesthetic preferences.\n3. **Reservation:** To officially secure your date on our calendar, a service agreement and date retainer are completed.\n\n**Advance Booking Guidelines:**\n- **Weddings & Peak Weekend Dates:** We recommend inquiring **6 to 12 months in advance** as peak British summer and autumn dates fill quickly.\n- **Birthdays, Newborns, Family & Commercial Sessions:** **3 to 6 weeks notice** is ideal.\n\n*Please note: Calendar dates are only officially reserved once your consultation is held and the retainer is received.*`,
         suggestions: ['Check Date Availability', 'WhatsApp Josh Directly', 'Special Offers'],
         actions: [
           { label: 'Check Availability Now', url: '/check-availability', type: 'internal' },
           { label: 'Submit Contact Form', url: '/contact', type: 'internal' },
           {
             label: 'Chat on WhatsApp',
-            url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Josh Photography! I would like to check availability for my celebration date.')}`,
+            url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Keyaan Events! I would like to check availability for my celebration date.')}`,
             type: 'external',
           },
         ],
@@ -427,7 +427,7 @@ function resolveContext(history = []) {
       ])
     ) {
       return {
-        reply: `### RAW & Unedited Files Policy 🎨\n\n- 🖼️ **Our Fine-Art Quality Standard:** We do not deliver RAW or unedited digital files.\n- 📖 **The Creative Process:** Just as a master chef presents a finished culinary creation rather than raw ingredients, RAW camera files are unfinished, flat digital negatives designed solely for professional editing software.\n- ✨ **What You Receive:** Every photograph delivered by Josh Photography is hand-selected and individually artistically graded—with exposure balance, shadow depth, color harmony, and fine retouching applied.\n- 💾 **Full Resolution & Print Release:** You receive all final, finished high-resolution master JPEG files with full personal printing and digital sharing rights.`,
+        reply: `### RAW & Unedited Files Policy 🎨\n\n- 🖼️ **Our Fine-Art Quality Standard:** We do not deliver RAW or unedited digital files.\n- 📖 **The Creative Process:** Just as a master chef presents a finished culinary creation rather than raw ingredients, RAW camera files are unfinished, flat digital negatives designed solely for professional editing software.\n- ✨ **What You Receive:** Every photograph delivered by Keyaan Events is hand-selected and individually artistically graded—with exposure balance, shadow depth, color harmony, and fine retouching applied.\n- 💾 **Full Resolution & Print Release:** You receive all final, finished high-resolution master JPEG files with full personal printing and digital sharing rights.`,
         suggestions: ['Photo Delivery Times', 'Client Reviews', 'Check Availability', 'Special Offers'],
         actions: [
           { label: 'Client Reviews', url: '/testimonials', type: 'internal' },
@@ -460,7 +460,7 @@ function resolveContext(history = []) {
         reply: `### Professional Equipment & Redundancy Standards 📸\n\nWe invest in world-class imaging technology to guarantee flawless reliability for your once-in-a-lifetime moments:\n\n- 📷 **Dual-Card Full-Frame Cinema & Stills Bodies:** Every shot is written in real time to two separate high-speed memory cards simultaneously, ensuring instant in-camera redundancy.\n- 🔍 **Ultra-Fast Optical Prime Lenses:** Premium f/1.2 and f/1.4 lenses that produce creamy background bokeh and capture crisp, noise-free images in dim church cathedrals and evening ballrooms.\n- 💡 **Sculptural Lighting Technology:** Wireless Godox strobes, parabolic umbrellas, and soft diffused light modifiers for flattering, natural-looking skin tones.\n- 🛡️ **100% On-Site Backup Gear:** We bring duplicate professional camera bodies, spare lenses, backup flash units, and ample battery banks to every single commission for total peace of mind.`,
         suggestions: ['Drone Photography', 'Our Photography Style', 'Where is your studio?', 'Check Availability'],
         actions: [
-          { label: 'About Josh Photography', url: '/about', type: 'internal' },
+          { label: 'About Keyaan Events', url: '/about', type: 'internal' },
           { label: 'Check Availability', url: '/check-availability', type: 'internal' },
           {
             label: 'WhatsApp Josh',
@@ -697,7 +697,7 @@ function resolveContext(history = []) {
       ).join('\n\n')
 
       return {
-        reply: `### Published Client Reviews — Josh Photography ⭐⭐⭐⭐⭐\n\nHere are genuine testimonials from families and couples we’ve had the privilege of documenting:\n\n${previewList}\n\nYou can read all verified reviews on our [Client Testimonials](/testimonials) page!`,
+        reply: `### Published Client Reviews — Keyaan Events ⭐⭐⭐⭐⭐\n\nHere are genuine testimonials from families and couples we’ve had the privilege of documenting:\n\n${previewList}\n\nYou can read all verified reviews on our [Client Testimonials](/testimonials) page!`,
         suggestions: ['Wedding Reviews', 'Birthday Reviews', 'Special Offers', 'Check Availability'],
         actions: [
           { label: 'Read All Reviews', url: '/testimonials', type: 'internal' },
@@ -735,14 +735,14 @@ function resolveContext(history = []) {
         }
 
         return {
-          reply: `### Official Photography Collections & Transparent Pricing 💰\n\n${focusNote}At **Josh Photography**, our transparent starting prices are:\n\n1. **Essential Collection — Starting From £495**\n   - Up to 4 hours of continuous photographic coverage\n   - 1 professional photographer\n   - 200+ hand-edited high-resolution photographs\n   - Private online viewing & download gallery with full print release\n   - Fine-art color grading and individual retouching\n   - *Best for:* Intimate celebrations, first birthdays, civil ceremonies, maternity and newborn portraits.\n\n2. **Premium Collection — Starting From £1,150 (Our Most Popular Choice)**\n   - Up to 8 hours of complete coverage\n   - 2 professional photographers (multi-angle perspectives simultaneously)\n   - 500+ hand-edited high-resolution master photographs\n   - Pre-event consultation & timeline planning\n   - Curated highlight slideshow set to music\n   - Handcrafted 30-page premium photo album\n   - *Best for:* Full-day weddings, grand milestone jubilees, and full-scale celebrations.\n\n3. **Signature Collection — Request Pricing (Custom Luxury Commission)**\n   - Full-day unlimited coverage (12+ hours)\n   - 2 photographers + 1 dedicated cinematic videographer\n   - 800+ artistically edited photographs + 4K cinematic highlight film (5–8 min)\n   - Drone aerial coverage + 50-page signature heirloom album + 2 parent albums\n\n**Optional Add-ons:** Additional hours, extra photographer, aerial drone, same-day edit preview, album upgrades, fine-art canvas prints.`,
+          reply: `### Official Photography Collections & Transparent Pricing 💰\n\n${focusNote}At **Keyaan Events**, our transparent starting prices are:\n\n1. **Essential Collection — Starting From £495**\n   - Up to 4 hours of continuous photographic coverage\n   - 1 professional photographer\n   - 200+ hand-edited high-resolution photographs\n   - Private online viewing & download gallery with full print release\n   - Fine-art color grading and individual retouching\n   - *Best for:* Intimate celebrations, first birthdays, civil ceremonies, maternity and newborn portraits.\n\n2. **Premium Collection — Starting From £1,150 (Our Most Popular Choice)**\n   - Up to 8 hours of complete coverage\n   - 2 professional photographers (multi-angle perspectives simultaneously)\n   - 500+ hand-edited high-resolution master photographs\n   - Pre-event consultation & timeline planning\n   - Curated highlight slideshow set to music\n   - Handcrafted 30-page premium photo album\n   - *Best for:* Full-day weddings, grand milestone jubilees, and full-scale celebrations.\n\n3. **Signature Collection — Request Pricing (Custom Luxury Commission)**\n   - Full-day unlimited coverage (12+ hours)\n   - 2 photographers + 1 dedicated cinematic videographer\n   - 800+ artistically edited photographs + 4K cinematic highlight film (5–8 min)\n   - Drone aerial coverage + 50-page signature heirloom album + 2 parent albums\n\n**Optional Add-ons:** Additional hours, extra photographer, aerial drone, same-day edit preview, album upgrades, fine-art canvas prints.`,
           suggestions: ['How do I book?', 'What is the delivery timeline?', 'Do you provide photo albums?', 'Check Availability'],
           actions: [
             { label: 'Check Availability', url: '/check-availability', type: 'internal' },
             { label: 'Special Offers', url: '/special-offers', type: 'internal' },
             {
               label: 'Inquire on WhatsApp',
-              url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Josh Photography! I would like to inquire about pricing and options.')}`,
+              url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Keyaan Events! I would like to inquire about pricing and options.')}`,
               type: 'external',
             },
           ],
@@ -810,7 +810,7 @@ function resolveContext(history = []) {
                   { label: 'Check Availability', url: '/check-availability', type: 'internal' },
                   {
                     label: 'Claim via WhatsApp',
-                    url: `${baseWhatsAppUrl}?text=${encodeURIComponent(`Hello Josh Photography! I would like to inquire about the ${o.title} (${o.discountPercent}% OFF).`)}`,
+                    url: `${baseWhatsAppUrl}?text=${encodeURIComponent(`Hello Keyaan Events! I would like to inquire about the ${o.title} (${o.discountPercent}% OFF).`)}`,
                     type: 'external',
                   },
                 ],
@@ -852,7 +852,7 @@ function resolveContext(history = []) {
                   { label: 'Check Availability', url: '/check-availability', type: 'internal' },
                   {
                     label: 'Inquire via WhatsApp',
-                    url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Josh Photography! I would like to inquire about your current special offers.')}`,
+                    url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Keyaan Events! I would like to inquire about your current special offers.')}`,
                     type: 'external',
                   },
                 ],
@@ -880,7 +880,7 @@ function resolveContext(history = []) {
               .join('\n')
 
               return {
-                reply: `### ${matchedCat.name} — Josh Photography 📷\n\n**${matchedCat.headline}**\n\n${matchedCat.description}\n\n**Our Key Specialties & Features:**\n${specialtiesList}\n\n- 🖼️ **Portfolio Gallery:** Explore curated frames on our dedicated [${matchedCat.name}](${matchedCat.route}) page.\n\nWould you like to check date availability or discuss tailored celebration coverage with Josh?`,
+                reply: `### ${matchedCat.name} — Keyaan Events 📷\n\n**${matchedCat.headline}**\n\n${matchedCat.description}\n\n**Our Key Specialties & Features:**\n${specialtiesList}\n\n- 🖼️ **Portfolio Gallery:** Explore curated frames on our dedicated [${matchedCat.name}](${matchedCat.route}) page.\n\nWould you like to check date availability or discuss tailored celebration coverage with Josh?`,
                 suggestions: [`View ${matchedCat.name} Page`, 'Check Date Availability', 'Special Offers', 'Client Reviews'],
                 actions: [
                   { label: `Explore ${matchedCat.name}`, url: matchedCat.route, type: 'internal' },
@@ -890,7 +890,7 @@ function resolveContext(history = []) {
               }
             }
 
-              // 7. Founder, Lead Photographer, Experience Statistics & About Josh Photography
+              // 7. Founder, Lead Photographer, Experience Statistics & About Keyaan Events
               if (
                 hasWord(norm, [
                   'founder',
@@ -921,7 +921,7 @@ function resolveContext(history = []) {
                   reply: `### Meet Lead Photographer & Founder Josh 📷\n\n**${about.photographerName}** is the founder and lead photographer of **${studio.name}**!\n\n**Our Documented Milestones (Published Experience):**\n- 💍 **${statWeddings}** Weddings Captured\n- 👨‍👩‍👧‍👦 **${statFamilies}** Happy Families\n- 🥂 **${statCelebrations}** Celebrations Covered\n- 🏆 **${statAwards}** Industry Features & Awards\n\n**Our Professional Approach & Philosophy:**\n*“${about.photographerQuote}”*\n\n${about.photographerBio1}\n\n${about.photographerBio2}\n\n**Our Core Creative Pillars:**\n1. **Emotional Authenticity:** We never force artificial poses or stiff smiles.\n2. **Unobtrusive Documentary Approach:** We blend seamlessly into your wedding or family celebration.\n3. **Timeless Warmth & Elegant Composition:** Rich, organic tones that honor true skin tones.\n4. **Archival Heirloom Longevity:** Handcrafted albums and digital master files created to outlive generations.`,
                   suggestions: ['Special Offers & Discounts', 'Read Client Testimonials', 'Where is your studio?', 'Check Availability'],
                   actions: [
-                    { label: 'About Josh Photography', url: '/about', type: 'internal' },
+                    { label: 'About Keyaan Events', url: '/about', type: 'internal' },
                     { label: 'Client Reviews', url: '/testimonials', type: 'internal' },
                     { label: 'Check Availability', url: '/check-availability', type: 'internal' },
                   ],
@@ -962,12 +962,12 @@ function resolveContext(history = []) {
                   }
 
                   return {
-                    reply: `### Studio Information & Locations — Josh Photography 📍\n\n- 📍 **Primary Studio Address:** ${studioAddress}\n- 🏢 **Facility:** ${studio.location}\n- 🕒 **Opening Hours:** ${studio.openingHours}\n- 🗺️ **Commissions Region:** Available across Northamptonshire, Greater London, Surrey, Hertfordshire, the Cotswolds, and nationwide UK & destination events.\n\n**🏛️ Upcoming Dedicated Studio Space (Opening Next Month):**\nOur new dedicated studio premises in Northampton is opening next month, featuring 3 specialized concept areas:\n1. **Professional Studio Lighting & Modifiers:** Multi-point Godox strobes, parabolic umbrellas & softbox modifiers.\n2. **Client Consultation & Lounge:** Calm meeting space to review heirloom album swatches and screen cinematic films.\n3. **Dedicated Portrait & Editorial Stage:** Overhead lighting grid and seamless backdrops.${anotherStudioBlock}`,
+                    reply: `### Studio Information & Locations — Keyaan Events 📍\n\n- 📍 **Primary Studio Address:** ${studioAddress}\n- 🏢 **Facility:** ${studio.location}\n- 🕒 **Opening Hours:** ${studio.openingHours}\n- 🗺️ **Commissions Region:** Available across Northamptonshire, Greater London, Surrey, Hertfordshire, the Cotswolds, and nationwide UK & destination events.\n\n**🏛️ Upcoming Dedicated Studio Space (Opening Next Month):**\nOur new dedicated studio premises in Northampton is opening next month, featuring 3 specialized concept areas:\n1. **Professional Studio Lighting & Modifiers:** Multi-point Godox strobes, parabolic umbrellas & softbox modifiers.\n2. **Client Consultation & Lounge:** Calm meeting space to review heirloom album swatches and screen cinematic films.\n3. **Dedicated Portrait & Editorial Stage:** Overhead lighting grid and seamless backdrops.${anotherStudioBlock}`,
                     suggestions: ['Check Availability', 'De Fab Studio', 'Contact Us', 'WhatsApp Josh'],
                     actions: [
                       { label: 'Contact Us', url: '/contact', type: 'internal' },
                       { label: 'Check Availability', url: '/check-availability', type: 'internal' },
-                      { label: 'Chat on WhatsApp', url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Josh Photography! I would like to ask about your studio location and appointments.')}`, type: 'external' },
+                      { label: 'Chat on WhatsApp', url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Keyaan Events! I would like to ask about your studio location and appointments.')}`, type: 'external' },
                     ],
                   }
                 }
@@ -988,12 +988,12 @@ function resolveContext(history = []) {
                     ])
                   ) {
                     return {
-                      reply: `### Official Contact Information — Josh Photography 📞\n\nWe would love to hear all about your upcoming celebration!\n\n- 📞 **Phone:** [${studioPhone}](tel:${studioPhone.replace(/\s+/g, '')})\n- 💬 **WhatsApp:** [Message us on WhatsApp](${baseWhatsAppUrl}) (${studioPhone})\n- ✉️ **Email:** [${studioEmail}](mailto:${studioEmail})\n- 📍 **Studio Address:** ${studioAddress}\n- 🕒 **Hours:** ${studio.openingHours}\n\nOur team is available Monday through Saturday, with private Sunday consultations by appointment.`,
+                      reply: `### Official Contact Information — Keyaan Events 📞\n\nWe would love to hear all about your upcoming celebration!\n\n- 📞 **Phone:** [${studioPhone}](tel:${studioPhone.replace(/\s+/g, '')})\n- 💬 **WhatsApp:** [Message us on WhatsApp](${baseWhatsAppUrl}) (${studioPhone})\n- ✉️ **Email:** [${studioEmail}](mailto:${studioEmail})\n- 📍 **Studio Address:** ${studioAddress}\n- 🕒 **Hours:** ${studio.openingHours}\n\nOur team is available Monday through Saturday, with private Sunday consultations by appointment.`,
                       suggestions: ['Check Availability', 'Special Offers', 'Client Reviews'],
                       actions: [
                         {
                           label: 'Start WhatsApp Chat',
-                          url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Josh Photography! I would like to inquire about your photography services.')}`,
+                          url: `${baseWhatsAppUrl}?text=${encodeURIComponent('Hello Keyaan Events! I would like to inquire about your photography services.')}`,
                           type: 'external',
                         },
                         { label: 'Contact Page', url: '/contact', type: 'internal' },
@@ -1036,7 +1036,7 @@ function resolveContext(history = []) {
                     actions: [
                       {
                         label: 'Chat on WhatsApp',
-                        url: `${baseWhatsAppUrl}?text=${encodeURIComponent(`Hello Josh Photography! I have a question regarding: "${query}"`)}`,
+                        url: `${baseWhatsAppUrl}?text=${encodeURIComponent(`Hello Keyaan Events! I have a question regarding: "${query}"`)}`,
                         type: 'external',
                       },
                       { label: 'Contact Us', url: '/contact', type: 'internal' },

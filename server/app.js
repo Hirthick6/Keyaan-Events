@@ -36,7 +36,7 @@ app.use('/api/offers', offerRoutes)
 app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
-    message: 'Josh Photography Unified CMS API is running on port 3000',
+    message: 'Keyaan Events Unified CMS API is running on port 3000',
     version: '2.0.0',
     timestamp: new Date().toISOString(),
   })

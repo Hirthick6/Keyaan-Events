@@ -98,8 +98,8 @@ function Login({ onLogin }) {
       }
 
       const cleanUser = String(username).toLowerCase().trim()
-      const isDefaultUser = cleanUser === 'joshyjose282@gmail.com' || cleanUser === 'admin'
-      const isDefaultPass = password === 'joshyjose@studio123' || (cleanUser === 'admin' && password === 'admin123')
+      const isDefaultUser = cleanUser === 'Keyaan Eventsjose282@gmail.com' || cleanUser === 'admin'
+      const isDefaultPass = password === 'Keyaan Eventsjose@studio123' || (cleanUser === 'admin' && password === 'admin123')
 
       if (isDefaultUser && isDefaultPass) {
         const fallbackToken = 'josh-admin-token-' + Date.now()
@@ -124,9 +124,9 @@ function Login({ onLogin }) {
         animate={{ opacity: 1, y: 0 }}
       >
         <div className="admin-login__header">
-          <img src="/logo.png" alt="Josh Photography" className="admin-login__icon" />
-          <h1>Josh Photography</h1>
-          <p>Admin Content Management System - Josh Photography</p>
+          <img src="/logo.png" alt="Keyaan Events" className="admin-login__icon" />
+          <h1>Keyaan Events</h1>
+          <p>Admin Content Management System - Keyaan Events</p>
         </div>
 
         <form onSubmit={handleSubmit} className="admin-login__form">
@@ -136,7 +136,7 @@ function Login({ onLogin }) {
               type="text"
               value={username}
               onChange={(e) => setUsername(e.target.value)}
-              placeholder="joshyjose282@gmail.com"
+              placeholder="Keyaan Eventsjose282@gmail.com"
               autoComplete="username"
               required
             />
@@ -2137,7 +2137,7 @@ function PhotosEditor({ data, onSave, onDelete, saving, token, onReload, loading
       category: newPhotoData.category,
       categorySlug: newPhotoData.category,
       desc: newPhotoData.desc || '',
-      alt: newPhotoData.alt || newPhotoData.title || 'Josh Photography showcase',
+      alt: newPhotoData.alt || newPhotoData.title || 'Keyaan Events showcase',
       src: newPhotoData.src,
       image: newPhotoData.src,
       srcLarge: newPhotoData.src,
@@ -2819,7 +2819,7 @@ function SettingsEditor({ data, onSave, saving, token }) {
             <label>Website / Brand Name</label>
             <input
               type="text"
-              value={settings.siteName || settings.studioName || 'Josh Photography'}
+              value={settings.siteName || settings.studioName || 'Keyaan Events'}
               onChange={(e) => setSettings((p) => ({ ...p, siteName: e.target.value, studioName: e.target.value }))}
             />
           </div>
@@ -2864,7 +2864,7 @@ function SettingsEditor({ data, onSave, saving, token }) {
             <label>Footer Copyright Text</label>
             <input
               type="text"
-              value={settings.copyrightText || `© ${new Date().getFullYear()} Josh Photography. All rights reserved.`}
+              value={settings.copyrightText || `© ${new Date().getFullYear()} Keyaan Events. All rights reserved.`}
               onChange={(e) => setSettings((p) => ({ ...p, copyrightText: e.target.value }))}
             />
           </div>
@@ -2873,7 +2873,7 @@ function SettingsEditor({ data, onSave, saving, token }) {
             <label>SEO Meta Page Title</label>
             <input
               type="text"
-              value={settings.seoTitle || settings.seoDefaultTitle || 'Josh Photography | Timeless Luxury Wedding & Celebration Photography UK'}
+              value={settings.seoTitle || settings.seoDefaultTitle || 'Keyaan Events | Timeless Luxury Wedding & Celebration Photography UK'}
               onChange={(e) => setSettings((p) => ({ ...p, seoTitle: e.target.value, seoDefaultTitle: e.target.value }))}
             />
           </div>
@@ -4362,7 +4362,7 @@ function Dashboard({ token, onLogout }) {
     return (
       <div className="admin-loading">
         <div className="admin-loading__spinner" />
-        <p>Loading Josh Photography CMS...</p>
+        <p>Loading Keyaan Events CMS...</p>
       </div>
     )
   }
@@ -4374,8 +4374,8 @@ function Dashboard({ token, onLogout }) {
       {/* Sidebar */}
       <aside className="admin-sidebar">
         <div className="admin-sidebar__header">
-          <img src="/logo.png" alt="Josh Photography" className="admin-sidebar__icon" />
-          <span>Josh Photography</span>
+          <img src="/logo.png" alt="Keyaan Events" className="admin-sidebar__icon" />
+          <span>Keyaan Events</span>
         </div>
 
         <nav className="admin-nav">

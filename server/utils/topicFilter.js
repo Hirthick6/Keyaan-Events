@@ -1,7 +1,7 @@
 /**
- * Strict Topic Filter for Josh Photography - Hello Chatbot
+ * Strict Topic Filter for Keyaan Events - Hello Chatbot
  *
- * Ensures Hello Chatbot answers questions related to Josh Photography,
+ * Ensures Hello Chatbot answers questions related to Keyaan Events,
  * all 17 photography categories, packages, pricing, booking, availability,
  * promotional offers, client testimonials, studio information, and website services.
  */
@@ -9,7 +9,7 @@
 export const OFF_TOPIC_RESPONSE =
   "I’m Hello Chatbot, your photography assistant! I can help you with our photography services, date bookings, promotional offers, and other website-related questions. Please feel free to ask about our weddings, celebrations, commercial shoots, or studio information!"
 
-// Explicit on-topic patterns confirming photography and Josh Photography relevance
+// Explicit on-topic patterns confirming photography and Keyaan Events relevance
 const ON_TOPIC_PATTERNS = [
   // 1. Studio, Brand, Founder, Team & Studios
   /\b(josh|josh\s+photography|elena|studio|photographer|photography|photo\s*shoot|photoshoot)\b/i,
@@ -62,7 +62,7 @@ const ON_TOPIC_PATTERNS = [
 
   // 8. Contact & Communication
   /\b(contact|phone|telephone|call|whatsapp|email|address|reach|message)\b/i,
-  /\b(\+?44\s*7988\s*827057|joshyjose282@gmail\.com|hello@joshphotography\.co\.uk)\b/i,
+  /\b(\+?44\s*7988\s*827057|Keyaan Eventsjose282@gmail\.com|hello@joshphotography\.co\.uk)\b/i,
 
   // 9. General Photography Inquiries
   /\b(service|services|category|categories|options|recommend|recommendation|popular)\b/i,
@@ -114,7 +114,7 @@ const CONVERSATIONAL_PATTERNS = [
 ]
 
 /**
- * Validates whether user message is relevant to Josh Photography.
+ * Validates whether user message is relevant to Keyaan Events.
  */
 export function validateQueryTopic(text = '', history = []) {
   const query = text.trim()

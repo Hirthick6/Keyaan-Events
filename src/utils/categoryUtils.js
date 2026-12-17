@@ -1,5 +1,5 @@
 // ============================================================
-// CATEGORY UTILITIES & CANONICAL NORMALIZATION — JOSH PHOTOGRAPHY
+// CATEGORY UTILITIES & CANONICAL NORMALIZATION — Keyaan Events
 // Provides bidirectional normalization for all 17 categories
 // ============================================================
 

@@ -94,7 +94,7 @@ export default function Hero() {
             >
               <img
                 src={s.image}
-                alt={s.alt || s.title || 'Josh Photography showcase'}
+                alt={s.alt || s.title || 'Keyaan Events showcase'}
                 className="w-full h-full object-cover object-center"
                 loading="eager"
               />

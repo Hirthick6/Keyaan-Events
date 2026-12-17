@@ -51,7 +51,7 @@ export default function Navbar() {
   const darkLogo = settings.logo || "/logo.png"
   const ctaText = settings.ctaButtonText || settings.bookingButtonText || 'Check Availability'
   const ctaLink = settings.ctaButtonLink || settings.bookingButtonLink || '/check-availability' 
-  const whatsappMobileUrl = getWhatsAppUrl(studio.whatsapp || siteConfig.whatsapp, `Hello ${studioName || 'Josh Photography'}! I would like to inquire about your photography services.`)
+  const whatsappMobileUrl = getWhatsAppUrl(studio.whatsapp || siteConfig.whatsapp, `Hello ${studioName || 'Keyaan Events'}! I would like to inquire about your photography services.`)
 
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileOpen, setIsMobileOpen] = useState(false)
@@ -160,7 +160,7 @@ export default function Navbar() {
                   : 'text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]'
                   }`}
               >
-                {String(studioName || 'Josh Photography').toUpperCase()}
+                {String(studioName || 'Keyaan Events').toUpperCase()}
               </span>
             </Link>
           </div>
@@ -320,7 +320,7 @@ export default function Navbar() {
                   className="h-12 w-auto object-contain" style={{ filter: 'brightness(0)' }}
                 />
                 <span className="font-serif text-xl text-charcoal font-medium tracking-[0.08em] uppercase">
-                  {String(studioName || 'Josh Photography').toUpperCase()}
+                  {String(studioName || 'Keyaan Events').toUpperCase()}
                 </span>
               </div>
               <button

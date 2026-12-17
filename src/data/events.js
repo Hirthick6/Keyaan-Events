@@ -1,5 +1,5 @@
 // ============================================================
-// EVENT CATEGORIES DATA — JOSH PHOTOGRAPHY (UK)
+// EVENT CATEGORIES DATA — Keyaan Events (UK)
 // ============================================================
 
 export const eventCategories = [

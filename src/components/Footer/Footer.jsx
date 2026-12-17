@@ -51,7 +51,7 @@ export default function Footer() {
                   className="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
                 />
                 <h3 className="font-serif text-2xl font-light text-ivory tracking-[0.08em] uppercase">
-                  {String(studioName || 'Josh Photography').toUpperCase()}
+                  {String(studioName || 'Keyaan Events').toUpperCase()}
                 </h3>
               </Link>
               <p className="text-body-sm text-ivory/50 leading-relaxed mb-6">

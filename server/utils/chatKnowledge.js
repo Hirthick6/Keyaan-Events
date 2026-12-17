@@ -9,7 +9,7 @@ const contentPath = join(__dirname, '../data/content.json')
 const photosPath = join(__dirname, '../data/photos.json')
 const offersPath = join(__dirname, '../data/offers.json')
 
-// Official Packages and Pricing for Josh Photography
+// Official Packages and Pricing for Keyaan Events
 export const OFFICIAL_PACKAGES = [
   {
     id: 'essential',
@@ -470,7 +470,7 @@ export function getLiveOffers() {
 }
 
 /**
- * Compiles a rich, live, unified knowledge snapshot of Josh Photography.
+ * Compiles a rich, live, unified knowledge snapshot of Keyaan Events.
  * Automatically reflects every Admin Panel save without any cache staleness.
  */
 export function getKnowledgeBase() {
@@ -498,7 +498,7 @@ export function getKnowledgeBase() {
 
   return {
     studio: {
-      name: studio.name || 'Josh Photography',
+      name: studio.name || 'Keyaan Events',
       tagline: studio.tagline || 'Timeless Stories Worth Remembering — Masterfully Preserved',
       description:
         studio.description ||
@@ -510,7 +510,7 @@ export function getKnowledgeBase() {
       phone: studioPhone,
       whatsapp: studioWhatsapp,
       whatsappUrl,
-      email: studio.email || 'joshyjose282@gmail.com',
+      email: studio.email || 'Keyaan Eventsjose282@gmail.com',
       openingHours:
         studio.openingHours ||
         'Monday – Saturday: 9:00 AM – 6:00 PM | Sunday: By Private Appointment',
@@ -553,10 +553,10 @@ export function getKnowledgeBase() {
         ],
     },
         about: {
-          heroBadge: about.heroBadge || 'BEHIND THE LENS · JOSH PHOTOGRAPHY',
+          heroBadge: about.heroBadge || 'BEHIND THE LENS · Keyaan Events',
           heroTitle: about.heroTitle || 'Preserving the Moments That Make Us Human',
           heroDescription: about.heroDescription || 'Dedicated to chronicling weddings, milestone celebrations, and family connections with timeless artistry.',
-          storyParagraph1: about.storyParagraph1 || 'Josh Photography was founded with a singular conviction: that life’s most precious feelings should never fade with memory.',
+          storyParagraph1: about.storyParagraph1 || 'Keyaan Events was founded with a singular conviction: that life’s most precious feelings should never fade with memory.',
           storyParagraph2: about.storyParagraph2 || 'We believe that great photography is not about perfection or artificial performance; it is about presence.',
           photographerName: about.photographerName || 'Josh',
           photographerRole: about.photographerRole || 'Lead Photographer & Founder',

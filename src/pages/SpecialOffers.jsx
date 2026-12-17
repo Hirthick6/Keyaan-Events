@@ -15,7 +15,7 @@ export default function SpecialOffers() {
 
   useEffect(() => {
     window.scrollTo(0, 0)
-    document.title = 'Special Offers & Seasonal Photography Promotions | Josh Photography'
+    document.title = 'Special Offers & Seasonal Photography Promotions | Keyaan Events'
   }, [])
 
   // Strict Date, Image, and Publication Enforcement
@@ -64,7 +64,7 @@ export default function SpecialOffers() {
         <div className="absolute inset-0 z-0 opacity-30 mix-blend-luminosity">
           <img
             src="/images/hero-church-wedding.jpg"
-            alt="Josh Photography Celebrations"
+            alt="Keyaan Events Celebrations"
             className="w-full h-full object-cover object-center scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-[#16120F]/90 via-[#16120F]/80 to-[#16120F]" />

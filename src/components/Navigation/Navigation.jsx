@@ -81,7 +81,7 @@ export function Navigation() {
               alt={studioInfo.name}
               className="nav__logo-image"
             />
-            <span className="nav__logo-text">JOSH PHOTOGRAPHY</span>
+            <span className="nav__logo-text">Keyaan Events</span>
           </motion.a>
 
           <nav className="nav__links">

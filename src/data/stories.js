@@ -1,5 +1,5 @@
 // ============================================================
-// FEATURED STORIES DATA — JOSH PHOTOGRAPHY
+// FEATURED STORIES DATA — Keyaan Events
 // ============================================================
 
 export const featuredStories = [

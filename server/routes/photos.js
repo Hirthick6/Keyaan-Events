@@ -297,7 +297,7 @@ router.put('/', authenticateToken, (req, res) => {
         id: p.id || `photo-${Date.now()}-${idx}`,
         title: p.title || `Photograph ${idx + 1}`,
         desc: p.desc || '',
-        alt: p.alt || p.title || 'Josh Photography showcase',
+        alt: p.alt || p.title || 'Keyaan Events showcase',
         category: normCat,
         categorySlug: p.categorySlug ? normalizeCategory(p.categorySlug) : normCat,
         image: imgSrc,

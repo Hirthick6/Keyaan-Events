@@ -11,7 +11,7 @@ export class ErrorBoundary extends React.Component {
   }
 
   componentDidCatch(error, errorInfo) {
-    console.error('Josh Photography Application Error caught by ErrorBoundary:', error, errorInfo)
+    console.error('Keyaan Events Application Error caught by ErrorBoundary:', error, errorInfo)
     this.setState({ errorInfo })
   }
 
@@ -34,9 +34,9 @@ export class ErrorBoundary extends React.Component {
           <div className="max-w-xl w-full bg-white border border-[#D8B77A]/40 rounded-xl p-8 shadow-xl text-center">
             {/* Logo */}
             <div className="inline-flex items-center gap-2 mb-6">
-              <img src="/logo-black.png" alt="Josh Photography" className="h-9 w-auto object-contain" />
+              <img src="/logo-black.png" alt="Keyaan Events" className="h-9 w-auto object-contain" />
               <span className="font-serif text-xl tracking-[0.08em] uppercase text-[#292522] font-medium">
-                JOSH PHOTOGRAPHY
+                Keyaan Events
               </span>
             </div>
 

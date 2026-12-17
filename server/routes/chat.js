@@ -73,7 +73,7 @@ router.get('/status', (req, res) => {
   res.json({
     status: 'online',
     botName: 'Hello Chatbot',
-    studio: 'Josh Photography',
+    studio: 'Keyaan Events',
     version: '1.0.0',
     timestamp: new Date().toISOString(),
   })

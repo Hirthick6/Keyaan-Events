@@ -3,7 +3,6 @@ import { Outlet } from 'react-router-dom'
 import Navbar from '../Navbar/Navbar'
 import Footer from '../Footer/Footer'
 import WhatsAppFloat from '../WhatsAppFloat/WhatsAppFloat'
-import HelloChatbot from '../Chatbot/HelloChatbot'
 import ScrollToTop from './ScrollToTop'
 import { useWebsiteData } from '../../hooks/useWebsiteData'
 
@@ -36,7 +35,6 @@ export default function Layout() {
       </main>
       <Footer />
       <WhatsAppFloat />
-      <HelloChatbot />
     </div>
   )
 }

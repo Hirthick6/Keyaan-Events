@@ -97,7 +97,7 @@ export default function BrandStory() {
               <div className="image-reveal aspect-[3/4] overflow-hidden">
                 <img
                   src="/images/church-wedding-ceremony.jpg"
-                  alt="Traditional British church wedding ceremony at the altar by Josh Photography"
+                  alt="Traditional British church wedding ceremony at the altar by Keyaan Events"
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />

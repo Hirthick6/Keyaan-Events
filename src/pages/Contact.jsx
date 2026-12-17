@@ -192,7 +192,7 @@ export default function Contact() {
             className="inline-flex items-center gap-2 text-caption uppercase tracking-[0.25em] text-[#E5BA78] font-sans font-semibold mb-3.5 drop-shadow-[0_1px_8px_rgba(229,186,120,0.35)]"
           >
             <Sparkles className="w-3.5 h-3.5 text-[#E5BA78]" />
-            <span>GET IN TOUCH · JOSH PHOTOGRAPHY</span>
+            <span>GET IN TOUCH · Keyaan Events</span>
           </motion.span>
 
           <motion.h1

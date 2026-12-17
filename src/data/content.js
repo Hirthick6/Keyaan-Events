@@ -1,11 +1,11 @@
 export const studioInfo = {
-  name: 'Josh Photography',
+  name: 'Keyaan Events',
   tagline: 'Stories Worth Remembering',
   description: 'Crafting visual stories that transcend time. Every frame, a masterpiece.',
   founded: 2018,
   location: 'KG House – Northampton, United Kingdom',
   address: 'Unit H5/J, KG House, Northampton, Northamptonshire, NN5 7QS, United Kingdom',
-  email: 'joshyjose282@gmail.com',
+  email: 'Keyaan Eventsjose282@gmail.com',
   phone: '+44 7988 827057',
   whatsapp: '+44 7988 827057',
   social: {
@@ -49,7 +49,7 @@ export const services = [
 export const testimonials = [
   {
     id: 1,
-    quote: 'Josh Photography captured our wedding with such artistry. Every photo tells our love story beautifully.',
+    quote: 'Keyaan Events captured our wedding with such artistry. Every photo tells our love story beautifully.',
     author: 'Eleanor & James',
     role: 'Wedding Clients',
     image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80'
@@ -108,4 +108,4 @@ export const navLinks = [
   { id: 'contact', label: 'Contact' }
 ]
 
-export const missionStatement = `At Josh Photography, we believe photography is more than capturing images—it's about freezing emotions, preserving stories, and creating art that resonates across generations. Our passion lies in the details: the subtle glance, the fleeting smile, the perfect light. We blend technical mastery with artistic vision to deliver photographs that aren't just seen, but felt.`
+export const missionStatement = `At Keyaan Events, we believe photography is more than capturing images—it's about freezing emotions, preserving stories, and creating art that resonates across generations. Our passion lies in the details: the subtle glance, the fleeting smile, the perfect light. We blend technical mastery with artistic vision to deliver photographs that aren't just seen, but felt.`

@@ -1,16 +1,16 @@
 // ============================================================
-// SITE CONFIGURATION — JOSH PHOTOGRAPHY (UNITED KINGDOM)
+// SITE CONFIGURATION — Keyaan Events (UNITED KINGDOM)
 // ============================================================
 
 export const siteConfig = {
-  studioName: 'Josh Photography',
+  studioName: 'Keyaan Events',
   tagline: 'Timeless Artistry & Unforgettable Celebrations',
   shortDescription: 'Luxury Wedding & Celebration Photography',
   fullDescription:
     'We preserve the laughter before the cake is cut, the silence before the vows, the tears of a parent, the excitement of a child, and the little moments nobody planned.',
   phone: '+44 7988 827057',
   whatsapp: '+44 7988 827057',
-  email: 'joshyjose282@gmail.com',
+  email: 'Keyaan Eventsjose282@gmail.com',
   address: 'Unit H5/J, KG House, Northampton, Northamptonshire, NN5 7QS, United Kingdom',
   operatingRegion: 'Available for commissions & destination events across the United Kingdom',
   mapUrl: '#',
@@ -21,8 +21,8 @@ export const siteConfig = {
     facebook: 'https://facebook.com/joshphotography.uk',
   },
   seo: {
-    defaultTitle: 'Josh Photography | Luxury Wedding & Celebration Photography',
-    titleTemplate: '%s | Josh Photography',
+    defaultTitle: 'Keyaan Events | Luxury Wedding & Celebration Photography',
+    titleTemplate: '%s | Keyaan Events',
     defaultDescription:
       'Premium wedding, celebration, family, and event photography. Warm cream aesthetics, elegant typography, and authentic storytelling.',
     siteUrl: 'https://joshphotography.co.uk',

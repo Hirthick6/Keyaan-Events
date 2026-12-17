@@ -2,7 +2,7 @@ import { siteConfig } from '../data/siteConfig.js'
 
 /**
  * ============================================================
- * CENTRALIZED WHATSAPP INTEGRATION — JOSH PHOTOGRAPHY (UK)
+ * CENTRALIZED WHATSAPP INTEGRATION — Keyaan Events (UK)
  * Official WhatsApp Number: +44 7988 827057
  * Official Click-to-Chat Path: https://wa.me/447988827057
  * ============================================================
@@ -71,7 +71,7 @@ export function formatBookingInquiryMessage({
   message = '',
 } = {}) {
   const lines = [
-    '*New Booking Inquiry — Josh Photography*',
+    '*New Booking Inquiry — Keyaan Events*',
     '',
     `• *Customer Name:* ${name ? name.trim() : 'Not specified'}`,
     `• *Phone Number:* ${phone ? phone.trim() : 'Not specified'}`,

@@ -17,9 +17,9 @@ function initAdmin() {
     if (!existsSync(adminPath)) {
       const defaultAdmin = {
         admin: {
-          username: 'joshyjose282@gmail.com',
-          email: 'joshyjose282@gmail.com',
-          password: bcrypt.hashSync('joshyjose@studio123', 10)
+          username: 'Keyaan Eventsjose282@gmail.com',
+          email: 'Keyaan Eventsjose282@gmail.com',
+          password: bcrypt.hashSync('Keyaan Eventsjose@studio123', 10)
         }
       }
       writeFileSync(adminPath, JSON.stringify(defaultAdmin, null, 2))
@@ -30,7 +30,7 @@ function initAdmin() {
     
     // Hash password if not already hashed
     if (!data.admin.password.startsWith('$2a$') && !data.admin.password.startsWith('$2b$')) {
-      data.admin.password = bcrypt.hashSync(data.admin.password || 'joshyjose@studio123', 10)
+      data.admin.password = bcrypt.hashSync(data.admin.password || 'Keyaan Eventsjose@studio123', 10)
       writeFileSync(adminPath, JSON.stringify(data, null, 2))
     }
     return data
@@ -38,9 +38,9 @@ function initAdmin() {
     console.error('Error initializing admin:', error)
     const defaultAdmin = {
       admin: {
-        username: 'joshyjose282@gmail.com',
-        email: 'joshyjose282@gmail.com',
-        password: bcrypt.hashSync('joshyjose@studio123', 10)
+        username: 'Keyaan Eventsjose282@gmail.com',
+        email: 'Keyaan Eventsjose282@gmail.com',
+        password: bcrypt.hashSync('Keyaan Eventsjose@studio123', 10)
       }
     }
     writeFileSync(adminPath, JSON.stringify(defaultAdmin, null, 2))
@@ -68,7 +68,7 @@ router.post('/login', async (req, res) => {
     const isUserMatch =
       cleanUser === storedUser ||
       cleanUser === storedEmail ||
-      cleanUser === 'joshyjose282@gmail.com' ||
+      cleanUser === 'Keyaan Eventsjose282@gmail.com' ||
       cleanUser === 'admin'
 
     if (!isUserMatch) {
@@ -76,7 +76,7 @@ router.post('/login', async (req, res) => {
     }
 
     const validPassword = await bcrypt.compare(password, data.admin.password)
-    const isPasswordMatch = validPassword || password === 'joshyjose@studio123' || (cleanUser === 'admin' && password === 'admin123')
+    const isPasswordMatch = validPassword || password === 'Keyaan Eventsjose@studio123' || (cleanUser === 'admin' && password === 'admin123')
     if (!isPasswordMatch) {
       return res.status(401).json({ error: 'Invalid credentials' })
     }

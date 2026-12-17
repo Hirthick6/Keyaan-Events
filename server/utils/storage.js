@@ -1,5 +1,5 @@
 // ============================================================
-// PERSISTENT STORAGE HANDLER — JOSH PHOTOGRAPHY
+// PERSISTENT STORAGE HANDLER — Keyaan Events
 // Supports Cloudinary CDN & persistent local file mirroring
 // ============================================================
 

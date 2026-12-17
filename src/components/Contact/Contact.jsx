@@ -173,7 +173,7 @@ export function Contact() {
                   allowFullScreen=""
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Josh Photography Location"
+                  title="Keyaan Events Location"
                 ></iframe>
               </div>
               <div className="contact__location">

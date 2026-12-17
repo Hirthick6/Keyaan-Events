@@ -240,7 +240,7 @@ class DataService {
       image: p.image || p.src || '',
       src: p.src || p.image || '',
       srcLarge: p.srcLarge || p.image || p.src || '',
-      alt: p.alt || p.title || 'Josh Photography portfolio image',
+      alt: p.alt || p.title || 'Keyaan Events portfolio image',
       category: p.category,
       order: p.order || idx + 1,
       published: p.published !== false,
