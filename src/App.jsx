@@ -48,14 +48,6 @@ function App() {
           <Route path="baby-family" element={<BabyFamily />} />
           <Route path="portraits" element={<Portraits />} />
           <Route path="festivals" element={<Festivals />} />
-          <Route path="graduations" element={<Graduations />} />
-          <Route path="sports-photography" element={<Sports />} />
-          <Route path="sports-shoot" element={<Sports />} />
-          <Route path="product-photography" element={<Product />} />
-          <Route path="product-shoot" element={<Product />} />
-          <Route path="car-photography" element={<Cars />} />
-          <Route path="car-shoot" element={<Cars />} />
-          <Route path="cars-shoot" element={<Cars />} />
           <Route path="reels-shoots" element={<Reels />} />
           <Route path="reels-shoot" element={<Reels />} />
           <Route path="model-photography" element={<Model />} />
@@ -68,9 +60,6 @@ function App() {
           <Route path="portfolio" element={<Portfolio />} />
           <Route path="films" element={<Films />} />
           <Route path="about" element={<About />} />
-          <Route path="special-offers" element={<SpecialOffers />} />
-          <Route path="offers" element={<SpecialOffers />} />
-          <Route path="packages" element={<Navigate to="/special-offers" replace />} />
           <Route path="testimonials" element={<TestimonialsPage />} />
           <Route path="services" element={<ServicesPage />} />
           <Route path="contact" element={<Contact />} />

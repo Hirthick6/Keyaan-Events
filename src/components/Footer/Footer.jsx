@@ -28,7 +28,6 @@ export default function Footer() {
     { label: 'About', path: '/about' },
     { label: 'Photography', path: '/portfolio' },
     { label: 'Weddings', path: '/weddings' },
-    { label: 'Special Offers', path: '/special-offers' },
     { label: 'Client Testimonials', path: '/testimonials' },
     { label: 'Contact', path: '/contact' },
     { label: 'Check Availability', path: '/check-availability' },

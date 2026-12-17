@@ -146,11 +146,11 @@ export default function Navbar() {
           <div className="shrink-0 flex items-center">
             <Link
               to="/"
-              className="group flex items-center gap-2 sm:gap-2.5 xl:gap-3"
+              className="group flex items-center gap-2 sm:gap-2.5"
               aria-label={`${studioName} - Home`}
             >
               <img
-                src={isLightMode ? lightLogo : darkLogo}
+                src="/Logo.png"
                 alt={studioName}
                 className="h-10 sm:h-12 lg:h-11 xl:h-14 w-auto object-contain transition-all duration-300 group-hover:scale-105 shrink-0"
               />
