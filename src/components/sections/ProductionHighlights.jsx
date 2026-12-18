@@ -123,9 +123,11 @@ export default function ProductionHighlights() {
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
                 <div className="border border-gold/40 p-2 bg-black/30">
                   <img
-                    src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=900&q=80"
+                    src="/images/photographys/live-media-camera-production/2.jpg"
                     alt="Multi-camera television and reality show production setup"
-                    className="w-full h-auto object-cover"
+                    width="1200"
+                    height="900"
+                    className="w-full aspect-[4/3] object-cover"
                     loading="lazy"
                   />
                 </div>

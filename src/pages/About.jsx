@@ -2,42 +2,11 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
   Camera, Heart, Shield, Award, Sparkles, MapPin,
-  Calendar, Check, ArrowRight, Eye, Info
+  Calendar, Check, ArrowRight, Eye
 } from 'lucide-react'
 import { stats as fallbackStats } from '../data/stories'
 import { siteConfig } from '../data/siteConfig'
 import { useWebsiteData } from '../hooks/useWebsiteData'
-
-// Fallback studio visual placeholders (Opening next month in Greater Chennai)
-const fallbackStudioPreviewImages = [
-  {
-    id: 'studio-lighting-suite',
-    title: 'Professional Studio Lighting & Modifiers',
-    subtitle: 'Studio Concept · Opening Next Month',
-    desc: 'Equipped with multi-point Godox studio strobes, parabolic umbrellas, octaboxes, and precision diffusers for immaculate light control.',
-    src: '/uploads/content-1793406213026-ca928376.jpg',
-    alt: 'Professional studio strobe lights, umbrellas, and softbox modifier equipment',
-    isConceptPlaceholder: true,
-  },
-  {
-    id: 'studio-consultation',
-    title: 'Client Consultation & Lounge',
-    subtitle: 'Welcoming Meeting Space',
-    desc: 'A calm, comfortable meeting space to review heirloom album swatches, screen cinema films, and plan your photoshoot in total relaxation.',
-    src: '/uploads/content-1793406088823-944cc708.jpg',
-    alt: 'Welcoming client consultation lounge with cozy sofa, green plant, and modern decor',
-    isConceptPlaceholder: true,
-  },
-  {
-    id: 'studio-portrait-stage',
-    title: 'Dedicated Portrait & Editorial Stage',
-    subtitle: 'Sculptural Light Setup',
-    desc: 'Large parabolic softboxes, continuous overhead grid illumination, and seamless backdrops configured for flattering skin tones.',
-    src: 'https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=1000&q=80',
-    alt: 'Dedicated studio portrait lighting area with overhead grid and softboxes',
-    isConceptPlaceholder: true,
-  },
-]
 
 const fallbackPhotographyPillars = [
   {
@@ -75,32 +44,14 @@ const fallbackFaqs = [
     q: 'When will our photography gallery be delivered?',
     a: 'You will receive a curated preview of 25–30 hand-graded highlight frames within 48 to 72 hours of your celebration. Your full, high-resolution digital gallery is delivered within 3 to 4 weeks.',
   },
-  {
-    q: 'Can we visit your studio for an in-person consultation?',
-    a: 'Our new dedicated studio premises will be officially opening next month! In the meantime, we are delighted to meet with couples and families virtually or by private appointment to review portfolio collections and discuss your plans.',
-  },
 ]
 
 export default function About() {
   const { about = {}, studio = {} } = useWebsiteData()
 
-  const studioPreviewImages = (Array.isArray(studio.previewImages) && studio.previewImages.length > 0)
-    ? studio.previewImages.filter(p => p && p.published !== false)
-    : fallbackStudioPreviewImages
-
   const stats = (about.stats && about.stats.length > 0) ? about.stats : fallbackStats
   const pillars = (about.pillars && about.pillars.length > 0) ? about.pillars : fallbackPhotographyPillars
   const faqs = (about.faqs && about.faqs.length > 0) ? about.faqs : fallbackFaqs
-
-  const announcement = studio.announcement || {
-    badge: '04 — COMING SOON',
-    title: 'Our New Studio Space',
-    description: 'We are delighted to announce that we are preparing to open our dedicated photography studio space next month!',
-    disclaimer: 'Studio Preview Notice: The imagery below represents an illustrative visual concept of our upcoming studio facilities, specialized lighting configurations, and consultation spaces. Actual studio premises photographs will be released upon our grand opening next month. Consultations and commissions are currently available on-location and by private appointment.',
-    ctaText: 'Join Studio Opening Guestlist',
-    ctaLink: '/contact',
-    published: true,
-  }
 
   const heroBadge = about.heroBadge || 'BEHIND THE LENS · Keyaan Events'
   const heroTitle = about.heroTitle || 'Preserving the Moments That Make Us Human'
@@ -110,7 +61,7 @@ export default function About() {
   const storyTitle = about.storyTitle || 'Capturing What Cannot Be Replaced'
   const storyP1 = about.storyParagraph1 || `${studio.name || siteConfig.studioName} was founded with a singular conviction: that life's most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, and the warmth of hands held over decades.`
   const storyP2 = about.storyParagraph2 || 'We believe that great photography is not about perfection or artificial performance; it is about presence. We observe with quiet reverence and gentle direction, giving couples and families the freedom to be wholly themselves while we capture heirloom imagery they will treasure for a lifetime.'
-  const storyImage = about.storyImage || 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=900&q=80'
+  const storyImage = about.storyImage || '/images/photographys/wedding-photography/4.jpg'
   const storyQuote = about.storyQuote || 'Light is fleeting. Emotion is forever.'
 
   const photographerBadge = about.photographerBadge || '02 — MEET THE PHOTOGRAPHER'
@@ -321,80 +272,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
-      {/* 04: Our Studio (Opening Next Month) */}
-      {announcement.published !== false && (
-        <section className="section-padding bg-[#F5EEE3]/80 border-b border-[#D8B77A]/30">
-          <div className="container-luxury">
-            <div className="max-w-3xl mx-auto text-center mb-12">
-              <span className="text-caption uppercase tracking-[0.25em] text-muted-gold font-nav font-semibold block mb-3">
-                {announcement.badge || '04 — COMING SOON'}
-              </span>
-              <h2 className="font-serif text-3xl md:text-5xl text-charcoal font-light mb-4">
-                {announcement.title || 'Our New Studio Space'}
-              </h2>
-              <div className="w-16 h-[1px] bg-champagne mx-auto mb-6" />
-              <p className="text-warm-brown/90 text-body-md font-light leading-relaxed">
-                {announcement.description}
-              </p>
-
-              {/* Clear illustrative disclaimer box as requested */}
-              {announcement.disclaimer && (
-                <div className="mt-6 p-4 bg-ivory border border-champagne/80 rounded flex items-start gap-3 text-left">
-                  <Info className="w-5 h-5 text-muted-gold flex-shrink-0 mt-0.5" />
-                  <div className="text-xs text-warm-brown/80 font-light leading-relaxed">
-                    <strong className="font-medium text-charcoal">Studio Preview Notice: </strong>
-                    {announcement.disclaimer}
-                  </div>
-                </div>
-              )}
-            </div>
-
-            {/* 3-4 Studio Concept Photographs */}
-            <div className={`grid grid-cols-1 sm:grid-cols-2 ${studioPreviewImages.length <= 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'} gap-6`}>
-              {studioPreviewImages.map((img) => (
-                <div
-                  key={img.id || img.title}
-                  className="bg-ivory border border-champagne/70 overflow-hidden shadow-sm group hover:border-muted-gold transition-all duration-300 flex flex-col justify-between"
-                >
-                  <div className="aspect-[4/3] overflow-hidden bg-beige relative">
-                    <img
-                      src={img.src}
-                      alt={img.alt || img.title}
-                      className="w-full h-full object-cover transition-transform duration-700 ease-luxury group-hover:scale-105"
-                      loading="lazy"
-                    />
-                    <div className="absolute top-2.5 right-2.5 bg-black/65 backdrop-blur-sm px-2 py-0.5 rounded text-[10px] text-champagne uppercase tracking-wider font-nav">
-                      Concept Preview
-                    </div>
-                  </div>
-                  <div className="p-5 flex-1 flex flex-col justify-between">
-                    <div>
-                      <span className="text-[10.5px] uppercase tracking-wider text-muted-gold font-nav font-semibold block mb-1">
-                        {img.subtitle}
-                      </span>
-                      <h3 className="font-serif text-lg text-charcoal mb-1.5">{img.title}</h3>
-                      <p className="text-warm-brown/75 text-xs font-light leading-relaxed">
-                        {img.desc}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-12 text-center">
-              <Link
-                to={announcement.ctaLink || '/contact'}
-                className="inline-flex items-center gap-2 px-8 py-3.5 bg-muted-gold text-deep-black font-nav font-semibold text-xs tracking-[0.16em] uppercase hover:bg-gold-light transition-all duration-300 shadow-sm"
-              >
-                <span>{announcement.ctaText || 'Join Studio Opening Guestlist'}</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-          </div>
-        </section>
-      )}
 
       {/* Frequently Asked Questions */}
       <section className="section-padding bg-ivory border-b border-champagne/40">

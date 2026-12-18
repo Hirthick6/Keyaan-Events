@@ -43,7 +43,7 @@ export default function BirthdayPhotography() {
       <section className="relative min-h-[85vh] lg:min-h-[92vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/birthday_01.png"
+            src="/images/photographys/birthday-celebrations/1.jpg"
             alt="Joyful birthday celebration with colorful confetti and happy party atmosphere"
             className="w-full h-full object-cover scale-105 animate-ken-burns"
           />
@@ -143,7 +143,7 @@ export default function BirthdayPhotography() {
             <div className="relative">
               <div className="relative z-10 overflow-hidden shadow-luxury border-4 border-[#F8F3EA]">
                 <img
-                  src="/images/birthday-cake-celebration.png"
+                  src="/images/photographys/birthday-celebrations/2.jpg"
                   alt="Artisanal floral birthday cake with sparklers and macarons"
                   className="w-full h-[520px] object-cover"
                 />

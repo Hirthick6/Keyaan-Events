@@ -238,21 +238,6 @@ const contentData = {
       order: 3,
       published: true,
     },
-    {
-      id: 4,
-      shortName: 'Family',
-      category: 'Family Photography',
-      badge: '04 / 12 — GENERATIONS TOGETHER',
-      image: '/images/family-photography-img-5.jpg',
-      title: 'Authentic Family Bonds',
-      subtitle:
-        'Documenting Heartfelt Connections & Quiet Joy Across Generations',
-      alt: 'Happy family gathered outdoors in golden evening light',
-      explorePath: '/family',
-      exploreText: 'Explore Family Photography',
-      order: 4,
-      published: true,
-    },
   ],
   services: [
     {
@@ -345,18 +330,7 @@ const contentData = {
       order: 3,
       published: true,
     },
-    {
-      id: 4,
-      name: 'David & Margaret',
-      event: '30th Pearl Anniversary',
-      location: 'Anniversary Gathering',
-      rating: 5,
-      review:
-        'Our children organized a surprise anniversary lunch and booked Josh to photograph it. The multi-generational family portraits and candid moments now hold pride of place in our home.',
-      image: '/images/Anniversary-img-2.jpg',
-      order: 4,
-      published: true,
-    },
+
     {
       id: 5,
       name: 'Harrison & Victoria',

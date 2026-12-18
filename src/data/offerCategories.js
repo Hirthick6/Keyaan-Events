@@ -9,7 +9,7 @@ export const OFFER_CATEGORIES = [
     id: 'weddings',
     label: 'Wedding Photography',
     defaultPath: '/weddings',
-    defaultHeroImage: '/images/hero-church-wedding.jpg',
+    defaultHeroImage: '/images/photographys/wedding-photography/1.jpg',
     icon: '💍',
     isPrimaryCategory: true,
   },
@@ -30,14 +30,6 @@ export const OFFER_CATEGORIES = [
     isPrimaryCategory: true,
   },
   {
-    id: 'anniversary',
-    label: 'Anniversary Photography',
-    defaultPath: '/anniversary',
-    defaultHeroImage: '/images/Anniversary-img-2.jpg',
-    icon: '🥂',
-    isPrimaryCategory: true,
-  },
-  {
     id: 'baby-family',
     label: 'Baby & Newborn Photography',
     defaultPath: '/baby-family',
@@ -54,8 +46,6 @@ export const OFFER_CATEGORIES = [
     isPrimaryCategory: true,
   },
   {
-  {
-  {
     id: 'corporate-events',
     label: 'Corporate Event Photography',
     defaultPath: '/corporate-events',
@@ -63,14 +53,7 @@ export const OFFER_CATEGORIES = [
     icon: '🏢',
     isPrimaryCategory: true,
   },
-  {
-    id: 'family',
-    label: 'Family Photography',
-    defaultPath: '/family',
-    defaultHeroImage: '/images/family-photography-img-5.jpg',
-    icon: '👨‍👩‍👧‍👦',
-    isPrimaryCategory: true,
-  },
+
   {
     id: 'maternity',
     label: 'Maternity Photography',
@@ -113,14 +96,7 @@ export const OFFER_CATEGORIES = [
     icon: '🏎️',
     isPrimaryCategory: true,
   },
-  {
-    id: 'reels-shoot',
-    label: 'Reels & Creative Video Shoots',
-    defaultPath: '/reels-shoots',
-    defaultHeroImage: '/images/reel_shoot_1.jpg',
-    icon: '🎬',
-    isPrimaryCategory: true,
-  },
+
   {
     id: 'model-shoot',
     label: 'Model & Fashion Photography',
@@ -146,7 +122,6 @@ CATEGORY_MAP['birthday-photography'] = CATEGORY_MAP['birthdays']
 CATEGORY_MAP['birthdays-shoot'] = CATEGORY_MAP['birthdays']
 CATEGORY_MAP['pre-wedding'] = CATEGORY_MAP['engagement']
 CATEGORY_MAP['engagement-shoot'] = CATEGORY_MAP['engagement']
-CATEGORY_MAP['anniversary-shoot'] = CATEGORY_MAP['anniversary']
 CATEGORY_MAP['portraits'] = CATEGORY_MAP['corporate-events']
 CATEGORY_MAP['corporate'] = CATEGORY_MAP['corporate-events']
 CATEGORY_MAP['graduation'] = CATEGORY_MAP['graduations']
@@ -155,7 +130,6 @@ CATEGORY_MAP['sports-photography'] = CATEGORY_MAP['sports-shoot']
 CATEGORY_MAP['product-photography'] = CATEGORY_MAP['product-shoot']
 CATEGORY_MAP['car-photography'] = CATEGORY_MAP['car-shoot']
 CATEGORY_MAP['cars-shoot'] = CATEGORY_MAP['car-shoot']
-CATEGORY_MAP['reels-shoots'] = CATEGORY_MAP['reels-shoot']
 CATEGORY_MAP['model-photography'] = CATEGORY_MAP['model-shoot']
 
 export const getCategoryHeroImage = (id) => {

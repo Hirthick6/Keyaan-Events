@@ -37,17 +37,7 @@ export const testimonials = [
     image: '/images/birthday_01.png',
     isPlaceholder: false,
   },
-  {
-    id: 4,
-    name: 'David & Margaret',
-    event: '30th Pearl Anniversary',
-    location: 'Anniversary Gathering',
-    rating: 5,
-    review:
-      'Our children organized a surprise anniversary lunch and booked Josh to photograph it. The multi-generational family portraits and candid moments now hold pride of place in our home.',
-    image: '/images/Anniversary-img-2.jpg',
-    isPlaceholder: false,
-  },
+
   {
     id: 5,
     name: 'Harrison & Victoria',

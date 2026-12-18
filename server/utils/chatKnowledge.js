@@ -145,25 +145,7 @@ export const ALL_17_CATEGORIES = [
     ],
     pricingGuide: 'Essential Package (£495)',
   },
-  {
-    id: 'anniversary',
-    slug: 'anniversary',
-    num: '04',
-    name: 'Anniversary Photography',
-    route: '/anniversary',
-    badge: '04 — ENDURING DEVOTION',
-    headline: 'Honoring Years of Love and Growing Legacies',
-    tagline: 'Silver (25th) & Golden (50th) Jubilees, private vow renewals, and heirloom albums.',
-    description:
-      'From first-year paper anniversaries to Silver (25th) and Golden (50th) Jubilees, we honor lasting companionships, private vow renewals, and multigenerational family reunions.',
-    specialties: [
-      'Milestone Silver & Golden Jubilee Banquets',
-      'Intimate Countryside Vow Renewals',
-      'Multigenerational Family Portraits',
-      'Heirloom Keepsake Albums',
-    ],
-    pricingGuide: 'Essential Package (£495) or Premium Package (£1,150)',
-  },
+
   {
     id: 'baby-family',
     slug: 'baby-family',
@@ -221,25 +203,6 @@ export const ALL_17_CATEGORIES = [
       'Fast-Turnaround Digital Press & Media Packs',
     ],
     pricingGuide: 'Custom Corporate Rates or Premium (£1,150)',
-  },
-  {
-    id: 'family',
-    slug: 'family',
-    num: '10',
-    name: 'Family Photography',
-    route: '/family',
-    badge: '10 — GENERATIONS UNITED',
-    headline: 'Timeless Family Legacies & Unscripted Laughter',
-    tagline: 'Natural lifestyle portraits in parklands, private estates, and cozy homes.',
-    description:
-      'Thoughtful, unscripted family portraiture capturing genuine interaction, warm laughter, and the distinctive personalities of children and parents alike.',
-    specialties: [
-      'Scenic UK Parklands & Estate Outdoor Sessions',
-      'Relaxed In-Home Lifestyle Storytelling',
-      'Multigenerational Heirloom Group Frames',
-      'Museum-Grade Canvas & Framed Wall Art',
-    ],
-    pricingGuide: 'Essential Package (£495)',
   },
   {
     id: 'maternity',
@@ -335,25 +298,6 @@ export const ALL_17_CATEGORIES = [
       'Dramatic Night Light Painting & Reflections',
     ],
     pricingGuide: 'Starting from £495 (Track & runway packages available)',
-  },
-  {
-    id: 'reels-shoot',
-    slug: 'reels-shoots',
-    num: '16',
-    name: 'Reels & Creative Video Shoots',
-    route: '/reels-shoots',
-    badge: '16 — 9:16 VERTICAL CINEMA & TRENDS',
-    headline: 'High-Impact Vertical Stories That Captivate & Go Viral',
-    tagline: 'Cinematic match-cuts, trending audio, 4K gimbals, and viral social motion.',
-    description:
-      'We produce cinematic 9:16 vertical reels for luxury weddings, VIP milestone celebrations, creative personal branding, and product launches using 4K stabilized gimbals, licensed trending audio, and 24–48 hour delivery.',
-    specialties: [
-      'Wedding & VIP Event Teaser Reels (48hr Turnaround)',
-      'High-Energy Entrances & Beat-Matched Dance Floors',
-      'Creative Match-Cuts, Speed Ramping & Cinematic Transitions',
-      'Optimized for Instagram Reels, TikTok & YouTube Shorts',
-    ],
-    pricingGuide: 'Add-on or standalone from £495',
   },
   {
     id: 'model-shoot',

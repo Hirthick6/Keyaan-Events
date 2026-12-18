@@ -47,7 +47,7 @@ export default function Model() {
         text: 'Josh understands model posing and lighting like few photographers I’ve worked with. The images signed me with a top Chennai agency within two weeks.',
         author: 'Aria Sterling — Fashion Model',
       }}
-      quoteImage="/images/model_shoot_1.jpg"
+      quoteImage="/images/photographys/model-fashion-photography/2.jpg"
     />
   )
 }

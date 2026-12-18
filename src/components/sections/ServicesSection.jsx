@@ -35,26 +35,8 @@ const defaultEditorialServices = [
     path: '/maternity',
     ctaText: 'EXPLORE MATERNITY STORIES',
   },
-  {
-    num: '04',
-    title: 'Family Photography',
-    quote: 'Generations united in laughter, warmth, and lifelong connection.',
-    desc: 'Natural lifestyle portraits celebrating kinship across blooming countryside gardens, sunlit wildflower meadows, and historic estates where genuine affection flourishes without stiff poses.',
-    image: '/images/family-photography-img-5.jpg',
-    alt: 'Grand estate multigenerational family legacy portrait standing together under ancient trees',
-    path: '/family',
-    ctaText: 'EXPLORE FAMILY STORIES',
-  },
-  {
-    num: '05',
-    title: 'Anniversary Photography',
-    quote: 'Honoring years of love, enduring devotion, and a blossoming legacy.',
-    desc: 'From intimate first-year milestones to Silver (25th) and Golden (50th) Jubilees, we document enduring companionship, private vow renewals, and the timeless beauty of love that deepens over time.',
-    image: '/images/Anniversary-img-2.jpg',
-    alt: 'Affectionate couple smiling together in open countryside meadow during golden hour vow renewal',
-    path: '/anniversary',
-    ctaText: 'EXPLORE ANNIVERSARY STORIES',
-  },
+
+
 ]
 
 export default function ServicesSection() {

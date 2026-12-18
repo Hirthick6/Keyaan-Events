@@ -38,13 +38,12 @@ function resolveContext(history = []) {
     if (c.includes('wedding')) recentTopic = 'weddings'
     else if (c.includes('birthday')) recentTopic = 'birthdays'
     else if (c.includes('maternity')) recentTopic = 'maternity'
-    else if (c.includes('family')) recentTopic = 'family'
-    else if (c.includes('anniversary')) recentTopic = 'anniversary'
+
     else if (c.includes('newborn') || c.includes('baby')) recentTopic = 'baby-family'
     else if (c.includes('car') || c.includes('vehicle')) recentTopic = 'car-shoot'
     else if (c.includes('sport')) recentTopic = 'sports-shoot'
     else if (c.includes('product')) recentTopic = 'product-shoot'
-    else if (c.includes('reel') || c.includes('video')) recentTopic = 'reels-shoot'
+
     else if (c.includes('model') || c.includes('fashion')) recentTopic = 'model-shoot'
     else if (c.includes('offer') || c.includes('discount')) recentTopic = 'offers'
     else if (c.includes('package') || c.includes('price')) recentTopic = 'pricing'
@@ -70,9 +69,6 @@ function resolveContext(history = []) {
     if (hasWord(norm, ['product', 'products', 'e-commerce', 'packshot', 'bottles', 'macro product', 'commercial product'])) {
       return categories.find((c) => c.id === 'product-shoot')
     }
-    if (hasWord(norm, ['reel', 'reels', 'vertical video', 'tiktok', 'short-form', 'social video'])) {
-      return categories.find((c) => c.id === 'reels-shoot')
-    }
     if (hasWord(norm, ['model', 'models', 'modeling', 'modelling', 'fashion', 'couture', 'z-card', 'comp card', 'lookbook'])) {
       return categories.find((c) => c.id === 'model-shoot')
     }
@@ -85,9 +81,6 @@ function resolveContext(history = []) {
     if (hasWord(norm, ['engagement', 'engagements', 'proposal', 'propose', 'pre-wedding', 'prewedding'])) {
       return categories.find((c) => c.id === 'engagement')
     }
-    if (hasWord(norm, ['anniversary', 'anniversaries', 'silver jubilee', 'golden jubilee', 'vow renewal'])) {
-      return categories.find((c) => c.id === 'anniversary')
-    }
     if (hasWord(norm, ['baby', 'babies', 'newborn', 'infant', 'toddler'])) {
       return categories.find((c) => c.id === 'baby-family')
     }
@@ -96,9 +89,6 @@ function resolveContext(history = []) {
     }
     if (hasWord(norm, ['corporate', 'conference', 'summit', 'business event', 'headshot', 'headshots', 'corporate event'])) {
       return categories.find((c) => c.id === 'corporate-events')
-    }
-    if (hasWord(norm, ['family', 'families', 'parents', 'grandparents', 'multi-generational'])) {
-      return categories.find((c) => c.id === 'family')
     }
     if (hasWord(norm, ['maternity', 'pregnancy', 'pregnant', 'baby bump', 'expecting'])) {
       return categories.find((c) => c.id === 'maternity')
@@ -147,16 +137,15 @@ function resolveContext(history = []) {
       { keys: ['wedding', 'weddings', 'nuptial'], catId: 'weddings', label: 'Wedding' },
       { keys: ['birthday', 'birthdays', 'cake smash'], catId: 'birthdays', label: 'Birthday' },
       { keys: ['engagement', 'proposal', 'pre-wedding'], catId: 'engagement', label: 'Engagement' },
-      { keys: ['anniversary', 'jubilee'], catId: 'anniversary', label: 'Anniversary' },
       { keys: ['baby', 'babies', 'newborn', 'infant'], catId: 'baby-family', label: 'Baby & Newborn' },
       { keys: ['corporate', 'conference', 'summit'], catId: 'corporate-events', label: 'Corporate Event' },
-      { keys: ['family', 'families'], catId: 'family', label: 'Family' },
+
       { keys: ['maternity', 'pregnancy'], catId: 'maternity', label: 'Maternity' },
       { keys: ['graduation', 'graduations', 'degree'], catId: 'graduations', label: 'Graduation' },
       { keys: ['car', 'cars', 'vehicle', 'automotive'], catId: 'car-shoot', label: 'Car & Vehicle' },
       { keys: ['sport', 'sports', 'athletic'], catId: 'sports-shoot', label: 'Sports' },
       { keys: ['product', 'products', 'commercial'], catId: 'product-shoot', label: 'Product' },
-      { keys: ['reel', 'reels', 'vertical video'], catId: 'reels-shoot', label: 'Reels & Video' },
+
       { keys: ['model', 'models', 'fashion'], catId: 'model-shoot', label: 'Model & Fashion' },
     ]
 
@@ -511,7 +500,6 @@ function resolveContext(history = []) {
         reply: `### Videography & Cinematic Filmmaking 🎥\n\n- 🎬 **4K Cinematic Highlight Films:** In addition to stills photography, we craft artistic 4K wedding and celebration highlight films (5–8 minutes) set to licensed cinematic soundtracks.\n- 🎙️ **Full Ceremony & Speech Coverage:** Multi-camera ceremony and speech recordings with dedicated high-fidelity wireless audio capture.\n- 📱 **9:16 Vertical Social Reels (48hr Rush Delivery):** Dynamic, beat-matched vertical teaser reels optimized for Instagram Reels, TikTok, and YouTube Shorts.\n- 🤝 **Seamless Synchrony:** When photo and cinema are coordinated together by our team, there is zero friction or competing for angles—delivering a unified artistic vision.`,
         suggestions: ['Reels & Video Shoots', 'Check Availability', 'Special Offers', 'WhatsApp Josh'],
         actions: [
-          { label: 'Explore Reels & Video', url: '/reels-shoots', type: 'internal' },
           { label: 'Check Availability', url: '/check-availability', type: 'internal' },
           {
             label: 'Chat on WhatsApp',
@@ -665,10 +653,7 @@ function resolveContext(history = []) {
     if(hasWord(norm, ['wedding', 'weddings', 'bride', 'groom'])) {
         matchedTestimonial = testimonials.find((t) => (t.event || t.role || '').toLowerCase().includes('wedding'))
       } else if (hasWord(norm, ['birthday', 'birthdays', 'cake smash'])) {
-        matchedTestimonial = testimonials.find((t) => (t.event || t.role || '').toLowerCase().includes('birthday'))
-      } else if (hasWord(norm, ['anniversary'])) {
-        matchedTestimonial = testimonials.find((t) => (t.event || t.role || '').toLowerCase().includes('anniversary'))
-      } else if (hasWord(norm, ['engagement', 'proposal'])) {
+        matchedTestimonial = testimonials.find((t) => (t.event || t.role || '').toLowerCase().includes('birthday'))} else if (hasWord(norm, ['engagement', 'proposal'])) {
         matchedTestimonial = testimonials.find((t) => (t.event || t.role || '').toLowerCase().includes('proposal') || (t.event || '').toLowerCase().includes('engagement'))
       }
 

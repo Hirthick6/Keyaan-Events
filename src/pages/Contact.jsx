@@ -21,7 +21,6 @@ const eventOptions = [
   'Engagement Ceremony',
   'Birthday Celebration',
   'Baby & Family Portraits',
-  'Anniversary Milestone',
   'Personal / Executive Portrait',
   'Corporate Event / Conference',
   'Cultural Festival / Special Occasion',

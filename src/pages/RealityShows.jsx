@@ -22,7 +22,7 @@ export default function RealityShows() {
       <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1400&q=80')" }}
+          style={{ backgroundImage: "url('/images/photographys/live-media-camera-production/1.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/85 via-deep-charcoal/75 to-deep-charcoal" />
 
@@ -65,9 +65,9 @@ export default function RealityShows() {
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
                 <div className="relative border border-[#D8B77A]/40 bg-deep-charcoal p-2 shadow-lg">
                   <img
-                    src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1000&q=80"
-                    alt="Multi-camera television and reality show production control setup"
-                    className="w-full h-auto object-cover"
+                    src="/images/photographys/live-media-camera-production/2.jpg"
+                    alt="Keyaan Events multi-camera television production"
+                    className="w-full aspect-[4/3] object-cover"
                   />
                 </div>
                 <p className="text-xs text-charcoal/60 mt-3 italic">

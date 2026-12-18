@@ -9,7 +9,7 @@ export const eventCategories = [
     tagline: 'Where Forever Begins',
     description:
       'From historic British church weddings and cathedral aisles to countryside manor celebrations and romantic estate grounds, we chronicle every unrepeatable chapter of your wedding day with timeless elegance.',
-    heroImage: '/images/hero-church-wedding.jpg',
+    heroImage: '/images/photographys/wedding-photography/1.jpg',
     path: '/weddings',
     subcategories: [
       'British Church Weddings',
@@ -47,7 +47,7 @@ export const eventCategories = [
     tagline: 'The Sacred Promise',
     description:
       'Surprise proposals in scenic parklands, historic estates, intimate ring ceremonies, and celebratory parties surrounded by close family and friends.',
-    heroImage: '/images/engagement-img-1.jpg',
+    heroImage: '/images/photographys/engagement-photography/1.jpg',
     path: '/engagement',
     subcategories: [
       'Scenic Park Surprise Proposals',
@@ -64,7 +64,7 @@ export const eventCategories = [
     tagline: 'Tiny Moments, Timeless Love',
     description:
       'Gentle newborn photography, milestone cake smashes, and natural lifestyle family portraits in blooming gardens, scenic parklands, and the cozy comfort of your home.',
-    heroImage: '/images/family-photography-img-5.jpg',
+    heroImage: '/images/photographys/baby-newborn-photography/1.jpg',
     path: '/baby-family',
     subcategories: [
       'Newborn Baby Portraits',
@@ -76,30 +76,14 @@ export const eventCategories = [
       'In-Home Lifestyle Moments',
     ],
   },
-  {
-    id: 'anniversary',
-    title: 'Anniversaries & Milestones',
-    tagline: 'Celebrating Years of Love',
-    description:
-      'Whether honoring your 1st year together or a milestone Silver (25th) or Golden (50th) anniversary, we celebrate enduring love with dignified portraits and warm family banquets.',
-    heroImage: '/images/Anniversary-img-2.jpg',
-    path: '/anniversary',
-    subcategories: [
-      'Milestone Jubilees (25th, 40th, 50th)',
-      'Legacy Couple Portraits',
-      'Intimate Anniversary Dinners',
-      'Family Gathering Celebrations',
-      'Vow Renewals',
-      'Heirloom Albums & Candids',
-    ],
-  },
+
   {
     id: 'festivals',
     title: 'Festivals & Seasonal Celebrations',
     tagline: 'Christmas Holiday Magic & Halloween Autumn Wonders',
     description:
       'Authentic seasonal festival photography — from the glowing lights of winter Christmas markets and decorated trees to atmospheric autumn pumpkin patches and Halloween festivals.',
-    heroImage: '/images/christmas-festival.jpg',
+    heroImage: '/images/photographys/festival-cultural-celebrations/1.jpg',
     path: '/festivals',
     subcategories: [
       'Christmas Market Stalls & Winter Evenings',

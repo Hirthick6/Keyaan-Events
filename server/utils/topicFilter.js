@@ -24,7 +24,6 @@ const ON_TOPIC_PATTERNS = [
   /\b(wedding|weddings|weddin|church\s+wedding|bride|groom|ceremony|reception|vow|vows)\b/i,
   /\b(birthday|birthdays|bday|cake\s+smash|jubilee|celebration|celebrations)\b/i,
   /\b(engagement|engagements|proposal|propose|pre-wedding|prewedding|couple|couples)\b/i,
-  /\b(anniversary|anniversaries|silver\s+jubilee|golden\s+jubilee|vow\s+renewal)\b/i,
   /\b(baby|babies|newborn|infant|toddler)\b/i,
   /\b(festival|festivals|cultural|christmas|diwali|easter|lanterns|holiday|seasonal)\b/i,
   /\b(corporate|conference|summit|business\s+event|gala|headshot|headshots|brand\s+event)\b/i,

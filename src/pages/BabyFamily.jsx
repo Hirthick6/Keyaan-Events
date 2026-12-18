@@ -45,7 +45,7 @@ export default function BabyFamily() {
         text: 'From our newborn session to our son’s first birthday, Josh handled everything with such immense patience and warmth. The photos are pure magic.',
         author: 'Sophie & Mark — Family Clients',
       }}
-      quoteImage="/images/baby-family-img-3.jpg"
+      quoteImage="/images/photographys/baby-newborn-photography/2.jpg"
     />
   )
 }

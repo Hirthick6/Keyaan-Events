@@ -4,25 +4,25 @@
 export const heroSlides = [
   {
     id: 1,
-    image: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1920&q=90',
+    image: '/images/photographys/wedding-photography/1.jpg',
     title: 'Timeless',
     subtitle: 'Memories'
   },
   {
     id: 2,
-    image: '/images/hero-church-wedding.jpg',
+    image: '/images/photographys/wedding-photography/2.jpg',
     title: 'Your Story',
     subtitle: 'Beautifully Told'
   },
   {
     id: 3,
-    image: '/images/church-wedding-ceremony.jpg',
+    image: '/images/photographys/wedding-photography/3.jpg',
     title: 'Every Frame',
     subtitle: 'A Masterpiece'
   },
   {
     id: 4,
-    image: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1920&q=90',
+    image: '/images/photographys/engagement-photography/1.jpg',
     title: 'Love',
     subtitle: 'Captured Forever'
   }
@@ -31,16 +31,16 @@ export const heroSlides = [
 export const portfolioImages = [
   {
     id: 1,
-    src: '/images/hero-church-wedding.jpg',
-    srcLarge: '/images/hero-church-wedding.jpg',
+    src: '/images/photographys/wedding-photography/1.jpg',
+    srcLarge: '/images/photographys/wedding-photography/1.jpg',
     title: 'Cathedral Church Vows',
     category: 'wedding',
     aspect: 'landscape'
   },
   {
     id: 2,
-    src: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=85',
-    srcLarge: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1600&q=90',
+    src: '/images/photographys/model-fashion-photography/1.jpg',
+    srcLarge: '/images/photographys/model-fashion-photography/1.jpg',
     title: 'Editorial Portrait',
     category: 'portrait',
     aspect: 'portrait'
@@ -55,16 +55,16 @@ export const portfolioImages = [
   },
   {
     id: 4,
-    src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=85',
-    srcLarge: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1600&q=90',
+    src: '/images/photographys/corporate-event-photography/1.jpg',
+    srcLarge: '/images/photographys/corporate-event-photography/1.jpg',
     title: 'Corporate Gala',
     category: 'event',
     aspect: 'landscape'
   },
   {
     id: 5,
-    src: '/images/church-wedding-ceremony.jpg',
-    srcLarge: '/images/church-wedding-ceremony.jpg',
+    src: '/images/photographys/wedding-photography/2.jpg',
+    srcLarge: '/images/photographys/wedding-photography/2.jpg',
     title: 'Church Ceremony Vows',
     category: 'wedding',
     aspect: 'portrait'
@@ -95,8 +95,8 @@ export const portfolioImages = [
   },
   {
     id: 9,
-    src: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=85',
-    srcLarge: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=90',
+    src: '/images/photographys/wedding-photography/3.jpg',
+    srcLarge: '/images/photographys/wedding-photography/3.jpg',
     title: 'Wedding Kiss',
     category: 'wedding',
     aspect: 'landscape'
@@ -119,8 +119,8 @@ export const portfolioImages = [
   },
   {
     id: 12,
-    src: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=85',
-    srcLarge: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1600&q=90',
+    src: '/images/photographys/birthday-celebrations/1.jpg',
+    srcLarge: '/images/photographys/birthday-celebrations/1.jpg',
     title: 'Birthday Bash',
     category: 'event',
     aspect: 'landscape'

@@ -25,44 +25,6 @@ export const services = [
     features: ['Full Day Coverage', 'Engagement Session', 'Premium Album', 'Highlight Film']
   },
   {
-    id: 2,
-    title: 'Celebration Photography',
-    description: 'Documenting birthdays, anniversaries, and family milestones with joy and artistry.',
-    icon: 'event',
-    features: ['Milestone Birthdays', 'Anniversary Jubilees', 'Family Candids', 'Digital Gallery']
-  },
-  {
-    id: 3,
-    title: 'Baby & Family Sessions',
-    description: 'Gentle, natural-light portraits capturing the tender early years of parenthood.',
-    icon: 'portrait',
-    features: ['Newborn Sessions', 'First Birthday Cake Smash', 'Outdoor Family Portraits', 'Heirloom Prints']
-  },
-  {
-    id: 4,
-    title: 'Cultural Festivals',
-    description: 'Honoring heritage, sacred rituals, and vibrant celebrations with deep cultural sensitivity.',
-    icon: 'commercial',
-    features: ['Pongal & Tamil New Year', 'Diwali & Temple Festivals', 'Traditional Details', 'Family Portraits']
-  }
-]
-
-export const testimonials = [
-  {
-    id: 1,
-    quote: 'Keyaan Events captured our wedding with such artistry. Every photo tells our love story beautifully.',
-    author: 'Eleanor & James',
-    role: 'Wedding Clients',
-    image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80'
-  },
-  {
-    id: 2,
-    quote: 'The celebration photos were breathtaking. The family portraits captured four generations together.',
-    author: 'David & Margaret',
-    role: 'Anniversary Clients',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80'
-  },
-  {
     id: 3,
     quote: 'Professional, creative, and incredibly warm with the children. The portraits exceeded all expectations.',
     author: 'Sophie & Mark',

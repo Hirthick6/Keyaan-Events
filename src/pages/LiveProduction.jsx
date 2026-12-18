@@ -10,24 +10,28 @@ const productionPillars = [
     title: 'Multi-Camera Production',
     description:
       'Synchronized multi-angle camera setups for live weddings, cultural concerts, corporate town halls, and television broadcasts.',
+    image: '/images/photographys/live-media-camera-production/1.jpg',
   },
   {
     icon: MonitorPlay,
     title: 'Live Event Production',
     description:
       'Real-time video switching, IMAG feeds to stage LED walls, and uninterrupted live coverage for large audiences.',
+    image: '/images/photographys/live-media-camera-production/2.jpg',
   },
   {
     icon: Layers,
     title: 'Stage & Technical Production',
     description:
       'Integrated stage trussing, lighting cues, audio-visual synchronization, and show-calling by seasoned technicians.',
+    image: '/images/photographys/live-media-camera-production/3.jpg',
   },
   {
     icon: Mic2,
     title: 'Corporate Event Production',
     description:
       'Turnkey technical production for Chennai corporate annual days, product launches, award nights, and dealer conferences.',
+    image: '/images/photographys/live-media-camera-production/4.jpg',
   },
 ]
 
@@ -38,7 +42,7 @@ export default function LiveProduction() {
       <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=1400&q=80')" }}
+          style={{ backgroundImage: "url('/images/photographys/live-media-camera-production/1.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/80 via-deep-charcoal/70 to-deep-charcoal" />
 
@@ -81,6 +85,9 @@ export default function LiveProduction() {
               return (
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} key={pillar.title}>
                   <div className="bg-white/75 border border-[#D8B77A]/35 p-8 h-full flex flex-col">
+                    <div className="aspect-[16/9] -mx-8 -mt-8 mb-7 overflow-hidden bg-deep-charcoal">
+                      <img src={pillar.image} alt={pillar.title} className="w-full h-full object-cover" loading="lazy" />
+                    </div>
                     <div className="w-12 h-12 border border-gold/40 bg-gold/10 flex items-center justify-center text-gold mb-5">
                       <Icon className="w-5 h-5" />
                     </div>

@@ -45,7 +45,7 @@ export default function Engagement() {
         text: 'Josh helped coordinate the secret vantage point with absolute discretion. The photos of Sophie’s tearful reaction and our sunset walk are beyond anything we could have dreamed of.',
         author: 'Sophie & Oliver — Engaged Couple',
       }}
-      quoteImage="/images/engagement-img-3.jpg"
+      quoteImage="/images/photographys/engagement-photography/2.jpg"
     />
   )
 }

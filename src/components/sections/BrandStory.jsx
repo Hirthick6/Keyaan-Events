@@ -96,8 +96,8 @@ export default function BrandStory() {
               {/* Main Image */}
               <div className="image-reveal aspect-[3/4] overflow-hidden">
                 <img
-                  src="/images/church-wedding-ceremony.jpg"
-                  alt="Traditional British church wedding ceremony at the altar by Keyaan Events"
+                  src="/images/photographys/wedding-photography/2.jpg"
+                  alt="Keyaan Events wedding photography"
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />
@@ -112,8 +112,8 @@ export default function BrandStory() {
               >
                 <div className="image-reveal w-full h-full overflow-hidden">
                   <img
-                    src="/images/church-wedding-altar.jpg"
-                    alt="Bride and groom at the sacred church altar"
+                    src="/images/photographys/wedding-photography/3.jpg"
+                    alt="Keyaan Events wedding celebration"
                     className="w-full h-full object-cover"
                     loading="lazy"
                   />

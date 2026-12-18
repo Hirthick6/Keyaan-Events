@@ -44,7 +44,7 @@ export default function Maternity() {
         text: 'I was hesitant about how I would look at 32 weeks, but Josh made me feel like an editorial goddess. The photos are pure art.',
         author: 'Charlotte & James — Maternity Commission',
       }}
-      quoteImage="/images/Maternity-Photography-img-3.jpg"
+      quoteImage="/images/photographys/maternity-photography/2.jpg"
     />
   )
 }

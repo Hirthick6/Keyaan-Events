@@ -63,7 +63,7 @@ export default function SpecialOffers() {
       <section className="relative overflow-hidden bg-[#16120F] text-center pt-28 pb-14 sm:pt-36 sm:pb-16 px-6 border-b border-[#D8B77A]/30">
         <div className="absolute inset-0 z-0 opacity-30 mix-blend-luminosity">
           <img
-            src="/images/hero-church-wedding.jpg"
+            src="/images/photographys/wedding-photography/1.jpg"
             alt="Keyaan Events Celebrations"
             className="w-full h-full object-cover object-center scale-105"
           />
@@ -131,7 +131,7 @@ export default function SpecialOffers() {
             {validOffers.map((offer, idx) => {
               const discount = Number(offer.discountPercent) || 0
               const targetCat = offer.category || (Array.isArray(offer.categories) && offer.categories[0]) || 'weddings'
-              const resolvedImage = offer.bannerImage || getCategoryHeroImage(targetCat) || '/images/hero-church-wedding.jpg'
+              const resolvedImage = offer.bannerImage || getCategoryHeroImage(targetCat) || '/images/photographys/wedding-photography/1.jpg'
               const bookingLink = `/check-availability?offer=${encodeURIComponent(offer.title)}&type=${encodeURIComponent(targetCat)}`
 
               // Formatted date string
@@ -157,7 +157,7 @@ export default function SpecialOffers() {
                       loading="lazy"
                       className="w-full h-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-105"
                       onError={(e) => {
-                        const fallback = getCategoryHeroImage(targetCat) || '/images/hero-church-wedding.jpg'
+                const fallback = getCategoryHeroImage(targetCat) || '/images/photographys/wedding-photography/1.jpg'
                         if (e.target.src !== fallback) {
                           e.target.src = fallback
                         }

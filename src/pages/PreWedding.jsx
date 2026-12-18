@@ -46,7 +46,7 @@ export default function PreWedding() {
         text: 'Our pre-wedding shoot was an experience in itself. Josh found the most breathtaking vantage points and made us feel so completely natural in front of the lens.',
         author: 'Anjali & Ravi — Couple Portrait',
       }}
-      quoteImage="https://images.unsplash.com/photo-1529636798458-92182e662485?w=900&q=80"
+      quoteImage="/images/photographys/engagement-photography/3.jpg"
     />
   )
 }

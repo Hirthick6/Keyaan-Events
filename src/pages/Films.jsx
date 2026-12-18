@@ -12,7 +12,7 @@ const filmShowcases = [
     category: 'Wedding Film',
     location: 'Countryside Estate & Historic Chapel',
     duration: '4:45 min',
-    thumbnail: '/images/hero-church-wedding.jpg',
+    thumbnail: '/images/photographys/wedding-photography/1.jpg',
     synopsis: 'An intimate countryside wedding combining historic stone chapel vows, acoustic melodies, and a joyful twilight lantern celebration.',
   },
   {
@@ -21,7 +21,7 @@ const filmShowcases = [
     category: 'Pre-Wedding Cinema',
     location: 'River Promenade & Classic Colonnades',
     duration: '3:15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=1000&q=80',
+    thumbnail: '/images/photographys/engagement-photography/1.jpg',
     synopsis: 'Windblown hair, golden river reflections, and historic architecture. An intimate visual poem exploring their love story.',
   },
   {
@@ -30,16 +30,16 @@ const filmShowcases = [
     category: 'Celebration Film',
     location: 'Private Garden Estate',
     duration: '2:50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1000&q=80',
+    thumbnail: '/images/photographys/birthday-celebrations/1.jpg',
     synopsis: 'Laughter, clapping hands, grandparents wiping tears of joy, and a baby discovering the delight of smashing his first birthday cake.',
   },
   {
     id: 4,
     title: 'Silver Promises: 25 Years of Grace',
-    category: 'Anniversary Film',
+    category: 'Family Film',
     location: 'Historic Private Residence',
     duration: '4:10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1000&q=80',
+    thumbnail: '/images/photographys/baby-newborn-photography/1.jpg',
     synopsis: 'A tribute to a quarter century of unwavering partnership, told through vintage family photographs and heartfelt toasts from three generations.',
   },
 ]
@@ -303,7 +303,7 @@ export default function Films() {
             Let Us Tell Your Story on Film
           </h2>
           <p className="text-ivory/70 text-body-md font-light mb-10 leading-relaxed">
-            From 60-second social highlights to full-length 45-minute documentary features, we produce cinema you will rewatch on every anniversary.
+            From 60-second social highlights to full-length 45-minute documentary features, we produce cinema you will rewatch for years to come.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
