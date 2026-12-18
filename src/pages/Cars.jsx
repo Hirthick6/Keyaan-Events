@@ -12,7 +12,7 @@ export default function Cars() {
       filterCategory="car-photography"
       description={[
         'Automotive photography demands mastery over curvature, metallic reflections, and dynamic velocity on the open road.',
-        'We shoot bespoke location editorials on winding countryside passes, private airstrips, and urban architectural backdrops across the United Kingdom.',
+        'We shoot bespoke location editorials on winding countryside passes, private airstrips, and urban architectural backdrops across the Tamil Nadu.',
         'Using polarized optics, light painting, and rolling shutter rigs, we accentuate every aerodynamic contour, polished alloy, and handcrafted cockpit stitch with editorial reverence.',
       ]}
       chapters={[

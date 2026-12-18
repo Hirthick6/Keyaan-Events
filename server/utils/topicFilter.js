@@ -27,7 +27,6 @@ const ON_TOPIC_PATTERNS = [
   /\b(anniversary|anniversaries|silver\s+jubilee|golden\s+jubilee|vow\s+renewal)\b/i,
   /\b(baby|babies|newborn|infant|toddler)\b/i,
   /\b(festival|festivals|cultural|christmas|diwali|easter|lanterns|holiday|seasonal)\b/i,
-  /\b(mother'?s\s+day|father'?s\s+day)\b/i,
   /\b(corporate|conference|summit|business\s+event|gala|headshot|headshots|brand\s+event)\b/i,
   /\b(family|families|parents|children|kids|grandparents|multi-generational|heirloom)\b/i,
   /\b(maternity|pregnancy|pregnant|expecting|baby\s+bump)\b/i,

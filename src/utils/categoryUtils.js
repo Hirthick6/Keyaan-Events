@@ -10,8 +10,6 @@ export const PHOTOGRAPHY_CATEGORIES = [
   { id: 'anniversary', label: 'Anniversary Photography', canonical: 'anniversary' },
   { id: 'baby-family', label: 'Baby & Newborn Photography', canonical: 'baby-family' },
   { id: 'festivals', label: 'Festival & Cultural Celebrations', canonical: 'festivals' },
-  { id: 'mothers-day', label: "Mother's Day Photography", canonical: 'mothers-day' },
-  { id: 'fathers-day', label: "Father's Day Photography", canonical: 'fathers-day' },
   { id: 'corporate-events', label: 'Corporate Event Photography', canonical: 'corporate-events' },
   { id: 'family', label: 'Family Photography', canonical: 'family' },
   { id: 'maternity', label: 'Maternity Photography', canonical: 'maternity' },
@@ -36,8 +34,6 @@ export function normalizeCategoryKey(raw) {
   if (['anniversary', 'anniversary-shoot'].includes(s)) return 'anniversary'
   if (['baby-family', 'baby-and-family', 'baby-newborn-maternity'].includes(s)) return 'baby-family'
   if (['festivals', 'cultural-celebrations', 'christmas'].includes(s)) return 'festivals'
-  if (['mothers-day', "mother's-day", 'mothersday'].includes(s)) return 'mothers-day'
-  if (['fathers-day', "father's-day", 'fathersday'].includes(s)) return 'fathers-day'
   if (['corporate-events', 'portraits', 'portrait', 'corporate'].includes(s)) return 'corporate-events'
   if (['family', 'family-shoot'].includes(s)) return 'family'
   if (['maternity', 'maternity-shoot'].includes(s)) return 'maternity'

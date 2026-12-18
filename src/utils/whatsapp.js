@@ -2,21 +2,23 @@ import { siteConfig } from '../data/siteConfig.js'
 
 /**
  * ============================================================
- * CENTRALIZED WHATSAPP INTEGRATION — Keyaan Events (UK)
- * Official WhatsApp Number: +44 7988 827057
- * Official Click-to-Chat Path: https://wa.me/447988827057
+ * CENTRALIZED WHATSAPP INTEGRATION — Keyaan Events (Chennai & Madurai, Tamil Nadu)
+ * Official WhatsApp Numbers: 7639785915 / 9585753365
+ * Official Click-to-Chat Path: https://wa.me/917639785915
  * ============================================================
  */
 
-export const DEFAULT_WHATSAPP_DISPLAY = '+44 7988 827057'
-export const DEFAULT_WHATSAPP_DIGITS = '447988827057'
+export const DEFAULT_WHATSAPP_DISPLAY = '7639785915'
+export const SECONDARY_WHATSAPP_DISPLAY = '9585753365'
+export const DEFAULT_WHATSAPP_DIGITS = '917639785915'
+export const SECONDARY_WHATSAPP_DIGITS = '919585753365'
 
 /**
  * Strips all non-digit characters to return the standardized international digits string for wa.me.
  * Handles inputs like:
- *   "+44 7988 827057" -> "447988827057"
- *   "07988 827057"    -> "447988827057" (UK local to international)
- *   "https://wa.me/447988827057" -> "447988827057"
+ *   "7639785915" -> "917639785915"
+ *   "07988 827057"    -> "917639785915" (UK local to international)
+ *   "https://wa.me/917639785915" -> "917639785915"
  */
 export function getCleanWhatsAppNumber(rawNumber) {
   if (!rawNumber) return DEFAULT_WHATSAPP_DIGITS
@@ -32,9 +34,14 @@ export function getCleanWhatsAppNumber(rawNumber) {
 
   const digits = str.replace(/[^0-9]/g, '')
 
-  // Handle standard UK 11-digit local format: 07xxxxxxxxx -> 447xxxxxxxxx
+  // Handle standard Indian 10-digit local format: 7639785915 -> 917639785915
+  if (digits.length === 10) {
+    return '91' + digits
+  }
+
+  // Handle 11-digit with leading 0: 07639785915 -> 917639785915
   if (digits.startsWith('0') && digits.length === 11) {
-    return '44' + digits.slice(1)
+    return '91' + digits.slice(1)
   }
 
   return digits || DEFAULT_WHATSAPP_DIGITS

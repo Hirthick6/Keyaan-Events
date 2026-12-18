@@ -55,14 +55,7 @@ export const imageCredits = [
     description: 'Christmas gatherings, Diwali lights and diyas, Eid celebrations, Holi colors, and Easter events',
     keywords: ['Christmas', 'Diwali', 'Eid', 'Holi', 'Easter', 'cultural celebration', 'community traditions'],
   },
-  {
-    id: 'mothers-day',
-    category: "Mother's Day Sessions",
-    source: 'Unsplash',
-    license: 'Unsplash Free Commercial License',
-    description: 'Mothers with newborns, spring flowers, multigenerational maternal portraits',
-    keywords: ['mothers day', 'motherhood', 'maternal love', 'spring garden', 'family heirloom'],
-  },
+
   {
     id: 'studio-concept',
     category: 'Studio Concept Previews',

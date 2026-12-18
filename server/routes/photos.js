@@ -71,8 +71,6 @@ function normalizeCategory(cat) {
   if (s === 'anniversary' || s === 'anniversary-shoot') return 'anniversary'
   if (s === 'baby-family' || s === 'baby-and-family' || s === 'baby-newborn-maternity') return 'baby-family'
   if (s === 'festivals' || s === 'cultural-celebrations' || s === 'christmas') return 'festivals'
-  if (s === 'mothers-day' || s === "mother's-day" || s === 'mothersday') return 'mothers-day'
-  if (s === 'fathers-day' || s === "father's-day" || s === 'fathersday') return 'fathers-day'
   if (s === 'corporate-events' || s === 'portraits' || s === 'portrait' || s === 'corporate') return 'corporate-events'
   if (s === 'family' || s === 'family-shoot') return 'family'
   if (s === 'maternity' || s === 'maternity-shoot') return 'maternity'

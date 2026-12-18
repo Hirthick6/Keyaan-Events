@@ -21,7 +21,7 @@ const additionalTestimonials = [
     id: 8,
     name: 'Siddharth & Priya',
     event: 'Grand Engagement & Sangeet',
-    location: 'London Luxury Venue',
+    location: 'Chennai Luxury Venue',
     rating: 5,
     review:
       'We wanted energetic documentary coverage for our celebrations without intrusive lights or posing. Josh and the team were discreet, punctual, and delivered photos that exceeded all our expectations.',
@@ -96,7 +96,7 @@ export default function TestimonialsPage() {
             transition={{ duration: 0.7, delay: 0.25 }}
             className="text-[#FAF4EA]/90 text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto drop-shadow-[0_1px_4px_rgba(0,0,0,0.4)] mb-8"
           >
-            Real stories, heartfelt words, and timeless memories shared by the couples and families who have welcomed us into their sacred celebrations across the United Kingdom.
+            Real stories, heartfelt words, and timeless memories shared by the couples and families who have welcomed us into their sacred celebrations across the Tamil Nadu.
           </motion.p>
 
           {/* Social Proof Badges */}

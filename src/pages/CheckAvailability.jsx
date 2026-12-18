@@ -17,17 +17,15 @@ const eventTypeOptions = [
   'Pre-Wedding',
   'Engagement',
   'Birthday',
-  'Baby Celebration',
+  'Baby & Naming Ceremony',
   'Anniversary',
-  'Family',
-  'Festival',
-  "Mother's Day",
-  "Father's Day",
-  'Corporate',
-  'Portrait',
-  'Sports Photography',
-  'Product Photography',
-  'Car & Vehicle Photography',
+  'Family Celebration',
+  'Cultural & Temple Festival',
+  'LED Wall Services',
+  'Event Management',
+  'Equipment Rental (360° / Pyro / Paper Blast)',
+  'Reality Show / Multi-Camera Production',
+  'Corporate Event',
   'Reels & Video Shoots',
   'Model & Fashion Photography',
   'Other',
@@ -42,10 +40,13 @@ const packageOptions = [
 
 const requirementOptions = [
   'Candid & Traditional Photography',
+  'LED Wall Services (Indoor / Outdoor)',
+  'Event Management & Stage Decor',
+  '360° Rotating Camera Rental',
+  'Pyrotechnics / Paper Blast Rental',
+  'Multi-Camera / Reality Show Production',
   'Cinematic 4K Wedding / Event Film',
   'Drone Aerial Cinematography',
-  'Handcrafted Italian Photo Album',
-  'Pre-Event Teaser Reel (48hr Delivery)',
 ]
 
 export default function CheckAvailability() {
@@ -61,7 +62,7 @@ export default function CheckAvailability() {
     phone: '',
     eventType: 'Wedding',
     date: '',
-    location: '',
+    location: 'Chennai',
     guestCount: '',
     packagePreference: 'Premium Collection (Most Popular — Full Day)',
     requirements: ['Candid & Traditional Photography'],
@@ -162,7 +163,7 @@ export default function CheckAvailability() {
     setLoading(true)
     setErrorMsg('')
 
-    // 1. Format complete WhatsApp message and URL (+44 7988 827057)
+    // 1. Format complete WhatsApp message and URL (7639785915)
     const formattedMessage = formatAvailabilityMessage(formData, studioName)
     const targetWhatsappUrl = getWhatsAppUrl(studioWhatsapp, formattedMessage)
 
@@ -314,7 +315,7 @@ export default function CheckAvailability() {
                         required
                         value={formData.name}
                         onChange={handleChange}
-                        placeholder="e.g. Eleanor & James"
+                        placeholder="e.g. Karthik & Priya"
                         className="w-full bg-ivory border border-champagne px-4 py-3 text-charcoal text-sm focus:outline-none focus:border-muted-gold transition-colors font-sans"
                       />
                     </div>
@@ -329,14 +330,14 @@ export default function CheckAvailability() {
                         required
                         value={formData.email}
                         onChange={handleChange}
-                        placeholder="eleanor@example.co.uk"
+                        placeholder="karthik@example.com"
                         className="w-full bg-ivory border border-champagne px-4 py-3 text-charcoal text-sm focus:outline-none focus:border-muted-gold transition-colors font-sans"
                       />
                     </div>
 
                     <div>
                       <label className="block text-xs uppercase tracking-wider text-charcoal font-nav font-medium mb-2">
-                        Phone / WhatsApp *
+                        Mobile Number *
                       </label>
                       <input
                         type="tel"
@@ -344,7 +345,7 @@ export default function CheckAvailability() {
                         required
                         value={formData.phone}
                         onChange={handleChange}
-                        placeholder="+44 7988 827057"
+                        placeholder="7639785915"
                         className="w-full bg-ivory border border-champagne px-4 py-3 text-charcoal text-sm focus:outline-none focus:border-muted-gold transition-colors font-sans"
                       />
                     </div>
@@ -392,17 +393,19 @@ export default function CheckAvailability() {
 
                     <div>
                       <label className="block text-xs uppercase tracking-wider text-charcoal font-nav font-medium mb-2">
-                        Event Location / Venue *
+                        Event Location *
                       </label>
-                      <input
-                        type="text"
+                      <select
                         name="location"
                         required
                         value={formData.location}
                         onChange={handleChange}
-                        placeholder="e.g. Country Manor Estate / Botanical Gardens / Historic Chapel"
                         className="w-full bg-ivory border border-champagne px-4 py-3 text-charcoal text-sm focus:outline-none focus:border-muted-gold transition-colors font-sans"
-                      />
+                      >
+                        <option value="Chennai">Chennai</option>
+                        <option value="Madurai">Madurai</option>
+                        <option value="Other Tamil Nadu Locations">Other Tamil Nadu Locations</option>
+                      </select>
                     </div>
 
                     <div>
@@ -492,7 +495,7 @@ export default function CheckAvailability() {
                   />
                 </div>
 
-                {/* Action Buttons: Both redirect to +44 7988 827057 on WhatsApp */}
+                {/* Action Buttons: Both redirect to 7639785915 on WhatsApp */}
                 <div className="pt-4 flex flex-col sm:flex-row items-center gap-4">
                   <button
                     type="submit"
@@ -513,11 +516,21 @@ export default function CheckAvailability() {
                     type="button"
                     onClick={handleWhatsAppButtonClick}
                     disabled={loading}
-                    className="w-full sm:w-auto px-8 py-4 bg-[#25D366] text-deep-black font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#20ba5a] transition-all flex items-center justify-center gap-2 shadow-sm"
+                    className="w-full sm:w-auto px-6 py-4 bg-[#25D366] text-deep-black font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#20ba5a] transition-all flex items-center justify-center gap-2 shadow-sm"
                   >
                     <WhatsAppIcon className="w-4 h-4 fill-current" />
-                    <span>Send Enquiry via WhatsApp</span>
+                    <span>WhatsApp (7639785915)</span>
                   </button>
+
+                  <a
+                    href={getWhatsAppUrl('919585753365', formatAvailabilityMessage(formData, studioName))}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto px-6 py-4 border border-[#25D366] text-charcoal font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#25D366] hover:text-deep-black transition-all flex items-center justify-center gap-2 shadow-sm"
+                  >
+                    <WhatsAppIcon className="w-4 h-4 fill-current" />
+                    <span>WhatsApp (9585753365)</span>
+                  </a>
                 </div>
               </form>
             </div>

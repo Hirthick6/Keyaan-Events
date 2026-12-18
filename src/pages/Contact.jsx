@@ -391,7 +391,7 @@ export default function Contact() {
                           name="phone"
                           value={formData.phone}
                           onChange={handleChange}
-                          placeholder="+44 7988 827057"
+                          placeholder="7639785915"
                           className={`w-full bg-ivory border px-4 py-3 text-charcoal text-sm focus:outline-none transition-colors ${
                             validationErrors.phone ? 'border-red-500 focus:border-red-600' : 'border-champagne focus:border-gold'
                           }`}

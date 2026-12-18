@@ -19,8 +19,6 @@ const DARK_HERO_ROUTES = [
   '/portraits',
   '/festivals',
   '/corporate-events',
-  '/mothers-day',
-  '/fathers-day',
   '/family',
   '/maternity',
   '/graduations',
@@ -37,8 +35,12 @@ const DARK_HERO_ROUTES = [
   '/model-shoot',
   '/portfolio',
   '/films',
-  '/special-offers',
-  '/offers',
+  '/services/event-management',
+  '/services/led-wall',
+  '/services/live-production',
+  '/services/corporate-production',
+  '/rentals',
+  '/reality-shows',
   '/testimonials',
   '/about',
   '/contact',
@@ -56,7 +58,11 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileOpen, setIsMobileOpen] = useState(false)
   const [activeDropdown, setActiveDropdown] = useState(null)
-  const [mobileExpanded, setMobileExpanded] = useState({ '/celebrations': false, '/portfolio': false })
+  const [mobileExpanded, setMobileExpanded] = useState({
+    '/portfolio': false,
+    '/services/event-management': false,
+    '/rentals': false,
+  })
   const location = useLocation()
   const navContainerRef = useRef(null)
 
@@ -140,10 +146,10 @@ export default function Navbar() {
       >
         <div
           ref={navContainerRef}
-          className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-6 xl:px-10 flex items-center justify-between gap-2 lg:gap-3 xl:gap-5"
+          className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-6 xl:px-10 flex items-center justify-between lg:grid lg:grid-cols-[max-content_minmax(0,1fr)_max-content] lg:items-center lg:gap-4 xl:gap-8"
         >
           {/* Column 1: Logo & Studio Name (Left Aligned) */}
-          <div className="shrink-0 flex items-center">
+          <div className="shrink-0 flex items-center whitespace-nowrap">
             <Link
               to="/"
               className="group flex items-center gap-2 sm:gap-2.5"
@@ -152,10 +158,10 @@ export default function Navbar() {
               <img
                 src="/Logo.png"
                 alt={studioName}
-                className="h-10 sm:h-12 lg:h-11 xl:h-14 w-auto object-contain transition-all duration-300 group-hover:scale-105 shrink-0"
+                className="h-10 sm:h-11 xl:h-12 w-auto object-contain transition-all duration-300 group-hover:scale-105 shrink-0"
               />
               <span
-                className={`font-serif text-[13.5px] sm:text-base lg:text-[1.05rem] xl:text-[1.28rem] 2xl:text-[1.48rem] tracking-[0.05em] xl:tracking-[0.07em] uppercase whitespace-nowrap transition-colors duration-300 font-normal shrink-0 ${isLightMode
+                className={`font-serif text-[13.5px] sm:text-base lg:text-[1.05rem] xl:text-[1.22rem] 2xl:text-[1.35rem] tracking-[0.06em] uppercase whitespace-nowrap transition-colors duration-300 font-normal shrink-0 ${isLightMode
                   ? 'text-charcoal'
                   : 'text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]'
                   }`}
@@ -165,9 +171,9 @@ export default function Navbar() {
             </Link>
           </div>
 
-          {/* Column 2: Navigation Links (Centered with balanced spacing) */}
+          {/* Column 2: Navigation Links (Centered with adequate width, zero overlap) */}
           <nav
-            className="hidden lg:flex items-center justify-center gap-0.5 lg:gap-1 xl:gap-2 2xl:gap-3 flex-1 min-w-0 mx-1 lg:mx-2 xl:mx-4"
+            className="hidden lg:flex items-center justify-center gap-2 lg:gap-3 xl:gap-5 2xl:gap-7 min-w-0 whitespace-nowrap"
             role="navigation"
             aria-label="Main navigation"
           >
@@ -192,26 +198,49 @@ export default function Navbar() {
                   onMouseLeave={() => hasChildren && setActiveDropdown(null)}
                 >
                   {hasChildren ? (
-                    <Link
-                      to={item.path}
-                      onClick={() => setActiveDropdown(null)}
-                      aria-expanded={isOpen}
-                      aria-haspopup="true"
-                      className={`px-1.5 py-1 lg:px-2 lg:py-1.5 xl:px-3 xl:py-2 font-nav text-[11px] lg:text-[11.5px] xl:text-[13px] 2xl:text-[13.5px] uppercase tracking-[0.05em] lg:tracking-[0.06em] xl:tracking-[0.1em] transition-all duration-300 flex items-center gap-1 cursor-pointer rounded-sm whitespace-nowrap ${isOpen || isActive(item.path)
-                        ? isLightMode
-                          ? 'text-gold font-bold'
-                          : 'text-[#E5BA78] font-bold drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]'
-                        : isLightMode
-                          ? 'text-charcoal font-semibold hover:text-gold'
-                          : 'text-ivory font-medium hover:text-[#E5BA78] drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]'
-                        }`}
-                    >
-                      <span>{displayLabel}</span>
-                      <ChevronDown
-                        className={`w-3 h-3 xl:w-3.5 xl:h-3.5 transition-transform duration-300 shrink-0 ${isOpen ? 'rotate-180 text-gold' : 'opacity-80'
+                    item.path.startsWith('#') ? (
+                      <button
+                        type="button"
+                        onClick={(e) => toggleDropdown(item.path, e)}
+                        aria-expanded={isOpen}
+                        aria-haspopup="true"
+                        className={`px-2 py-1.5 xl:px-2.5 xl:py-2 font-nav text-[11.5px] xl:text-[13px] tracking-[0.08em] xl:tracking-[0.11em] uppercase transition-all duration-300 flex items-center gap-1 cursor-pointer rounded-sm whitespace-nowrap ${isOpen
+                          ? isLightMode
+                            ? 'text-gold font-bold'
+                            : 'text-[#E5BA78] font-bold drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]'
+                          : isLightMode
+                            ? 'text-charcoal font-semibold hover:text-gold'
+                            : 'text-ivory font-medium hover:text-[#E5BA78] drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]'
                           }`}
-                      />
-                    </Link>
+                      >
+                        <span>{displayLabel}</span>
+                        <ChevronDown
+                          className={`w-3 h-3 xl:w-3.5 xl:h-3.5 transition-transform duration-300 shrink-0 ${isOpen ? 'rotate-180 text-gold' : 'opacity-80'
+                            }`}
+                        />
+                      </button>
+                    ) : (
+                      <Link
+                        to={item.path}
+                        onClick={() => setActiveDropdown(null)}
+                        aria-expanded={isOpen}
+                        aria-haspopup="true"
+                        className={`px-2 py-1.5 xl:px-2.5 xl:py-2 font-nav text-[11.5px] xl:text-[13px] tracking-[0.08em] xl:tracking-[0.11em] uppercase transition-all duration-300 flex items-center gap-1 cursor-pointer rounded-sm whitespace-nowrap ${isOpen || isActive(item.path)
+                          ? isLightMode
+                            ? 'text-gold font-bold'
+                            : 'text-[#E5BA78] font-bold drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]'
+                          : isLightMode
+                            ? 'text-charcoal font-semibold hover:text-gold'
+                            : 'text-ivory font-medium hover:text-[#E5BA78] drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]'
+                          }`}
+                      >
+                        <span>{displayLabel}</span>
+                        <ChevronDown
+                          className={`w-3 h-3 xl:w-3.5 xl:h-3.5 transition-transform duration-300 shrink-0 ${isOpen ? 'rotate-180 text-gold' : 'opacity-80'
+                            }`}
+                        />
+                      </Link>
+                    )
                   ) : (
                     <Link
                       to={item.path}
@@ -315,9 +344,9 @@ export default function Navbar() {
             <div className="flex items-center justify-between px-6 py-5 border-b border-[#D8B77A]/30">
               <div className="flex items-center gap-2.5 sm:gap-3">
                 <img
-                  src={lightLogo}
+                  src="/Logo.png"
                   alt={studioName}
-                  className="h-12 w-auto object-contain" style={{ filter: 'brightness(0)' }}
+                  className="h-12 w-auto object-contain"
                 />
                 <span className="font-serif text-xl text-charcoal font-medium tracking-[0.08em] uppercase">
                   {String(studioName || 'Keyaan Events').toUpperCase()}
@@ -343,14 +372,29 @@ export default function Navbar() {
                     {hasChildren ? (
                       <div>
                         <div className="w-full flex items-center justify-between py-1">
-                          <Link
-                            to={item.path}
-                            onClick={() => setIsMobileOpen(false)}
-                            className={`font-serif text-2xl font-light tracking-wide transition-colors ${isActive(item.path) ? 'text-gold font-medium' : 'text-charcoal hover:text-gold'
-                              }`}
-                          >
-                            {item.label}
-                          </Link>
+                          {item.path.startsWith('#') ? (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setMobileExpanded((prev) => ({
+                                  ...prev,
+                                  [item.path]: !prev[item.path],
+                                }))
+                              }
+                              className="font-serif text-2xl font-light tracking-wide transition-colors text-charcoal hover:text-gold text-left"
+                            >
+                              {item.label}
+                            </button>
+                          ) : (
+                            <Link
+                              to={item.path}
+                              onClick={() => setIsMobileOpen(false)}
+                              className={`font-serif text-2xl font-light tracking-wide transition-colors ${isActive(item.path) ? 'text-gold font-medium' : 'text-charcoal hover:text-gold'
+                                }`}
+                            >
+                              {item.label}
+                            </Link>
+                          )}
                           <button
                             type="button"
                             onClick={() =>

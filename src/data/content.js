@@ -1,17 +1,18 @@
 export const studioInfo = {
   name: 'Keyaan Events',
-  tagline: 'Stories Worth Remembering',
-  description: 'Crafting visual stories that transcend time. Every frame, a masterpiece.',
-  founded: 2018,
-  location: 'KG House – Northampton, United Kingdom',
-  address: 'Unit H5/J, KG House, Northampton, Northamptonshire, NN5 7QS, United Kingdom',
-  email: 'Keyaan Eventsjose282@gmail.com',
-  phone: '+44 7988 827057',
-  whatsapp: '+44 7988 827057',
+  tagline: 'MAKING EVERY EVENT MEMORABLE',
+  description: 'Professional Event Management, LED Wall Services, Equipment Rentals & Multi-Camera Production Across Chennai, Madurai and Tamil Nadu.',
+  founded: 2019,
+  location: 'Chennai | Madurai | Tamil Nadu',
+  address: 'Chennai & Madurai, Tamil Nadu',
+  email: 'keyaanevents@gmail.com',
+  phone: '7639785915',
+  secondaryPhone: '9585753365',
+  whatsapp: '917639785915',
   social: {
-    instagram: 'https://instagram.com/joshphotography.uk',
-    facebook: 'https://facebook.com/joshphotography.uk',
-    whatsapp: 'https://wa.me/447988827057'
+    instagram: 'https://www.instagram.com/keyaan_events/',
+    facebook: '',
+    whatsapp: 'https://wa.me/917639785915'
   }
 }
 
@@ -35,14 +36,14 @@ export const services = [
     title: 'Baby & Family Sessions',
     description: 'Gentle, natural-light portraits capturing the tender early years of parenthood.',
     icon: 'portrait',
-    features: ['Newborn Sessions', 'First Birthday Cake Smash', 'UK Garden & Park Shoots', 'Heirloom Prints']
+    features: ['Newborn Sessions', 'First Birthday Cake Smash', 'Outdoor Family Portraits', 'Heirloom Prints']
   },
   {
     id: 4,
     title: 'Cultural Festivals',
     description: 'Honoring heritage, sacred rituals, and vibrant celebrations with deep cultural sensitivity.',
     icon: 'commercial',
-    features: ['Christmas & Holiday Events', 'Diwali & Eid Celebrations', 'Traditional Details', 'Family Portraits']
+    features: ['Pongal & Tamil New Year', 'Diwali & Temple Festivals', 'Traditional Details', 'Family Portraits']
   }
 ]
 
@@ -96,7 +97,7 @@ export const timeline = [
   {
     year: 2025,
     title: 'Studio Launch',
-    description: 'Preparing for the grand opening of our Northampton studio next month.'
+    description: 'Preparing for the grand opening of our Madurai studio next month.'
   }
 ]
 

@@ -11,8 +11,6 @@ import BabyFamily from './pages/BabyFamily'
 import Portraits from './pages/Portraits'
 import Festivals from './pages/Festivals'
 import CorporateEvents from './pages/CorporateEvents'
-import MothersDay from './pages/MothersDay'
-import FathersDay from './pages/FathersDay'
 import Graduations from './pages/Graduations'
 import Family from './pages/Family'
 import Maternity from './pages/Maternity'
@@ -29,6 +27,11 @@ import Reels from './pages/Reels'
 import Model from './pages/Model'
 import Contact from './pages/Contact'
 import CheckAvailability from './pages/CheckAvailability'
+import LedWallServices from './pages/LedWallServices'
+import EventManagement from './pages/EventManagement'
+import LiveProduction from './pages/LiveProduction'
+import Rentals from './pages/Rentals'
+import RealityShows from './pages/RealityShows'
 import NotFound from './pages/NotFound'
 import { CursorGlow } from './components/Effects/CursorGlow'
 
@@ -53,8 +56,6 @@ function App() {
           <Route path="model-photography" element={<Model />} />
           <Route path="model-shoot" element={<Model />} />
           <Route path="corporate-events" element={<CorporateEvents />} />
-          <Route path="mothers-day" element={<MothersDay />} />
-          <Route path="fathers-day" element={<FathersDay />} />
           <Route path="family" element={<Family />} />
           <Route path="maternity" element={<Maternity />} />
           <Route path="portfolio" element={<Portfolio />} />
@@ -62,6 +63,12 @@ function App() {
           <Route path="about" element={<About />} />
           <Route path="testimonials" element={<TestimonialsPage />} />
           <Route path="services" element={<ServicesPage />} />
+          <Route path="services/event-management" element={<EventManagement />} />
+          <Route path="services/led-wall" element={<LedWallServices />} />
+          <Route path="services/live-production" element={<LiveProduction />} />
+          <Route path="services/corporate-production" element={<LiveProduction />} />
+          <Route path="rentals" element={<Rentals />} />
+          <Route path="reality-shows" element={<RealityShows />} />
           <Route path="contact" element={<Contact />} />
           <Route path="check-availability" element={<CheckAvailability />} />
           <Route path="*" element={<NotFound />} />

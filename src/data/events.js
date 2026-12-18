@@ -112,54 +112,7 @@ export const eventCategories = [
       'Seasonal Community Harvest Celebrations',
     ],
   },
-  {
-    id: 'mothers-day',
-    title: "Mother's Day Sessions",
-    tagline: 'Celebrating the Heart of Every Home',
-    description:
-      'Heartfelt Mother’s Day portraits honoring mothers, grandmothers, and children with warm natural light, soft interactions, and timeless emotional storytelling.',
-    heroImage: '/images/mothersday-img-2.jpg',
-    path: '/mothers-day',
-    subcategories: [
-      'Mothers with Newborns',
-      'Mother & Child Connection',
-      'Generations of Mothers',
-      'Spring Garden Mini-Sessions',
-      'Handmade Gifts & Flowers',
-      'Emotional Candids',
-    ],
-  },
-  {
-    id: 'pre-wedding',
-    title: 'Pre-Wedding Love Stories',
-    tagline: 'Your Love Story, Beautifully Told',
-    description:
-      'Cinematic couple sessions across picturesque historic estates, rolling country gardens, and elegant architectural settings.',
-    heroImage: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=1200&q=80',
-    path: '/pre-wedding',
-    subcategories: [
-      'Architectural & Cityscape Couples',
-      'Rolling Countryside Sessions',
-      'Golden Hour Sunset Walks',
-      'Cinematic Concept Shoots',
-      'Historic Architecture Portraits',
-    ],
-  },
-  {
-    id: 'fathers-day',
-    title: "Father's Day Sessions",
-    tagline: 'Honoring the Pillars of Our Lives',
-    description:
-      'Capturing the understated warmth, laughter, and lifelong guidance between fathers, grandfathers, and their children.',
-    heroImage: '/images/fatherday-img-3.jpg',
-    path: '/fathers-day',
-    subcategories: [
-      'Father & Child Camaraderie',
-      'Grandfather & Grandchildren',
-      'Dignified Portraits',
-      'Family Legacy Moments',
-    ],
-  },
+
   {
     id: 'corporate',
     title: 'Corporate & Summits',

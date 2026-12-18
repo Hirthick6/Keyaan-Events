@@ -55,7 +55,7 @@ export default function SpecialOffers() {
   const title = offersSettings.title || 'Exclusive Photography Promotions'
   const subtitle =
     offersSettings.subtitle ||
-    'Discover our limited-time seasonal collections, featuring generous inclusions, complimentary bespoke upgrades, and priority calendar dates across the United Kingdom.'
+    'Discover our limited-time seasonal collections, featuring generous inclusions, complimentary bespoke upgrades, and priority calendar dates across the Tamil Nadu.'
 
   return (
     <div className="bg-[#F8F3EA] min-h-screen">

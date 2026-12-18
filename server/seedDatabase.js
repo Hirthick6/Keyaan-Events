@@ -131,7 +131,7 @@ const contentData = {
     storyBadge: '01 — OUR STORY',
     storyTitle: 'Capturing What Cannot Be Replaced',
     storyParagraph1:
-      'Keyaan Events was founded with a singular conviction: that life’s most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, the tear on a father’s cheek, and the warmth of hands held over decades.',
+      "Keyaan Events was founded with a singular conviction: that life's most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, and the warmth of hands held over decades.",
     storyParagraph2:
       'We believe that great photography is not about perfection or artificial performance; it is about presence. We observe with quiet reverence and gentle direction, giving couples and families the freedom to be wholly themselves while we capture heirloom imagery they will treasure for a lifetime.',
     storyImage:

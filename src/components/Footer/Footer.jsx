@@ -14,20 +14,23 @@ export default function Footer() {
   const currentYear = new Date().getFullYear()
 
   const studioName = settings.siteName || studio.name || siteConfig.studioName
-  const phone = studio.phone || siteConfig.phone
+  const phone = siteConfig.phone
+  const secondaryPhone = siteConfig.secondaryPhone
   const email = studio.email || siteConfig.email
-  const address = studio.address || siteConfig.address
-  const whatsapp = studio.whatsapp || siteConfig.whatsapp
+  const address = siteConfig.address
+  const whatsapp = siteConfig.whatsapp
   const copyrightText = settings.copyrightText || `© ${currentYear} ${studioName}. All rights reserved.`
-  const description = studio.description || siteConfig.shortDescription
-  const instagram = typeof social.instagram === 'object' ? social.instagram.url : (social.instagram || siteConfig.social.instagram)
-  const facebook = typeof social.facebook === 'object' ? social.facebook.url : (social.facebook || siteConfig.social.facebook)
+  const description = siteConfig.shortDescription
+  const instagram = siteConfig.social.instagram
+  const facebook = siteConfig.social.facebook
 
   const quickLinks = [
     { label: 'Home', path: '/' },
     { label: 'About', path: '/about' },
-    { label: 'Photography', path: '/portfolio' },
-    { label: 'Weddings', path: '/weddings' },
+    { label: 'Event Management', path: '/services/event-management' },
+    { label: 'LED Wall Services', path: '/services/led-wall' },
+    { label: 'Equipment Rentals', path: '/rentals' },
+    { label: 'Reality Shows', path: '/reality-shows' },
     { label: 'Client Testimonials', path: '/testimonials' },
     { label: 'Contact', path: '/contact' },
     { label: 'Check Availability', path: '/check-availability' },
@@ -53,9 +56,11 @@ export default function Footer() {
                   {String(studioName || 'Keyaan Events').toUpperCase()}
                 </h3>
               </Link>
-              <p className="text-body-sm text-ivory/50 leading-relaxed mb-6">
-                {description}. We preserve the emotions, the laughter,
-                and the quiet moments that make your celebrations unforgettable.
+              <p className="text-body-sm text-ivory/50 leading-relaxed mb-2">
+                {description}
+              </p>
+              <p className="text-[11px] uppercase tracking-[0.2em] text-gold/80 mb-6 font-medium">
+                {siteConfig.tagline}
               </p>
               <div className="flex items-center gap-4">
                 {instagram && (
@@ -147,6 +152,15 @@ export default function Footer() {
                   <Phone className="w-4 h-4 mt-0.5 text-gold/60 flex-shrink-0" />
                   {phone}
                 </a>
+                {secondaryPhone && (
+                  <a
+                    href={`tel:${secondaryPhone}`}
+                    className="flex items-start gap-3 text-body-sm text-ivory/50 hover:text-ivory transition-colors duration-300"
+                  >
+                    <Phone className="w-4 h-4 mt-0.5 text-gold/60 flex-shrink-0" />
+                    {secondaryPhone}
+                  </a>
+                )}
                 <a
                   href={`mailto:${email}`}
                   className="flex items-start gap-3 text-body-sm text-ivory/50 hover:text-ivory transition-colors duration-300"
@@ -192,7 +206,7 @@ export default function Footer() {
               Terms
             </Link>
             <span className="text-[0.7rem] text-ivory/40 tracking-wider flex items-center gap-1">
-              Northampton & Across the UK
+              Chennai | Madurai | Tamil Nadu
             </span>
           </div>
         </div>

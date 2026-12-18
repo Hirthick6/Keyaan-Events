@@ -1,0 +1,107 @@
+import { Link } from 'react-router-dom'
+import { Video, Layers, Mic2, MonitorPlay, ArrowRight, Phone } from 'lucide-react'
+import { motion } from 'framer-motion'
+import { getWhatsAppUrl } from '../utils/whatsapp'
+import { siteConfig } from '../data/siteConfig'
+
+const productionPillars = [
+  {
+    icon: Video,
+    title: 'Multi-Camera Production',
+    description:
+      'Synchronized multi-angle camera setups for live weddings, cultural concerts, corporate town halls, and television broadcasts.',
+  },
+  {
+    icon: MonitorPlay,
+    title: 'Live Event Production',
+    description:
+      'Real-time video switching, IMAG feeds to stage LED walls, and uninterrupted live coverage for large audiences.',
+  },
+  {
+    icon: Layers,
+    title: 'Stage & Technical Production',
+    description:
+      'Integrated stage trussing, lighting cues, audio-visual synchronization, and show-calling by seasoned technicians.',
+  },
+  {
+    icon: Mic2,
+    title: 'Corporate Event Production',
+    description:
+      'Turnkey technical production for Chennai corporate annual days, product launches, award nights, and dealer conferences.',
+  },
+]
+
+export default function LiveProduction() {
+  return (
+    <div className="bg-ivory text-charcoal">
+      {/* Dark Hero */}
+      <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
+        <div
+          className="absolute inset-0 bg-cover bg-center opacity-25"
+          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=1400&q=80')" }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/80 via-deep-charcoal/70 to-deep-charcoal" />
+
+        <div className="relative container-luxury px-6 lg:px-10 text-center max-w-4xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.25em] text-gold mb-4">
+            Chennai · Madurai · Tamil Nadu
+          </p>
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light tracking-wide text-ivory mb-6">
+            Live &amp; Multi-Camera Production
+          </h1>
+          <p className="text-body-lg text-ivory/75 max-w-2xl mx-auto leading-relaxed mb-8">
+            Broadcast-grade multi-camera setups, live switching, stage technical production, and corporate event execution backed by 7 years of field experience.
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <Link
+              to="/check-availability"
+              className="px-7 py-3.5 bg-gold text-deep-charcoal font-nav text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#E5BA78] transition-colors"
+            >
+              Book Production Team
+            </Link>
+            <a
+              href={getWhatsAppUrl(siteConfig.whatsapp, 'Hello Keyaan Events! I would like to enquire about Live & Multi-Camera Production.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-7 py-3.5 border border-ivory/30 text-ivory font-nav text-xs uppercase tracking-[0.18em] hover:border-gold hover:text-gold transition-colors inline-flex items-center gap-2"
+            >
+              <Phone className="w-3.5 h-3.5" />
+              WhatsApp Enquiry
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Pillars */}
+      <section className="section-padding">
+        <div className="container-luxury px-6 lg:px-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {productionPillars.map((pillar) => {
+              const Icon = pillar.icon
+              return (
+                <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} key={pillar.title}>
+                  <div className="bg-white/75 border border-[#D8B77A]/35 p-8 h-full flex flex-col">
+                    <div className="w-12 h-12 border border-gold/40 bg-gold/10 flex items-center justify-center text-gold mb-5">
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <h2 className="font-serif text-2xl text-charcoal mb-3">{pillar.title}</h2>
+                    <p className="text-body-sm text-charcoal/75 leading-relaxed mb-6 flex-1">
+                      {pillar.description}
+                    </p>
+                    <Link
+                      to="/check-availability"
+                      className="inline-flex items-center gap-2 text-xs font-nav uppercase tracking-[0.15em] text-gold hover:text-charcoal transition-colors"
+                    >
+                      Request Production Quote
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+                </motion.div>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+    </div>
+  )
+}

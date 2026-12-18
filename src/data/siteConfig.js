@@ -1,32 +1,34 @@
 // ============================================================
-// SITE CONFIGURATION — Keyaan Events (UNITED KINGDOM)
+// SITE CONFIGURATION — Keyaan Events (Chennai & Madurai, Tamil Nadu)
 // ============================================================
 
 export const siteConfig = {
   studioName: 'Keyaan Events',
-  tagline: 'Timeless Artistry & Unforgettable Celebrations',
-  shortDescription: 'Luxury Wedding & Celebration Photography',
+  tagline: 'MAKING EVERY EVENT MEMORABLE',
+  shortDescription: 'Event Management, LED Wall Services, Equipment Rentals & Multi-Camera Production',
   fullDescription:
-    'We preserve the laughter before the cake is cut, the silence before the vows, the tears of a parent, the excitement of a child, and the little moments nobody planned.',
-  phone: '+44 7988 827057',
-  whatsapp: '+44 7988 827057',
-  email: 'Keyaan Eventsjose282@gmail.com',
-  address: 'Unit H5/J, KG House, Northampton, Northamptonshire, NN5 7QS, United Kingdom',
-  operatingRegion: 'Available for commissions & destination events across the United Kingdom',
+    'Professional Event Management, LED Wall Services, Equipment Rentals & Multi-Camera Production Across Chennai, Madurai and Tamil Nadu.',
+  phone: '7639785915',
+  secondaryPhone: '9585753365',
+  whatsapp: '917639785915',
+  secondaryWhatsapp: '919585753365',
+  email: 'keyaanevents@gmail.com',
+  address: 'Chennai | Madurai | Tamil Nadu',
+  operatingRegion: 'Available across Chennai, Madurai and all over Tamil Nadu',
   mapUrl: '#',
-  foundedYear: 2018,
-  photographerName: 'Josh',
+  foundedYear: 2019,
+  photographerName: 'Keyaan Events',
   social: {
-    instagram: 'https://instagram.com/joshphotography.uk',
-    facebook: 'https://facebook.com/joshphotography.uk',
+    instagram: 'https://www.instagram.com/keyaan_events/',
+    facebook: '',
   },
   seo: {
-    defaultTitle: 'Keyaan Events | Luxury Wedding & Celebration Photography',
+    defaultTitle: 'Keyaan Events | Event Management, LED Wall & Multi-Camera Production — Chennai & Madurai',
     titleTemplate: '%s | Keyaan Events',
     defaultDescription:
-      'Premium wedding, celebration, family, and event photography. Warm cream aesthetics, elegant typography, and authentic storytelling.',
-    siteUrl: 'https://joshphotography.co.uk',
-    ogImage: '/images/hero-church-wedding.jpg',
+      'Professional Event Management, LED Wall Rental, 360° Camera & Equipment Rentals, Wedding Photography, and Multi-Camera Reality Show Production in Chennai, Madurai & Tamil Nadu.',
+    siteUrl: 'https://keyaanevents.in',
+    ogImage: '/images/keyaan-led-banner.jpg',
   },
 }
 
@@ -43,8 +45,6 @@ export const navigation = [
       { label: 'Anniversary Photography', path: '/anniversary' },
       { label: 'Baby & Newborn Photography', path: '/baby-family' },
       { label: 'Festival & Cultural Celebrations', path: '/festivals' },
-      { label: "Mother's Day Photography", path: '/mothers-day' },
-      { label: "Father's Day Photography", path: '/fathers-day' },
       { label: 'Corporate Event Photography', path: '/corporate-events' },
       { label: 'Family Photography', path: '/family' },
       { label: 'Maternity Photography', path: '/maternity' },
@@ -52,6 +52,34 @@ export const navigation = [
       { label: 'Model & Fashion Photography', path: '/model-photography' },
     ],
   },
-  { label: 'Client Testimonials', path: '/testimonials' },
-  { label: 'Contact', path: '/contact' },
+  {
+    label: 'Services',
+    path: '/services/event-management',
+    children: [
+      { label: 'Event Management', path: '/services/event-management' },
+      { label: 'LED Wall Services', path: '/services/led-wall' },
+      { label: 'Live & Multi-Camera Production', path: '/services/live-production' },
+      { label: 'Corporate Event Production', path: '/services/corporate-production' },
+    ],
+  },
+  {
+    label: 'Rentals',
+    path: '/rentals',
+    children: [
+      { label: 'Flex Frame Rental', path: '/rentals#flex-frame' },
+      { label: '360° Rotating Camera Rental', path: '/rentals#360-camera' },
+      { label: 'Pyrotechnic Equipment Rental', path: '/rentals#pyrotechnics' },
+      { label: 'Paper Blast / Confetti Rental', path: '/rentals#paper-blast' },
+      { label: 'LED Wall Rental', path: '/rentals#led-wall' },
+    ],
+  },
+  {
+    label: 'More',
+    path: '#more',
+    children: [
+      { label: 'Reality Shows', path: '/reality-shows' },
+      { label: 'Client Testimonials', path: '/testimonials' },
+      { label: 'Contact', path: '/contact' },
+    ],
+  },
 ]

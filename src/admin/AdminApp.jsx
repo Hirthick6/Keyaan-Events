@@ -439,7 +439,7 @@ function StudioEditor({ data, onSave, saving, token }) {
             <input
               type="text"
               value={formData.whatsapp || ''}
-              placeholder="+44 7988 827057"
+              placeholder="7639785915"
               onChange={(e) => setFormData((p) => ({ ...p, whatsapp: e.target.value }))}
             />
             <small style={{ fontSize: '0.75rem', color: 'var(--admin-text-muted, #a0978d)', display: 'block', marginTop: '0.25rem' }}>
@@ -625,14 +625,14 @@ function DeFabStudioEditor({ data, onSave, saving, token }) {
   const [formData, setFormData] = useState(() => ({
     enabled: true,
     studioName: 'De Fab Studio',
-    eyebrow: 'OUR ANOTHER STUDIO — UNITED KINGDOM',
+    eyebrow: 'OUR ANOTHER STUDIO — Tamil Nadu',
     heading: 'Introducing De Fab Studio',
     subheading: 'A New Space for Extraordinary Stories.',
     posterImage: '/another_studio.png',
     paragraphs: [
-      "We are delighted to introduce De Fab Studio, our additional photography studio in the United Kingdom, expanding our commitment to capturing life's most meaningful moments with creativity, artistry, and professionalism.",
+      "We are delighted to introduce De Fab Studio, our additional photography studio in the Tamil Nadu, expanding our commitment to capturing life's most meaningful moments with creativity, artistry, and professionalism.",
       "From beautiful weddings and engagement sessions to birthdays, anniversaries, maternity shoots, newborn portraits, and family celebrations, we create timeless photographs that preserve genuine emotions and unforgettable memories.",
-      "We also capture graduations, corporate events, professional portraits, and special occasions, including Mother's Day and Father's Day. Every session is approached with thoughtful composition, beautiful lighting, creative direction, and meticulous editing to ensure every photograph tells a meaningful story.",
+      "We also capture graduations, corporate events, professional portraits, and special occasions, including special occasions. Every session is approached with thoughtful composition, beautiful lighting, creative direction, and meticulous editing to ensure every photograph tells a meaningful story.",
       "Whether it is an intimate family gathering or a grand celebration, our goal is to preserve the moments that matter most, creating photographs you and your loved ones will treasure for generations."
     ],
     tagline: 'Every Moment Has a Story. Let Us Capture Yours.',
@@ -645,9 +645,9 @@ function DeFabStudioEditor({ data, onSave, saving, token }) {
 
   const [paragraphsText, setParagraphsText] = useState(() => {
     const p = data?.paragraphs || [
-      "We are delighted to introduce De Fab Studio, our additional photography studio in the United Kingdom, expanding our commitment to capturing life's most meaningful moments with creativity, artistry, and professionalism.",
+      "We are delighted to introduce De Fab Studio, our additional photography studio in the Tamil Nadu, expanding our commitment to capturing life's most meaningful moments with creativity, artistry, and professionalism.",
       "From beautiful weddings and engagement sessions to birthdays, anniversaries, maternity shoots, newborn portraits, and family celebrations, we create timeless photographs that preserve genuine emotions and unforgettable memories.",
-      "We also capture graduations, corporate events, professional portraits, and special occasions, including Mother's Day and Father's Day. Every session is approached with thoughtful composition, beautiful lighting, creative direction, and meticulous editing to ensure every photograph tells a meaningful story.",
+      "We also capture graduations, corporate events, professional portraits, and special occasions, including special occasions. Every session is approached with thoughtful composition, beautiful lighting, creative direction, and meticulous editing to ensure every photograph tells a meaningful story.",
       "Whether it is an intimate family gathering or a grand celebration, our goal is to preserve the moments that matter most, creating photographs you and your loved ones will treasure for generations."
     ]
     return Array.isArray(p) ? p.join('\n\n') : String(p || '')
@@ -699,7 +699,7 @@ function DeFabStudioEditor({ data, onSave, saving, token }) {
   return (
     <div className="admin-section">
       <div className="admin-section__header">
-        <h2>De Fab Studio — United Kingdom</h2>
+        <h2>De Fab Studio — Tamil Nadu</h2>
         <p>Manage the new studio introduction section, promotional poster, editorial descriptions, and action buttons on the homepage</p>
       </div>
 
@@ -812,7 +812,7 @@ function DeFabStudioEditor({ data, onSave, saving, token }) {
                 type="text"
                 value={formData.eyebrow || ''}
                 onChange={(e) => setFormData((p) => ({ ...p, eyebrow: e.target.value }))}
-                placeholder="OUR NEW STUDIO — UNITED KINGDOM"
+                placeholder="OUR NEW STUDIO — Tamil Nadu"
               />
             </div>
 
@@ -1635,7 +1635,7 @@ function TestimonialsEditor({ data, onSave, saving, token }) {
         id: Date.now(),
         name: 'Client Name',
         event: 'Wedding Celebration',
-        location: 'London, UK',
+        location: 'Chennai, UK',
         rating: 5,
         review: 'Josh captured every emotion with sheer editorial mastery.',
         image: '',
@@ -2717,7 +2717,7 @@ function SocialEditor({ data, onSave, saving }) {
   const platforms = [
     { key: 'instagram', label: 'Instagram', icon: '📷', defaultPlaceholder: 'https://instagram.com/joshphotography' },
     { key: 'facebook', label: 'Facebook', icon: '👥', defaultPlaceholder: 'https://facebook.com/joshphotography' },
-    { key: 'whatsapp', label: 'WhatsApp', icon: '💬', defaultPlaceholder: '+447988827057' }
+    { key: 'whatsapp', label: 'WhatsApp', icon: '💬', defaultPlaceholder: '+917639785915' }
   ]
 
   const handleChange = (key, value) => {
@@ -2881,7 +2881,7 @@ function SettingsEditor({ data, onSave, saving, token }) {
           <div className="admin-input-group admin-input-group--full">
             <label>SEO Meta Description</label>
             <textarea
-              value={settings.seoDescription || 'Fine-art documentary wedding, birthday, family and celebration photography across the United Kingdom.'}
+              value={settings.seoDescription || 'Fine-art documentary wedding, birthday, family and celebration photography across the Tamil Nadu.'}
               onChange={(e) => setSettings((p) => ({ ...p, seoDescription: e.target.value }))}
               rows={3}
             />
@@ -3643,7 +3643,7 @@ function OffersEditor({ token, showToast }) {
                       type="text"
                       value={editingOffer.promoLabel || ''}
                       onChange={(e) => setEditingOffer((p) => ({ ...p, promoLabel: e.target.value }))}
-                      placeholder="e.g. CHRISTMAS SPECIAL, MOTHER'S DAY"
+                      placeholder="e.g. CHRISTMAS SPECIAL, WEDDING OFFER"
                     />
                     <span style={{ fontSize: '0.75rem', color: 'var(--admin-text-muted)' }}>
                       Optional top-left advertisement label or sticker.

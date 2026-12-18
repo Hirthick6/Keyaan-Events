@@ -94,12 +94,6 @@ function resolveContext(history = []) {
     if (hasWord(norm, ['festival', 'festivals', 'cultural', 'christmas', 'diwali', 'eid', 'cultural celebrations'])) {
       return categories.find((c) => c.id === 'festivals')
     }
-    if (hasWord(norm, ['mothers day', 'mother day', 'mom day', 'mothers', 'mother'])) {
-      return categories.find((c) => c.id === 'mothers-day')
-    }
-    if (hasWord(norm, ['fathers day', 'father day', 'dad day', 'fathers', 'father'])) {
-      return categories.find((c) => c.id === 'fathers-day')
-    }
     if (hasWord(norm, ['corporate', 'conference', 'summit', 'business event', 'headshot', 'headshots', 'corporate event'])) {
       return categories.find((c) => c.id === 'corporate-events')
     }
@@ -155,8 +149,6 @@ function resolveContext(history = []) {
       { keys: ['engagement', 'proposal', 'pre-wedding'], catId: 'engagement', label: 'Engagement' },
       { keys: ['anniversary', 'jubilee'], catId: 'anniversary', label: 'Anniversary' },
       { keys: ['baby', 'babies', 'newborn', 'infant'], catId: 'baby-family', label: 'Baby & Newborn' },
-      { keys: ["mother's day", 'mothers day', 'mom'], catId: 'mothers-day', label: "Mother's Day" },
-      { keys: ["father's day", 'fathers day', 'dad'], catId: 'fathers-day', label: "Father's Day" },
       { keys: ['corporate', 'conference', 'summit'], catId: 'corporate-events', label: 'Corporate Event' },
       { keys: ['family', 'families'], catId: 'family', label: 'Family' },
       { keys: ['maternity', 'pregnancy'], catId: 'maternity', label: 'Maternity' },

@@ -13,7 +13,7 @@ export default function Model() {
       description={[
         'Whether you are an aspiring talent building your inaugural agency Z-card or an established model updating your international book, we offer high-fashion creative direction, sculptural studio lighting, and location editorial setups.',
         'We collaborate closely with stylists, makeup artists, and creatives to produce compelling images that exude personality, versatility, and timeless allure.',
-        'From high-key clean beauty tests to avant-garde haute couture in atmospheric London architectural settings, every frame is crafted to command attention.',
+        'From high-key clean beauty tests to avant-garde haute couture in atmospheric Chennai architectural settings, every frame is crafted to command attention.',
       ]}
       chapters={[
         {
@@ -29,7 +29,7 @@ export default function Model() {
         {
           step: '03',
           title: 'Urban Architecture & Street Style',
-          desc: 'London’s contemporary brutalism and historical façades providing dramatic contextual lookbook settings.',
+          desc: 'Chennai’s contemporary brutalism and historical façades providing dramatic contextual lookbook settings.',
         },
         {
           step: '04',
@@ -44,7 +44,7 @@ export default function Model() {
         'Multiple wardrobe changes, styling assistance, and studio or location options',
       ]}
       quote={{
-        text: 'Josh understands model posing and lighting like few photographers I’ve worked with. The images signed me with a top London agency within two weeks.',
+        text: 'Josh understands model posing and lighting like few photographers I’ve worked with. The images signed me with a top Chennai agency within two weeks.',
         author: 'Aria Sterling — Fashion Model',
       }}
       quoteImage="/images/model_shoot_1.jpg"

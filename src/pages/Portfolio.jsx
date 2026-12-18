@@ -96,7 +96,7 @@ export default function Portfolio() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="text-[#E5BA78]/90 text-sm sm:text-base font-light italic max-w-2xl mx-auto mb-9"
           >
-            Explore our curated collections below to discover our full range of photography services across the United Kingdom.
+            Explore our curated collections below to discover our full range of photography services across the Tamil Nadu.
           </motion.p>
 
           {/* Action CTAs */}
@@ -151,7 +151,7 @@ export default function Portfolio() {
           </h2>
           <div className="w-16 h-[1.5px] bg-[#D8B77A] mx-auto mb-5" />
           <p className="text-[#51443A]/85 text-base font-light mb-8 leading-relaxed">
-            Available across the United Kingdom and premier destination celebrations. Inquire today to discuss commissions, availability, and custom bespoke packages.
+            Available across the Tamil Nadu and premier destination celebrations. Inquire today to discuss commissions, availability, and custom bespoke packages.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link

@@ -54,21 +54,7 @@ export const OFFER_CATEGORIES = [
     isPrimaryCategory: true,
   },
   {
-    id: 'mothers-day',
-    label: "Mother's Day Photography",
-    defaultPath: '/mothers-day',
-    defaultHeroImage: '/images/mothersday-img-2.jpg',
-    icon: '🌸',
-    isPrimaryCategory: true,
-  },
   {
-    id: 'fathers-day',
-    label: "Father's Day Photography",
-    defaultPath: '/fathers-day',
-    defaultHeroImage: '/images/fatherday-img-3.jpg',
-    icon: '👔',
-    isPrimaryCategory: true,
-  },
   {
     id: 'corporate-events',
     label: 'Corporate Event Photography',

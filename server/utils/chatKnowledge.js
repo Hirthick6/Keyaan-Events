@@ -202,42 +202,7 @@ export const ALL_17_CATEGORIES = [
     ],
     pricingGuide: 'Essential Package (£495) or Premium Package (£1,150)',
   },
-  {
-    id: 'mothers-day',
-    slug: 'mothers-day',
-    num: '07',
-    name: "Mother's Day Photography",
-    route: '/mothers-day',
-    badge: '07 — UNCONDITIONAL LOVE',
-    headline: 'Honoring the Heart and Soul of Every Family',
-    tagline: 'Emotional maternal portraits, three-generation sessions, and gentle garden light.',
-    description:
-      'Dedicated sessions celebrating maternal devotion, gentle guidance, and the deep emotional bond between mothers, grandmothers, and their children.',
-    specialties: [
-      'Three-Generation Family Legacy Portraits (Grandmother, Mother, Daughter)',
-      'Gentle Garden & Countryside Natural Light Sessions',
-      'Candid Mother-Child Embraces & Laughter',
-    ],
-    pricingGuide: 'Essential Package (£495)',
-  },
-  {
-    id: 'fathers-day',
-    slug: 'fathers-day',
-    num: '08',
-    name: "Father's Day Photography",
-    route: '/fathers-day',
-    badge: '08 — STRENGTH & GUIDANCE',
-    headline: 'Celebrating Camaraderie, Quiet Pride & Lifelong Bonds',
-    tagline: 'Outdoor adventures, proud milestones, and genuine paternal warmth.',
-    description:
-      'Capturing the strength, patience, and humor of fatherhood. From playful outdoor adventures and sports to proud, candid family milestones.',
-    specialties: [
-      'Father-Son & Father-Daughter Outdoor Portraits',
-      'Active Lifestyle & Shared Passion Photography',
-      'Multigenerational Legacy Frames',
-    ],
-    pricingGuide: 'Essential Package (£495)',
-  },
+
   {
     id: 'corporate-events',
     slug: 'corporate-events',

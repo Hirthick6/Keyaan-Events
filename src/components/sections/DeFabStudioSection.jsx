@@ -6,14 +6,14 @@ import { useWebsiteData } from '../../hooks/useWebsiteData'
 const defaultContent = {
   enabled: true,
   studioName: 'De Fab Studio',
-  eyebrow: 'OUR ANOTHER STUDIO — UNITED KINGDOM',
+  eyebrow: 'OUR ANOTHER STUDIO — Tamil Nadu',
   heading: 'Introducing De Fab Studio',
   subheading: 'A New Space for Extraordinary Stories.',
   posterImage: '/another_studio.png',
   paragraphs: [
-    "We are delighted to introduce De Fab Studio, our additional photography studio in the United Kingdom, expanding our commitment to capturing life's most meaningful moments with creativity, artistry, and professionalism.",
+    "We are delighted to introduce De Fab Studio, our additional photography studio in the Tamil Nadu, expanding our commitment to capturing life's most meaningful moments with creativity, artistry, and professionalism.",
     "From beautiful weddings and engagement sessions to birthdays, anniversaries, maternity shoots, newborn portraits, and family celebrations, we create timeless photographs that preserve genuine emotions and unforgettable memories.",
-    "We also capture graduations, corporate events, professional portraits, and special occasions, including Mother's Day and Father's Day. Every session is approached with thoughtful composition, beautiful lighting, creative direction, and meticulous editing to ensure every photograph tells a meaningful story.",
+    "We also capture graduations, corporate events, professional portraits, and special occasions, including special occasions. Every session is approached with thoughtful composition, beautiful lighting, creative direction, and meticulous editing to ensure every photograph tells a meaningful story.",
     "Whether it is an intimate family gathering or a grand celebration, our goal is to preserve the moments that matter most, creating photographs you and your loved ones will treasure for generations."
   ],
   tagline: 'Every Moment Has a Story. Let Us Capture Yours.',
@@ -82,7 +82,7 @@ export default function DeFabStudioSection() {
               <div className="relative rounded-xl overflow-hidden bg-[#141210] border border-[#D8B77A]/40 shadow-[0_24px_64px_rgba(0,0,0,0.85)]">
                 <img
                   src={posterSrc}
-                  alt="De Fab Studio United Kingdom - Luxury Photography Studio"
+                  alt="De Fab Studio Tamil Nadu - Luxury Photography Studio"
                   className="w-full h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                   loading="lazy"
                 />
@@ -97,7 +97,7 @@ export default function DeFabStudioSection() {
               {/* Caption pill below poster */}
               <div className="mt-4 flex items-center justify-center gap-2 text-xs uppercase tracking-[0.2em] text-[#D8B77A]/90 font-nav font-medium">
                 <Sparkles className="w-3.5 h-3.5 text-gold" />
-                <span>De Fab Studio · United Kingdom</span>
+                <span>De Fab Studio · Tamil Nadu</span>
               </div>
             </div>
           </motion.div>

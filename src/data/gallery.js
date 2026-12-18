@@ -1,5 +1,5 @@
 // ============================================================
-// GALLERY IMAGE DATA — Keyaan Events (UNITED KINGDOM)
+// GALLERY IMAGE DATA — Keyaan Events (Tamil Nadu)
 // Curated high-resolution open-license photography (Unsplash/Pexels)
 // ============================================================
 
@@ -124,9 +124,9 @@ export const galleryImages = [
     id: 'engagement-001',
     title: 'Surprise Proposal in the Park',
     category: 'engagement',
-    subcategory: 'London Proposal',
+    subcategory: 'Chennai Proposal',
     src: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=900&q=80',
-    alt: 'Surprise romantic proposal moments in a lush London royal park at golden hour',
+    alt: 'Surprise romantic proposal moments in a lush Chennai royal park at golden hour',
     location: 'Scenic Parkland',
     event: 'Surprise Proposal',
     source: 'Unsplash',
@@ -646,71 +646,6 @@ export const galleryImages = [
     license: 'Unsplash License',
   },
 
-  // ── MOTHER'S DAY SESSIONS ──────────────────────────
-  {
-    id: 'mother-001',
-    title: 'Mother and Newborn Tenderness',
-    category: 'mothers-day',
-    subcategory: 'Mother & Baby',
-    src: 'https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?w=900&q=80',
-    alt: 'Mother gently cradling her newborn baby in warm, natural morning light',
-    location: 'Botanical Gardens',
-    event: 'Motherhood Session',
-    source: 'Unsplash',
-    license: 'Unsplash License',
-    featured: true,
-  },
-  {
-    id: 'mother-002',
-    title: 'Spring Garden Flowers for Mum',
-    category: 'mothers-day',
-    subcategory: 'Family Flowers',
-    src: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=900&q=80',
-    alt: 'Young child presenting freshly picked spring flowers to mother with bright smile',
-    location: 'Botanical Conservatory',
-    event: 'Spring Mini-Session',
-    source: 'Unsplash',
-    license: 'Unsplash License',
-    featured: true,
-  },
-  {
-    id: 'mother-003',
-    title: 'Three Generations of Mothers',
-    category: 'mothers-day',
-    subcategory: 'Multigenerational',
-    src: 'https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?w=900&q=80',
-    alt: 'Grandmother, daughter, and granddaughter sharing a loving, candid laugh together',
-    location: 'Country Manor Estate',
-    event: 'Generations of Mothers',
-    source: 'Unsplash',
-    license: 'Unsplash License',
-    featured: true,
-  },
-  {
-    id: 'mother-004',
-    title: 'Gentle Forehead Kiss & Giggles',
-    category: 'mothers-day',
-    subcategory: 'Candid Love',
-    src: 'https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=900&q=80',
-    alt: 'Loving mother giving forehead kiss to her giggling child during an in-home session',
-    location: 'In-Home Lifestyle Studio',
-    event: 'Motherhood Candids',
-    source: 'Unsplash',
-    license: 'Unsplash License',
-  },
-  {
-    id: 'mother-005',
-    title: 'Motherhood Walk in Richmond Park',
-    category: 'mothers-day',
-    subcategory: 'Outdoor Sessions',
-    src: 'https://images.unsplash.com/photo-1609220136736-443140cffec6?w=900&q=80',
-    alt: 'Mother walking with children under mature English oak trees at golden hour',
-    location: 'Scenic Parkland',
-    event: 'Outdoor Mini-Session',
-    source: 'Unsplash',
-    license: 'Unsplash License',
-  },
-
   // ── PRE-WEDDING LOVE STORIES ───────────────────────
   {
     id: 'prewedding-001',
@@ -718,7 +653,7 @@ export const galleryImages = [
     category: 'pre-wedding',
     subcategory: 'Golden Hour',
     src: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=900&q=80',
-    alt: 'Couple during golden hour sunset couple session overlooking maritime London',
+    alt: 'Couple during golden hour sunset couple session overlooking maritime Chennai',
     location: 'Scenic Waterfront',
     event: 'Pre-Wedding',
     source: 'Unsplash',
@@ -739,7 +674,7 @@ export const galleryImages = [
   },
   {
     id: 'prewedding-003',
-    title: 'London Street Elegance',
+    title: 'Chennai Street Elegance',
     category: 'pre-wedding',
     subcategory: 'Editorial',
     src: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=900&q=80',
@@ -753,7 +688,7 @@ export const galleryImages = [
   // ── CORPORATE & CONFERENCES ────────────────────────
   {
     id: 'corporate-001',
-    title: 'London Leadership Summit Keynote',
+    title: 'Chennai Leadership Summit Keynote',
     category: 'corporate',
     subcategory: 'Conferences',
     src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=900&q=80',
@@ -769,7 +704,7 @@ export const galleryImages = [
     category: 'corporate',
     subcategory: 'Gala Dinners',
     src: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=900&q=80',
-    alt: 'Corporate award function and executive networking dinner in central London',
+    alt: 'Corporate award function and executive networking dinner in central Chennai',
     location: 'Historic Cathedral',
     event: 'Annual Awards Gala',
     source: 'Unsplash',

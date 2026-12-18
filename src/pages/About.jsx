@@ -8,7 +8,7 @@ import { stats as fallbackStats } from '../data/stories'
 import { siteConfig } from '../data/siteConfig'
 import { useWebsiteData } from '../hooks/useWebsiteData'
 
-// Fallback studio visual placeholders (Opening next month in Greater London)
+// Fallback studio visual placeholders (Opening next month in Greater Chennai)
 const fallbackStudioPreviewImages = [
   {
     id: 'studio-lighting-suite',
@@ -108,7 +108,7 @@ export default function About() {
 
   const storyBadge = about.storyBadge || '01 — OUR STORY'
   const storyTitle = about.storyTitle || 'Capturing What Cannot Be Replaced'
-  const storyP1 = about.storyParagraph1 || `${studio.name || siteConfig.studioName} was founded with a singular conviction: that life’s most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, the tear on a father’s cheek, and the warmth of hands held over decades.`
+  const storyP1 = about.storyParagraph1 || `${studio.name || siteConfig.studioName} was founded with a singular conviction: that life's most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, and the warmth of hands held over decades.`
   const storyP2 = about.storyParagraph2 || 'We believe that great photography is not about perfection or artificial performance; it is about presence. We observe with quiet reverence and gentle direction, giving couples and families the freedom to be wholly themselves while we capture heirloom imagery they will treasure for a lifetime.'
   const storyImage = about.storyImage || 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=900&q=80'
   const storyQuote = about.storyQuote || 'Light is fleeting. Emotion is forever.'
