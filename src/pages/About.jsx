@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
-  Camera, Heart, Shield, Award, Sparkles, MapPin,
-  Calendar, Check, ArrowRight, Eye
+  Camera, Heart, Award, Sparkles,
+  Calendar, ArrowRight, Eye, Sun, Film, Users, Palette
 } from 'lucide-react'
 import { stats as fallbackStats } from '../data/stories'
 import { siteConfig } from '../data/siteConfig'
@@ -11,38 +11,76 @@ import { useWebsiteData } from '../hooks/useWebsiteData'
 const fallbackPhotographyPillars = [
   {
     icon: Heart,
-    title: 'Emotional Authenticity',
-    desc: 'We never force artificial poses or stiff smiles. The truest beauty lives in honest tears, spontaneous laughter, and quiet glances between loved ones.',
+    title: 'Authentic Photography & Storytelling',
+    desc: 'Capturing genuine emotions, celebrations, and unforgettable moments.',
   },
   {
-    icon: Shield,
-    title: 'Unobtrusive Documentary Approach',
-    desc: 'We blend seamlessly into your wedding or family celebration, capturing the natural rhythm of your day without interrupting sacred rituals.',
+    icon: Eye,
+    title: 'Creative Direction & Composition',
+    desc: 'Thoughtful framing, artistic vision, and professional visual presentation.',
+  },
+  {
+    icon: Sun,
+    title: 'Natural Lighting & Cinematic Quality',
+    desc: 'Beautiful lighting, balanced colours, and refined image editing.',
+  },
+  {
+    icon: Sparkles,
+    title: 'Wedding & Cultural Photography',
+    desc: 'Preserving Tamil wedding traditions, rituals, family celebrations, and cultural heritage.',
   },
   {
     icon: Camera,
-    title: 'Timeless Warmth & Elegant Composition',
-    desc: 'Every image is individually color-graded with rich, organic tones that honor true skin tones and fabric textures without fading trends.',
+    title: 'Model & Fashion Shoots',
+    desc: 'Professional portfolios, fashion photography, editorial shoots, and creative portraits.',
   },
   {
-    icon: Award,
-    title: 'Archival Heirloom Longevity',
-    desc: 'We design our photographs and handcrafted albums to outlive generations. Fifty years from now, your family will look at these frames with awe.',
+    icon: Users,
+    title: 'Event & Corporate Photography',
+    desc: 'Capturing conferences, business gatherings, celebrations, and important occasions.',
+  },
+  {
+    icon: Film,
+    title: 'Professional Videography & Multi-Camera Production',
+    desc: 'High-quality video coverage, coordinated camera operations, and live production.',
+  },
+  {
+    icon: Palette,
+    title: 'Creative Editing & Final Delivery',
+    desc: 'Carefully edited photographs and videos with consistent quality and professional presentation.',
   },
 ]
 
+const pillarIcons = [Heart, Eye, Sun, Sparkles, Camera, Users, Film, Palette]
+
 const fallbackFaqs = [
   {
-    q: 'How far in advance should we inquire for dates?',
-    a: 'We recommend inquiring 6 to 12 months in advance for peak UK wedding dates and weekend celebrations. For newborn, family, and birthday sessions, 3 to 6 weeks notice is ideal.',
+    q: 'What services does Keyaan Events provide?',
+    a: 'Keyaan Events offers professional photography, wedding photography, model and fashion shoots, event management, corporate event production, LED wall services, live multi-camera production, and specialized equipment rentals.',
   },
   {
-    q: 'Which areas do you cover for commissions?',
-    a: 'We regularly photograph weddings and celebrations across regional venues, private countryside estates, and select destination commissions.',
+    q: 'Which locations do you serve?',
+    a: 'We primarily serve Chennai, Madurai, and other locations across Tamil Nadu. Projects outside these areas can also be discussed based on requirements.',
   },
   {
-    q: 'When will our photography gallery be delivered?',
-    a: 'You will receive a curated preview of 25–30 hand-graded highlight frames within 48 to 72 hours of your celebration. Your full, high-resolution digital gallery is delivered within 3 to 4 weeks.',
+    q: 'Can I book photography and event management together?',
+    a: 'Yes. You can combine photography, videography, event planning, stage arrangements, LED wall services, and production support according to your event requirements.',
+  },
+  {
+    q: 'Do you provide corporate event and live production services?',
+    a: 'Yes. We provide corporate event arrangements, stage production, lighting, sound, LED displays, professional camera operators, and multi-camera live production.',
+  },
+  {
+    q: 'Do you provide equipment rentals?',
+    a: 'Yes. Our rental services include LED walls, flex frames, 360° rotating cameras, pyrotechnic equipment, and paper blast and confetti equipment, subject to availability.',
+  },
+  {
+    q: 'Can I book a professional model or fashion shoot?',
+    a: 'Yes. We offer model portfolio photography, fashion shoots, creative portraits, editorial photography, and commercial photography.',
+  },
+  {
+    q: 'How can I enquire about your services?',
+    a: "You can contact Keyaan Events through our website's Check Availability page or WhatsApp Enquiry option. Share your event details and requirements, and our team can discuss the suitable services with you.",
   },
 ]
 
@@ -53,25 +91,25 @@ export default function About() {
   const pillars = (about.pillars && about.pillars.length > 0) ? about.pillars : fallbackPhotographyPillars
   const faqs = (about.faqs && about.faqs.length > 0) ? about.faqs : fallbackFaqs
 
-  const heroBadge = about.heroBadge || 'BEHIND THE LENS · Keyaan Events'
-  const heroTitle = about.heroTitle || 'Preserving the Moments That Make Us Human'
-  const heroDescription = about.heroDescription || 'Dedicated to chronicling weddings, milestone celebrations, and family connections with timeless artistry.'
+  const heroBadge = about.heroBadge || 'ABOUT KEYAAN EVENTS'
+  const heroTitle = about.heroTitle || 'Complete Photography, Events & Production'
+  const heroDescription = about.heroDescription || 'Keyaan Events is a complete photography, event management, event production, and equipment rental company, delivering memorable experiences with creative planning and professional execution.'
 
   const storyBadge = about.storyBadge || '01 — OUR STORY'
-  const storyTitle = about.storyTitle || 'Capturing What Cannot Be Replaced'
-  const storyP1 = about.storyParagraph1 || `${studio.name || siteConfig.studioName} was founded with a singular conviction: that life's most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, and the warmth of hands held over decades.`
-  const storyP2 = about.storyParagraph2 || 'We believe that great photography is not about perfection or artificial performance; it is about presence. We observe with quiet reverence and gentle direction, giving couples and families the freedom to be wholly themselves while we capture heirloom imagery they will treasure for a lifetime.'
-  const storyImage = about.storyImage || '/images/photographys/wedding-photography/4.jpg'
-  const storyQuote = about.storyQuote || 'Light is fleeting. Emotion is forever.'
+  const storyTitle = about.storyTitle || 'A Complete Event & Production Partner'
+  const storyP1 = about.storyParagraph1 || `${studio.name || siteConfig.studioName} is a complete photography, event management, event production, and equipment rental company serving Chennai, Madurai, and across Tamil Nadu. We bring together creative storytelling, thoughtful planning, and technical execution to make every occasion seamless and memorable.`
+  const storyP2 = about.storyParagraph2 || 'From weddings and celebrations to corporate events, LED wall setups, multi-camera production, and equipment rentals, our team handles every detail with care. We focus on meaningful moments, smooth coordination, and professional results that clients can trust.'
+  const storyImage = about.storyImage || '/images/optimized/wedding-photography/4.jpg'
+  const storyQuote = about.storyQuote || 'Making every event memorable.'
 
-  const photographerBadge = about.photographerBadge || '02 — MEET THE PHOTOGRAPHER'
-  const photographerHeadline = about.photographerHeadline || 'A Passion for Authentic Storytelling'
-  const photographerName = about.photographerName || 'Josh'
-  const photographerRole = about.photographerRole || 'Lead Photographer & Founder'
-  const photographerImage = about.photographerImage || '/Fonder.jpeg'
-  const photographerBio1 = about.photographerBio1 || 'Hello, I am Josh. As a photographer, my goal is simple: to document your most meaningful milestones so faithfully that every time you revisit your photographs, you are instantly transported back to how the moment truly felt.'
-  const photographerBio2 = about.photographerBio2 || 'My approach combines quiet photojournalism with refined, editorial portraiture. Whether documenting a sacred church ceremony in the English countryside, a historic countryside manor celebration, or a joyful family garden gathering, I bring patience, warmth, and keen observation to every commission.'
-  const photographerQuote = about.photographerQuote || "I don't just photograph what things look like — I photograph what they feel like. Your family's unique laughter, sacred vows, and candid joys deserve to be captured with dignity and timeless care."
+  const photographerBadge = about.photographerBadge || '02 — MEET THE FOUNDER'
+  const photographerHeadline = about.photographerHeadline || 'Founded by Suresh'
+  const photographerName = about.photographerName || 'Suresh'
+  const photographerRole = about.photographerRole || 'Founder'
+  const photographerImage = about.photographerImage || '/images/founder.png'
+  const photographerBio1 = about.photographerBio1 || 'Suresh founded Keyaan Events with a clear vision: to offer clients a trusted team for photography, event management, event production, and equipment rentals under one roof. His hands-on approach and commitment to quality shape every project the company delivers.'
+  const photographerBio2 = about.photographerBio2 || 'With a focus on planning, creativity, and reliable execution, Suresh leads Keyaan Events in creating memorable weddings, celebrations, and productions. The goal is simple—make every event smooth, meaningful, and professionally handled from start to finish.'
+  const photographerQuote = about.photographerQuote || "Every event deserves careful planning, honest service, and memories that last."
   return (
     <div className="bg-ivory">
       {/* About Hero */}
@@ -233,39 +271,37 @@ export default function About() {
       </section>
 
 
-      {/* 04: Our Photography Style */}
+            {/* 03: Our Creative Approach */}
       <section className="section-padding bg-ivory border-b border-champagne/40">
         <div className="container-luxury">
-          <div className="text-center max-w-2xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-caption uppercase tracking-[0.2em] text-muted-gold font-nav font-semibold block mb-3">
-              03 — OUR VISUAL APPROACH
+              03 — OUR CREATIVE APPROACH
             </span>
             <h2 className="font-serif text-3xl md:text-4xl text-charcoal font-light">
-              Our Photography Style
+              Creativity, Precision &amp; Memorable Experiences
             </h2>
             <div className="w-16 h-[1px] bg-champagne mx-auto mt-4 mb-4" />
-            <p className="text-warm-brown/75 text-body-sm font-light">
-              Rooted in natural light, genuine emotional connection, and timeless cinematic color grading.
+            <p className="text-warm-brown/75 text-body-sm font-light leading-relaxed">
+              At Keyaan Events, we combine creative vision, professional photography, thoughtful event planning, and technical expertise to deliver exceptional experiences. From capturing genuine emotions to producing spectacular events, we focus on quality, creativity, and attention to every detail.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {pillars.map((pillar, i) => {
-              const Icon = pillar.icon || Heart
+              const Icon = pillar.icon || pillarIcons[i % pillarIcons.length] || Heart
               return (
                 <div
                   key={i}
-                  className="bg-[#F5EEE3]/40 p-8 border border-champagne/70 hover:border-muted-gold transition-all duration-300 flex flex-col justify-between"
+                  className="bg-[#F5EEE3]/40 p-7 md:p-8 border border-champagne/70 hover:border-muted-gold transition-all duration-300 h-full flex flex-col"
                 >
-                  <div>
-                    <div className="w-12 h-12 rounded-full bg-champagne/30 text-muted-gold flex items-center justify-center mb-6">
-                      <Icon className="w-6 h-6" />
-                    </div>
-                    <h3 className="font-serif text-xl text-charcoal mb-3">{pillar.title}</h3>
-                    <p className="text-warm-brown/80 text-body-sm font-light leading-relaxed">
-                      {pillar.desc}
-                    </p>
+                  <div className="w-12 h-12 rounded-full bg-champagne/30 text-muted-gold flex items-center justify-center mb-6 shrink-0 border border-[#D8B77A]/20">
+                    <Icon className="w-6 h-6" />
                   </div>
+                  <h3 className="font-serif text-xl text-charcoal mb-3 leading-snug">{pillar.title}</h3>
+                  <p className="text-warm-brown/80 text-body-sm font-light leading-relaxed">
+                    {pillar.desc}
+                  </p>
                 </div>
               )
             })}
@@ -273,7 +309,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Frequently Asked Questions */}
+{/* Frequently Asked Questions */}
       <section className="section-padding bg-ivory border-b border-champagne/40">
         <div className="container-luxury max-w-4xl mx-auto">
           <div className="text-center mb-16">
@@ -302,17 +338,17 @@ export default function About() {
         </div>
       </section>
 
-      {/* Call to Action */}
+            {/* Call to Action */}
       <section className="section-padding bg-deep-charcoal text-ivory text-center">
         <div className="container-luxury max-w-3xl mx-auto px-6">
           <span className="text-caption uppercase tracking-[0.25em] text-champagne font-nav font-semibold block mb-3">
             START A CONVERSATION
           </span>
           <h2 className="font-serif text-3xl sm:text-5xl font-light text-ivory mb-6">
-            We Would Love To Hear Your Story
+            Let's Make Your Next Event Memorable
           </h2>
-          <p className="text-ivory/80 text-body-md font-light mb-10 leading-relaxed max-w-xl mx-auto">
-            Whether planning an English church wedding, an intimate family milestone, or a joyful cultural celebration, we would be honored to be your visual chroniclers.
+          <p className="text-ivory/80 text-body-md font-light mb-10 leading-relaxed max-w-2xl mx-auto">
+            Whether you are planning a wedding, organizing a corporate event, arranging a professional photoshoot, or looking for complete event production and rental solutions, Keyaan Events is ready to bring your vision to life.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
@@ -322,10 +358,10 @@ export default function About() {
               Check Availability
             </Link>
             <Link
-              to="/portfolio"
+              to="/services/event-management"
               className="inline-flex items-center justify-center px-9 py-4 border border-ivory/50 text-ivory font-nav font-semibold text-xs tracking-[0.16em] uppercase hover:border-champagne hover:text-champagne transition-all duration-300"
             >
-              Explore Photography
+              Explore Our Services
             </Link>
           </div>
         </div>

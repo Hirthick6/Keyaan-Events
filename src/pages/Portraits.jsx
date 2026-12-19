@@ -45,7 +45,7 @@ export default function Portraits() {
         text: 'The best portrait I have ever had taken. They captured both my authority and warmth effortlessly.',
         author: 'Arun V. — Founder & Architect',
       }}
-      quoteImage="/images/photographys/model-fashion-photography/3.jpg"
+      quoteImage="/images/optimized/model-fashion-photography/3.jpg"
     />
   )
 }

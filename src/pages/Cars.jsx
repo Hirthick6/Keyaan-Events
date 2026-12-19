@@ -44,7 +44,7 @@ export default function Cars() {
         'Concours d’Elegance, auction showcase, and private collector portfolio packages',
       ]}
       quote={{
-        text: 'Josh photographed my vintage Aston Martin restoration. The rolling shots at sunset look like they belong on the cover of an international motoring journal.',
+        text: 'Keyaan Events photographed my vintage Aston Martin restoration. The rolling shots at sunset look like they belong on the cover of an international motoring journal.',
         author: 'Sir Edward Kensington — Private Collector',
       }}
       quoteImage="/images/car_shoot_2.jpg"

@@ -137,7 +137,7 @@ export function EditorialCollectionSection({
         {/* ── 1. Category Header ── */}
         <div className="text-center max-w-3xl mx-auto mb-14 md:mb-16">
           <span className="text-caption uppercase tracking-[0.25em] text-[#B9975B] font-sans font-semibold block mb-3 text-xs sm:text-sm">
-            {category.heroBadge || `${category.categoryNumber} — THE COMPLETE JOURNEY`}
+            {`${String(index + 1).padStart(2, '0')} — ${(category.heroBadge || 'THE COMPLETE JOURNEY').replace(/^\d+\s*[—–-]\s*/, '')}`}
           </span>
           <Link to={serviceLink} className="inline-block group/title">
             <h2

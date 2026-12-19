@@ -45,7 +45,7 @@ export default function CorporateEvents() {
         text: 'Professional, punctual, and exceptional quality. Our global conference gallery was ready on time and impressed our international stakeholders.',
         author: 'The Harrison Consultancy — Corporate Conference',
       }}
-      quoteImage="/images/photographys/corporate-event-photography/2.png"
+      quoteImage="/images/optimized/corporate-event-photography/2.jpg"
     />
   )
 }

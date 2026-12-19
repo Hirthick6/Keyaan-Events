@@ -43,7 +43,7 @@ export default function Weddings() {
       <section className="relative min-h-[90vh] lg:min-h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/photographys/wedding-photography/1.jpg"
+            src="/images/optimized/wedding-photography/1.jpg"
             alt="Traditional British church wedding ceremony with bride in white gown and groom at the altar"
             className="w-full h-full object-cover object-center scale-105 animate-ken-burns"
           />
@@ -149,7 +149,7 @@ export default function Weddings() {
             <div className="relative">
               <div className="relative z-10 overflow-hidden shadow-luxury border-4 border-[#F8F3EA]">
                 <img
-                  src="/images/photographys/wedding-photography/2.jpg"
+                  src="/images/optimized/wedding-photography/2.jpg"
                   alt="Bride and groom romantic wedding kiss"
                   className="w-full h-[520px] object-cover"
                 />

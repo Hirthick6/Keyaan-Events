@@ -8,7 +8,7 @@
     "email": "keyaanevents@gmail.com",
     "phone": "7639785915",
     "whatsapp": "917639785915",
-    "openingHours": "Monday â€“ Saturday: 9:00 AM â€“ 6:00 PM | Sunday: By Private Appointment",
+    "openingHours": "Monday – Saturday: 9:00 AM – 6:00 PM | Sunday: By Private Appointment",
     "facilities": [
       "Natural light shooting bay with high ceilings",
       "Parabolic portrait lighting suite",
@@ -45,22 +45,22 @@
       "logoBlack": "/Logo.png",
       "ctaButtonText": "Check Availability",
       "ctaButtonLink": "/check-availability",
-      "copyrightText": "Â© 2026 Keyaan Events. All rights reserved.",
+      "copyrightText": "© 2026 Keyaan Events. All rights reserved.",
       "footerDescription": "Professional Event Management, LED Wall Services, Equipment Rentals & Multi-Camera Production Across Chennai, Madurai and Tamil Nadu.",
-      "seoDefaultTitle": "Keyaan Events | Event Management, LED Wall & Production â€” Chennai & Madurai",
-      "seoDescription": "Professional Event Management, LED Wall Rental, 360Â° Camera & Equipment Rentals, Wedding Photography, and Multi-Camera Reality Show Production in Chennai, Madurai & Tamil Nadu."
+      "seoDefaultTitle": "Keyaan Events | Event Management, LED Wall & Production — Chennai & Madurai",
+      "seoDescription": "Professional Event Management, LED Wall Rental, 360° Camera & Equipment Rentals, Wedding Photography, and Multi-Camera Reality Show Production in Chennai, Madurai & Tamil Nadu."
     }
   },
   "about": {
-    "heroBadge": "BEHIND THE LENS Â· Keyaan Events",
-    "heroTitle": "Preserving the Moments That Make Us Human",
-    "heroDescription": "We believe that photography is an art of quiet observation. It is about being present in the sacred, the joyful, and the tender moments that define a lifetime.",
-    "storyBadge": "01 â€” OUR STORY",
-    "storyTitle": "Capturing What Cannot Be Replaced",
-    "storyParagraph1": "Keyaan Events was founded with a singular conviction: that life's most precious feelings should never fade with memory. The quiet reverence before wedding vows, the spontaneous burst of laughter during a first birthday cake cutting, the tear on a father's cheek, and the warmth of hands held over decades.",
-    "storyParagraph2": "We believe that great photography is not about perfection or artificial performance; it is about presence. We observe with quiet reverence and gentle direction, giving couples and families the freedom to be wholly themselves while we capture heirloom imagery they will treasure for a lifetime.",
-    "storyImage": "/images/photographys/wedding-photography/4.jpg",
-    "storyQuote": "Every unspoken breath, preserved forever.",
+    "heroBadge": "ABOUT KEYAAN EVENTS",
+    "heroTitle": "Complete Photography, Events & Production",
+    "heroDescription": "Keyaan Events is a complete photography, event management, event production, and equipment rental company, delivering memorable experiences with creative planning and professional execution.",
+    "storyBadge": "01 — OUR STORY",
+    "storyTitle": "A Complete Event & Production Partner",
+    "storyParagraph1": "Keyaan Events is a complete photography, event management, event production, and equipment rental company serving Chennai, Madurai, and across Tamil Nadu. We bring together creative storytelling, thoughtful planning, and technical execution to make every occasion seamless and memorable.",
+    "storyParagraph2": "From weddings and celebrations to corporate events, LED wall setups, multi-camera production, and equipment rentals, our team handles every detail with care. We focus on meaningful moments, smooth coordination, and professional results that clients can trust.",
+    "storyImage": "/images/about.png",
+    "storyQuote": "Making every event memorable.",
     "stats": [
       {
         "value": "250+",
@@ -79,48 +79,76 @@
         "label": "Features & Awards"
       }
     ],
-    "photographerBadge": "02 â€” MEET THE PHOTOGRAPHER",
-    "photographerHeadline": "Editorial Mastery & Quiet Presence",
-    "photographerName": "Josh",
-    "photographerRole": "Lead Photographer & Founder",
-    "photographerImage": "/Fonder.jpeg",
-    "photographerBio1": "Hello, I am Josh. As a photographer, my goal is simple: to document your most meaningful milestones so faithfully that every time you revisit your photographs, you are instantly transported back to how the moment truly felt.",
-    "photographerBio2": "My approach combines quiet photojournalism with refined, editorial portraiture. Whether documenting a sacred church ceremony in the English countryside, a historic countryside manor celebration, or a joyful family garden gathering, I bring patience, warmth, and keen observation to every commission.",
-    "photographerQuote": "I don't just photograph what things look like â€” I photograph what they feel like. Your family's unique laughter, sacred vows, and candid joys deserve to be captured with dignity and timeless care.",
+    "photographerBadge": "02 — MEET THE FOUNDER",
+    "photographerHeadline": "Founded by Suresh",
+    "photographerName": "Suresh",
+    "photographerRole": "Founder",
+    "photographerImage": "/images/founder.png",
+    "photographerBio1": "Suresh founded Keyaan Events with a clear vision: to offer clients a trusted team for photography, event management, event production, and equipment rentals under one roof. His hands-on approach and commitment to quality shape every project the company delivers.",
+    "photographerBio2": "With a focus on planning, creativity, and reliable execution, Suresh leads Keyaan Events in creating memorable weddings, celebrations, and productions. The goal is simple—make every event smooth, meaningful, and professionally handled from start to finish.",
+    "photographerQuote": "Every event deserves careful planning, honest service, and memories that last.",
     "pillars": [
       {
-        "title": "Emotional Authenticity",
-        "desc": "We never force artificial poses or stiff smiles. The truest beauty lives in honest tears, spontaneous laughter, and quiet glances between loved ones."
+        "title": "Authentic Photography & Storytelling",
+        "desc": "Capturing genuine emotions, celebrations, and unforgettable moments."
       },
       {
-        "title": "Unobtrusive Documentary Approach",
-        "desc": "We blend seamlessly into your wedding or family celebration, capturing the natural rhythm of your day without interrupting sacred rituals."
+        "title": "Creative Direction & Composition",
+        "desc": "Thoughtful framing, artistic vision, and professional visual presentation."
       },
       {
-        "title": "Timeless Warmth & Elegant Composition",
-        "desc": "Every image is individually color-graded with rich, organic tones that honor true skin tones and fabric textures without fading trends."
+        "title": "Natural Lighting & Cinematic Quality",
+        "desc": "Beautiful lighting, balanced colours, and refined image editing."
       },
       {
-        "title": "Archival Heirloom Longevity",
-        "desc": "We design our photographs and handcrafted albums to outlive generations. Fifty years from now, your family will look at these frames with awe."
+        "title": "Wedding & Cultural Photography",
+        "desc": "Preserving Tamil wedding traditions, rituals, family celebrations, and cultural heritage."
+      },
+      {
+        "title": "Model & Fashion Shoots",
+        "desc": "Professional portfolios, fashion photography, editorial shoots, and creative portraits."
+      },
+      {
+        "title": "Event & Corporate Photography",
+        "desc": "Capturing conferences, business gatherings, celebrations, and important occasions."
+      },
+      {
+        "title": "Professional Videography & Multi-Camera Production",
+        "desc": "High-quality video coverage, coordinated camera operations, and live production."
+      },
+      {
+        "title": "Creative Editing & Final Delivery",
+        "desc": "Carefully edited photographs and videos with consistent quality and professional presentation."
       }
     ],
     "faqs": [
       {
-        "q": "How far in advance should we inquire for dates?",
-        "a": "We recommend inquiring 6 to 12 months in advance for peak UK wedding dates and weekend celebrations. For newborn, family, and birthday sessions, 3 to 6 weeks notice is ideal."
+        "q": "What services does Keyaan Events provide?",
+        "a": "Keyaan Events offers professional photography, wedding photography, model and fashion shoots, event management, corporate event production, LED wall services, live multi-camera production, and specialized equipment rentals."
       },
       {
-        "q": "Which areas do you cover for commissions?",
-        "a": "We regularly photograph weddings and celebrations across regional venues, private countryside estates, and select destination commissions."
+        "q": "Which locations do you serve?",
+        "a": "We primarily serve Chennai, Madurai, and other locations across Tamil Nadu. Projects outside these areas can also be discussed based on requirements."
       },
       {
-        "q": "When will our photography gallery be delivered?",
-        "a": "You will receive a curated preview of 25â€“30 hand-graded highlight frames within 48 to 72 hours of your celebration. Your full, high-resolution digital gallery is delivered within 3 to 4 weeks."
+        "q": "Can I book photography and event management together?",
+        "a": "Yes. You can combine photography, videography, event planning, stage arrangements, LED wall services, and production support according to your event requirements."
       },
       {
-        "q": "Can we visit your studio for an in-person consultation?",
-        "a": "Our new dedicated studio premises will be officially opening next month! In the meantime, we are delighted to meet with couples and families virtually or by private appointment to review portfolio collections and discuss your plans."
+        "q": "Do you provide corporate event and live production services?",
+        "a": "Yes. We provide corporate event arrangements, stage production, lighting, sound, LED displays, professional camera operators, and multi-camera live production."
+      },
+      {
+        "q": "Do you provide equipment rentals?",
+        "a": "Yes. Our rental services include LED walls, flex frames, 360° rotating cameras, pyrotechnic equipment, and paper blast and confetti equipment, subject to availability."
+      },
+      {
+        "q": "Can I book a professional model or fashion shoot?",
+        "a": "Yes. We offer model portfolio photography, fashion shoots, creative portraits, editorial photography, and commercial photography."
+      },
+      {
+        "q": "How can I enquire about your services?",
+        "a": "You can contact Keyaan Events through our website's Check Availability page or WhatsApp Enquiry option. Share your event details and requirements, and our team can discuss the suitable services with you."
       }
     ]
   },
@@ -129,8 +157,19 @@
       "id": 1,
       "shortName": "Weddings",
       "category": "Wedding Photography",
-      "badge": "01 / 12 â€” SACRED VOWS",
-      "image": "/images/photographys/wedding-photography/1.jpg",
+      "title": "Stories Worth Remembering",
+      "subtitle": "Capturing Sacred Muhurtham Rituals, Pure Emotion & Timeless Elegance",
+      "alt": "South Indian wedding ceremony captured by Keyaan Events",
+      "explorePath": "/weddings",
+      "exploreText": "Explore Weddings",
+      "image": "/images/optimized/wedding-photography/2.jpg"
+    },
+    {
+      "id": 2,
+      "shortName": "Weddings",
+      "category": "Wedding Photography",
+      "badge": "01 / 12 — SACRED VOWS",
+      "image": "/images/optimized/wedding-photography/1.jpg",
       "title": "Stories Worth Remembering",
       "subtitle": "Capturing Sacred Vows, Pure Emotion & Timeless Elegance",
       "alt": "Traditional British church wedding ceremony with bride and groom at the altar",
@@ -140,11 +179,11 @@
       "published": true
     },
     {
-      "id": 2,
+      "id": 3,
       "shortName": "Birthdays",
       "category": "Birthday Celebrations",
-      "badge": "02 / 12 â€” JOYFUL MILESTONES",
-      "image": "/images/photographys/birthday-celebrations/1.jpg",
+      "badge": "02 / 12 — JOYFUL MILESTONES",
+      "image": "/images/optimized/birthday-celebrations/1.jpg",
       "title": "Every Celebration Deserves Art",
       "subtitle": "From Milestone First Birthdays to Grand Family Jubilees",
       "alt": "Joyful birthday celebration with colorful balloons, glowing sparkler candles and celebratory party decor",
@@ -154,11 +193,11 @@
       "published": true
     },
     {
-      "id": 3,
+      "id": 4,
       "shortName": "Maternity",
       "category": "Maternity Photography",
-      "badge": "03 / 12 â€” THE MIRACLE OF LIFE",
-      "image": "/images/photographys/maternity-photography/1.jpg",
+      "badge": "03 / 12 — THE MIRACLE OF LIFE",
+      "image": "/images/optimized/maternity-photography/1.jpg",
       "title": "Elegance & Expecting Wonder",
       "subtitle": "Poetic Fine-Art Portraits Celebrating the Sacred Anticipation of New Life",
       "alt": "Expectant mother in flowing couture gown holding baby bump at sunset meadow",
@@ -168,11 +207,22 @@
       "published": true
     },
     {
+      "id": 5,
+      "shortName": "Wedding Highlight",
+      "category": "Wedding Photography",
+      "title": "Timeless Wedding Moments",
+      "subtitle": "Grand Celebrations, Elegant Rituals & Beautifully Preserved Memories",
+      "alt": "Wedding photography highlight by Keyaan Events",
+      "explorePath": "/weddings",
+      "exploreText": "Explore Weddings",
+      "image": "/images/optimized/wedding-photography/7.jpg"
+    },
+    {
       "id": 6,
       "shortName": "Engagement",
       "category": "Engagement Photography",
-      "badge": "06 / 12 â€” THE SACRED PROMISE",
-      "image": "/images/photographys/engagement-photography/1.jpg",
+      "badge": "06 / 12 — THE SACRED PROMISE",
+      "image": "/images/optimized/engagement-photography/1.jpg",
       "title": "Romantic Vows & The Proposal",
       "subtitle": "Preserving the Heartbeat of the Question & The Radiance of the Answer",
       "alt": "Romantic surprise proposal on bended knee with candlelit rooftop terrace setting",
@@ -185,8 +235,8 @@
       "id": 7,
       "shortName": "Baby & Newborn",
       "category": "Baby & Newborn Photography",
-      "badge": "07 / 12 â€” GENTLE BEGINNINGS",
-      "image": "/images/photographys/baby-newborn-photography/1.jpg",
+      "badge": "07 / 12 — GENTLE BEGINNINGS",
+      "image": "/images/optimized/baby-newborn-photography/1.jpg",
       "title": "Tiny Fingers & Soft Wonder",
       "subtitle": "Unhurried Sessions Preserving the Delicate Innocence of First Days",
       "alt": "Parents joyfully holding baby up in blooming spring garden",
@@ -199,8 +249,8 @@
       "id": 8,
       "shortName": "Festivals",
       "category": "Festival & Cultural Celebrations",
-      "badge": "08 / 12 â€” BRITISH HERITAGE & SEASONS",
-      "image": "/images/photographys/festival-cultural-celebrations/1.jpg",
+      "badge": "08 / 12 — BRITISH HERITAGE & SEASONS",
+      "image": "/images/optimized/festival-cultural-celebrations/1.jpg",
       "title": "Festivals & Seasonal Magic",
       "subtitle": "Illuminated Christmas Markets, Twilight Glowing Lanterns & Joy",
       "alt": "Traditional British Christmas market illuminated by warm golden lights",
@@ -210,32 +260,40 @@
       "published": true
     },
     {
-      "id": 11,
-      "shortName": "Corporate",
-      "category": "Corporate Event Photography",
-      "badge": "11 / 12 â€” PRESTIGE & EXCELLENCE",
-      "image": "/images/photographys/corporate-event-photography/1.jpg",
-      "title": "Elevating Brand Excellence",
-      "subtitle": "High-Impact Visual Storytelling for Conferences, Galas & Summits",
-      "alt": "Polished corporate gala event and conference session with attendees",
-      "explorePath": "/corporate-events",
-      "exploreText": "Explore Corporate",
-      "order": 11,
-      "published": true
+      "id": 9,
+      "shortName": "Baby & Newborn",
+      "category": "Baby & Newborn Photography",
+      "image": "/images/optimized/baby-newborn-photography/2.jpg",
+      "title": "Tiny Moments, Lifelong Memories",
+      "subtitle": "Gentle Newborn Portraits & Heartwarming Family Beginnings",
+      "alt": "Baby and newborn photography by Keyaan Events",
+      "explorePath": "/baby-family",
+      "exploreText": "Explore Baby & Family",
+      "objectPosition": "center 35%"
     },
     {
-      "id": 12,
-      "shortName": "Graduations",
-      "category": "Graduation Photography",
-      "badge": "12 / 12 â€” ACADEMIC TRIUMPH",
-      "image": "/images/grad_photo.jpg",
-      "title": "The Pinnacle of Achievement",
-      "subtitle": "Honoring Milestone Degrees, Historic Regalia & Hard-Earned Pride",
-      "alt": "Proud university graduate holding diploma scroll in historic campus regalia",
-      "explorePath": "/graduations",
-      "exploreText": "Explore Graduations",
-      "order": 12,
-      "published": true
+      "id": 10,
+      "shortName": "Corporate Production",
+      "category": "Corporate Event Production",
+      "image": "/images/optimized/corporate-event-production/1.jpg",
+      "title": "Seamless Corporate Production",
+      "subtitle": "Professional Stage, AV & Event Execution for Impactful Corporate Experiences",
+      "alt": "Corporate event production setup by Keyaan Events",
+      "explorePath": "/services/corporate-production",
+      "exploreText": "Explore Corporate Production",
+      "objectPosition": "center center"
+    },
+    {
+      "shortName": "Corporate Events",
+      "category": "Corporate Event Photography",
+      "image": "/images/optimized/corporate-event-photography/1.jpg",
+      "title": "Corporate Events & Conferences",
+      "subtitle": "Annual Days, Award Ceremonies, Product Launches & Stage Production",
+      "alt": "Corporate event photography by Keyaan Events",
+      "explorePath": "/corporate-events",
+      "exploreText": "Explore Corporate",
+      "objectPosition": "center 35%",
+      "id": 11
     }
   ],
   "services": [
@@ -244,9 +302,9 @@
       "num": "01",
       "title": "Wedding Photography",
       "quote": "Every ritual, every glance, every unrepeatable emotion.",
-      "desc": "Full-day documentary coverage of sacred wedding celebrations. From historic British church ceremonies and cathedral aisles to countryside manor receptions, intimate couple portraits, and authentic family tears of joy.",
-      "image": "/images/photographys/wedding-photography/1.jpg",
-      "alt": "Traditional British church wedding ceremony with floral arch at altar",
+      "desc": "Full-day documentary coverage of sacred Tamil wedding celebrations across Chennai and Madurai. From traditional muhurtham rituals and flower-draped mandapams to grand evening receptions and candid family portraits.",
+      "image": "/images/optimized/wedding-photography/2.jpg",
+      "alt": "Traditional South Indian Tamil wedding ceremony and mandapam",
       "path": "/weddings",
       "ctaText": "EXPLORE WEDDING STORIES",
       "order": 1,
@@ -256,9 +314,9 @@
       "id": 2,
       "num": "02",
       "title": "Birthday Celebrations",
-      "quote": "Every birthday has a story â€” far beyond the cake cutting.",
+      "quote": "Every birthday has a story — far beyond the cake cutting.",
       "desc": "From milestone first birthdays to energetic themed parties, we document the anticipation, bespoke stage decor, joyous games, family embraces, and the quiet moments in between.",
-      "image": "/images/photographys/birthday-celebrations/1.jpg",
+      "image": "/images/optimized/birthday-celebrations/1.jpg",
       "alt": "Joyful birthday celebration with children, glowing candles, balloons, and cake",
       "path": "/birthday-photography",
       "ctaText": "EXPLORE BIRTHDAY STORIES",
@@ -271,7 +329,7 @@
       "title": "Maternity Photography",
       "quote": "Carrying life, radiating grace, embracing tomorrow.",
       "desc": "Gentle, empowering fine-art maternity sessions celebrating the profound beauty of motherhood. Conducted either on-location in tranquil natural light or in private comfort.",
-      "image": "/images/photographys/maternity-photography/1.jpg",
+      "image": "/images/optimized/maternity-photography/1.jpg",
       "alt": "Serene expectant mother in flowing ivory gown bathed in warm afternoon sunlight",
       "path": "/maternity",
       "ctaText": "EXPLORE MATERNITY STORIES",
@@ -286,7 +344,7 @@
       "event": "Church Wedding",
       "location": "Church & Countryside Manor",
       "rating": 5,
-      "review": "Josh documented our church ceremony and manor reception with such breathtaking sensitivity. Looking through the gallery feels like reliving every vow, every tear, and every burst of laughter with our family.",
+      "review": "Keyaan Events documented our church ceremony and manor reception with such breathtaking sensitivity. Looking through the gallery feels like reliving every vow, every tear, and every burst of laughter with our family.",
       "image": "/images/church-wedding-ceremony.jpg",
       "order": 1,
       "published": true
@@ -297,7 +355,7 @@
       "event": "Church Wedding & Countryside Reception",
       "location": "Cathedral & Country Estate",
       "rating": 5,
-      "review": "Finding a photographer who understands both fine-art aesthetics and the quiet reverence of a traditional church ceremony was essential. Josh and his team captured every holy moment and candid glance flawlessly.",
+      "review": "Finding a photographer who understands both fine-art aesthetics and the quiet reverence of a traditional church ceremony was essential. Keyaan Events and his team captured every holy moment and candid glance flawlessly.",
       "image": "/images/church-wedding-ceremony.jpg",
       "order": 2,
       "published": true
@@ -308,7 +366,7 @@
       "event": "First Birthday & Cake Smash",
       "location": "First Milestone Celebration",
       "rating": 5,
-      "review": "They captured our sonâ€™s first birthday with such patience. Not just the cake cutting, but the grandparents laughing, cousins playing on the lawn, and the little expressions we never want to forget.",
+      "review": "They captured our son’s first birthday with such patience. Not just the cake cutting, but the grandparents laughing, cousins playing on the lawn, and the little expressions we never want to forget.",
       "image": "/images/birthday_01.png",
       "order": 3,
       "published": true
@@ -319,7 +377,7 @@
       "event": "Countryside Manor Wedding",
       "location": "Cotswolds Estate, UK",
       "rating": 5,
-      "review": "From our morning preparations to the candlelight sparkler exit, Josh captured every fleeting glance and emotion with sheer editorial mastery. The gallery brought our entire family to tears.",
+      "review": "From our morning preparations to the candlelight sparkler exit, Keyaan Events captured every fleeting glance and emotion with sheer editorial mastery. The gallery brought our entire family to tears.",
       "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
       "order": 5,
       "published": true
@@ -330,7 +388,7 @@
       "event": "Secret Proposal & Golden Hour Engagement",
       "location": "Surrey Hills Estate, UK",
       "rating": 5,
-      "review": "Josh helped coordinate the surprise proposal timing and secret vantage point flawlessly. The raw emotion captured in the golden hour light is beyond anything we imagined. Truly unforgettable artistry.",
+      "review": "Keyaan Events helped coordinate the surprise proposal timing and secret vantage point flawlessly. The raw emotion captured in the golden hour light is beyond anything we imagined. Truly unforgettable artistry.",
       "image": "/images/engagement-img-1.jpg",
       "order": 6,
       "published": true
@@ -353,20 +411,20 @@
     "logoBlack": "/Logo.png",
     "ctaButtonText": "Check Availability",
     "ctaButtonLink": "/check-availability",
-    "copyrightText": "Â© 2026 Keyaan Events. All rights reserved.",
+    "copyrightText": "© 2026 Keyaan Events. All rights reserved.",
     "footerDescription": "Professional Event Management, LED Wall Services, Equipment Rentals & Multi-Camera Production Across Chennai, Madurai and Tamil Nadu.",
-    "seoDefaultTitle": "Keyaan Events | Event Management, LED Wall & Production â€” Chennai & Madurai",
-    "seoDescription": "Professional Event Management, LED Wall Rental, 360Â° Camera & Equipment Rentals, Wedding Photography, and Multi-Camera Reality Show Production in Chennai, Madurai & Tamil Nadu.",
+    "seoDefaultTitle": "Keyaan Events | Event Management, LED Wall & Production — Chennai & Madurai",
+    "seoDescription": "Professional Event Management, LED Wall Rental, 360° Camera & Equipment Rentals, Wedding Photography, and Multi-Camera Reality Show Production in Chennai, Madurai & Tamil Nadu.",
     "studioName": "Keyaan Events",
     "lightLogo": "/Logo.png",
     "bookingButtonText": "Check Availability",
     "bookingButtonLink": "/check-availability",
-    "seoTitle": "Keyaan Events | Event Management, LED Wall & Production â€” Chennai & Madurai"
+    "seoTitle": "Keyaan Events | Event Management, LED Wall & Production — Chennai & Madurai"
   },
   "anotherStudio": {
     "enabled": false,
     "studioName": "De Fab Studio",
-    "eyebrow": "OUR ANOTHER STUDIO â€” UNITED KINGDOM",
+    "eyebrow": "OUR ANOTHER STUDIO — UNITED KINGDOM",
     "heading": "Introducing De Fab Studio",
     "subheading": "A New Space for Extraordinary Stories.",
     "posterImage": "/another_studio.png",

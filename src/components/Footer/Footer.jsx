@@ -68,10 +68,11 @@ export default function Footer() {
                     href={instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-10 h-10 border border-ivory/20 flex items-center justify-center transition-all duration-400 hover:border-gold hover:text-gold"
+                    className="inline-flex items-center gap-2.5 border border-ivory/20 px-3 py-2 transition-all duration-400 hover:border-gold hover:text-gold"
                     aria-label="Instagram"
                   >
                     <InstagramIcon className="w-4 h-4" />
+                    <span className="text-[11px] uppercase tracking-[0.14em]">Instagram</span>
                   </a>
                 )}
                 {facebook && (

@@ -41,10 +41,10 @@ export default function Maternity() {
         'Seamless maternity-to-newborn collective packages available',
       ]}
       quote={{
-        text: 'I was hesitant about how I would look at 32 weeks, but Josh made me feel like an editorial goddess. The photos are pure art.',
+        text: 'I was hesitant about how I would look at 32 weeks, but Keyaan Events made me feel like an editorial goddess. The photos are pure art.',
         author: 'Charlotte & James — Maternity Commission',
       }}
-      quoteImage="/images/photographys/maternity-photography/2.jpg"
+      quoteImage="/images/optimized/maternity-photography/2.jpg"
     />
   )
 }

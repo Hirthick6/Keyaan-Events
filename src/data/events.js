@@ -1,5 +1,5 @@
 // ============================================================
-// EVENT CATEGORIES DATA — Keyaan Events (UK)
+// EVENT CATEGORIES DATA — Keyaan Events (Chennai & Madurai, Tamil Nadu)
 // ============================================================
 
 export const eventCategories = [
@@ -8,8 +8,8 @@ export const eventCategories = [
     title: 'Weddings',
     tagline: 'Where Forever Begins',
     description:
-      'From historic British church weddings and cathedral aisles to countryside manor celebrations and romantic estate grounds, we chronicle every unrepeatable chapter of your wedding day with timeless elegance.',
-    heroImage: '/images/photographys/wedding-photography/1.jpg',
+      'Traditional and contemporary wedding photography, capturing beautiful wedding ceremonies, sacred rituals, candid family moments, couple portraits, and unforgettable celebrations.',
+    heroImage: '/images/optimized/wedding-photography/1.jpg',
     path: '/weddings',
     subcategories: [
       'British Church Weddings',
@@ -27,8 +27,8 @@ export const eventCategories = [
     title: 'Birthday Celebrations',
     tagline: 'Every Birthday Deserves Its Own Story',
     description:
-      'We capture the complete birthday experience across curated celebration venues — from children’s joyful cake-cutting and balloon wonderlands to distinguished adult milestone jubilees.',
-    heroImage: '/images/birthday_01.png',
+      'Creative birthday photography capturing cake-cutting ceremonies, decorations, joyful expressions, family gatherings, and memorable birthday celebrations.',
+    heroImage: '/images/optimized/birthday-celebrations/1.jpg',
     path: '/birthday-photography',
     subcategories: [
       'Children’s Birthday Parties',
@@ -47,7 +47,7 @@ export const eventCategories = [
     tagline: 'The Sacred Promise',
     description:
       'Surprise proposals in scenic parklands, historic estates, intimate ring ceremonies, and celebratory parties surrounded by close family and friends.',
-    heroImage: '/images/photographys/engagement-photography/1.jpg',
+    heroImage: '/images/optimized/engagement-photography/1.jpg',
     path: '/engagement',
     subcategories: [
       'Scenic Park Surprise Proposals',
@@ -64,7 +64,7 @@ export const eventCategories = [
     tagline: 'Tiny Moments, Timeless Love',
     description:
       'Gentle newborn photography, milestone cake smashes, and natural lifestyle family portraits in blooming gardens, scenic parklands, and the cozy comfort of your home.',
-    heroImage: '/images/photographys/baby-newborn-photography/1.jpg',
+    heroImage: '/images/optimized/baby-newborn-photography/1.jpg',
     path: '/baby-family',
     subcategories: [
       'Newborn Baby Portraits',
@@ -80,10 +80,10 @@ export const eventCategories = [
   {
     id: 'festivals',
     title: 'Festivals & Seasonal Celebrations',
-    tagline: 'Christmas Holiday Magic & Halloween Autumn Wonders',
+    tagline: 'Traditional Festivals & Vibrant Culture',
     description:
-      'Authentic seasonal festival photography — from the glowing lights of winter Christmas markets and decorated trees to atmospheric autumn pumpkin patches and Halloween festivals.',
-    heroImage: '/images/photographys/festival-cultural-celebrations/1.jpg',
+      'Photography covering traditional festivals, cultural celebrations, community gatherings, seasonal events, and vibrant celebrations across Tamil Nadu.',
+    heroImage: '/images/optimized/festival-cultural-celebrations/1.jpg',
     path: '/festivals',
     subcategories: [
       'Christmas Market Stalls & Winter Evenings',
@@ -103,7 +103,7 @@ export const eventCategories = [
     tagline: 'High-Impact Event Coverage',
     description:
       'Polished event photography for conferences, brand summits, panel discussions, and executive gatherings across premier venues and gala ballrooms.',
-    heroImage: '/images/corporate-img-1.jpg',
+    heroImage: '/images/optimized/corporate-event-photography/1.jpg',
     path: '/corporate-events',
     subcategories: [
       'Conferences & Executive Summits',

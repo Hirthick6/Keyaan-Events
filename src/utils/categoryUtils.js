@@ -15,7 +15,7 @@ export const PHOTOGRAPHY_CATEGORIES = [
   { id: 'sports-photography', label: 'Sports Photography', canonical: 'sports-photography' },
   { id: 'product-photography', label: 'Product Photography', canonical: 'product-photography' },
   { id: 'car-photography', label: 'Car & Vehicle Photography', canonical: 'car-photography' },
-  { id: 'model-photography', label: 'Model & Fashion Photography', canonical: 'model-photography' },
+  { id: 'model-photography', label: 'Model & Fashion Shoot', canonical: 'model-photography' },
 ]
 
 export function normalizeCategoryKey(raw) {

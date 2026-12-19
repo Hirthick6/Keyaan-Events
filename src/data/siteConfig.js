@@ -19,7 +19,7 @@ export const siteConfig = {
   foundedYear: 2019,
   photographerName: 'Keyaan Events',
   social: {
-    instagram: 'https://www.instagram.com/keyaan_events/',
+    instagram: 'https://www.instagram.com/keyaan_events?psln=NjVxcHI4OWZ1NjVm',
     facebook: '',
   },
   seo: {
@@ -46,7 +46,7 @@ export const navigation = [
       { label: 'Festival & Cultural Celebrations', path: '/festivals' },
       { label: 'Corporate Event Photography', path: '/corporate-events' },
       { label: 'Maternity Photography', path: '/maternity' },
-      { label: 'Model & Fashion Photography', path: '/model-photography' },
+      { label: 'Model & Fashion Shoot', path: '/model-photography' },
     ],
   },
   {

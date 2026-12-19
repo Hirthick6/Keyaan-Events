@@ -7,31 +7,31 @@ import { siteConfig } from '../data/siteConfig'
 const productionPillars = [
   {
     icon: Video,
-    title: 'Multi-Camera Production',
+    title: 'Multi-Camera Event Coverage',
     description:
-      'Synchronized multi-angle camera setups for live weddings, cultural concerts, corporate town halls, and television broadcasts.',
-    image: '/images/photographys/live-media-camera-production/1.jpg',
+      'Professional multi-camera coverage for weddings, cultural programmes, conferences, and corporate events. Our coordinated camera setups capture important moments from multiple angles to deliver comprehensive event coverage.',
+    image: '/images/optimized/live-media-camera-production/1.jpg',
   },
   {
     icon: MonitorPlay,
-    title: 'Live Event Production',
+    title: 'Live Stage & Event Coverage',
     description:
-      'Real-time video switching, IMAG feeds to stage LED walls, and uninterrupted live coverage for large audiences.',
-    image: '/images/photographys/live-media-camera-production/2.jpg',
+      'Professional live event filming and coverage for wedding celebrations, award ceremonies, cultural programmes, stage performances, and special occasions. Capture every important moment with engaging visual storytelling.',
+    image: '/images/optimized/live-media-camera-production/2.jpg',
   },
   {
     icon: Layers,
-    title: 'Stage & Technical Production',
+    title: 'Stage, Lighting & Technical Production',
     description:
-      'Integrated stage trussing, lighting cues, audio-visual synchronization, and show-calling by seasoned technicians.',
-    image: '/images/photographys/live-media-camera-production/3.jpg',
+      'Complete stage production solutions, including stage setup, decorative lighting, audio-visual coordination, technical equipment, and on-site production support for memorable events.',
+    image: '/images/optimized/live-media-camera-production/3.jpg',
   },
   {
     icon: Mic2,
-    title: 'Corporate Event Production',
+    title: 'Corporate Video & Broadcast Production',
     description:
-      'Turnkey technical production for Chennai corporate annual days, product launches, award nights, and dealer conferences.',
-    image: '/images/photographys/live-media-camera-production/4.jpg',
+      'Professional video production for corporate discussions, interviews, panel sessions, business presentations, conferences, and live broadcast-style recordings. Our coordinated camera setups capture clear and professional visual content.',
+    image: '/images/optimized/live-media-camera-production/4.jpg',
   },
 ]
 
@@ -42,7 +42,7 @@ export default function LiveProduction() {
       <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('/images/photographys/live-media-camera-production/1.jpg')" }}
+          style={{ backgroundImage: "url('/images/optimized/live-media-camera-production/1.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/80 via-deep-charcoal/70 to-deep-charcoal" />
 

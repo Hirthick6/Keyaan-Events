@@ -14,25 +14,24 @@ import { useWebsiteData } from '../hooks/useWebsiteData'
 
 const eventTypeOptions = [
   'Wedding',
-  'Pre-Wedding',
   'Engagement',
   'Birthday',
-  'Baby & Naming Ceremony',
-  'Cultural & Temple Festival',
-  'LED Wall Services',
-  'Event Management',
-  'Equipment Rental (360° / Pyro / Paper Blast)',
-  'Reality Show / Multi-Camera Production',
+  'Baby & Family Celebration',
   'Corporate Event',
-  'Model & Fashion Photography',
+  'Cultural Programme',
+  'Festival',
   'Other',
 ]
 
 const packageOptions = [
-  'Essential Collection (Intimate Celebrations)',
-  'Premium Collection (Most Popular — Full Day)',
-  'Signature Cinema & Photo (Heirloom)',
-  'Custom Bespoke Proposal',
+  'Wedding Photography',
+  'Birthday Photography',
+  'Event Management',
+  'LED Wall & Event Production',
+  'Multi-Camera Live Production',
+  'Stage Decoration',
+  'Equipment Rentals',
+  'Corporate Event Production',
 ]
 
 const requirementOptions = [
@@ -61,7 +60,7 @@ export default function CheckAvailability() {
     date: '',
     location: 'Chennai',
     guestCount: '',
-    packagePreference: 'Premium Collection (Most Popular — Full Day)',
+    packagePreference: 'Wedding Photography',
     requirements: ['Candid & Traditional Photography'],
     message: '',
   })
@@ -106,18 +105,23 @@ export default function CheckAvailability() {
       : 'None selected'
 
     const lines = [
-      `*Date Availability Check — ${nameOfStudio}*`,
+      `Hi Keyaan Events,`,
       '',
-      `• *Customer Name:* ${data.name ? data.name.trim() : 'Not specified'}`,
-      `• *Phone Number:* ${data.phone ? data.phone.trim() : 'Not specified'}`,
-      `• *Email Address:* ${data.email ? data.email.trim() : 'Not specified'}`,
-      `• *Event Type:* ${data.eventType || 'Wedding'}`,
-      `• *Event Date:* ${data.date || 'TBD'}`,
-      `• *Venue / City:* ${data.location ? data.location.trim() : 'To be confirmed'}`,
-      `• *Estimated Guest Count:* ${data.guestCount && data.guestCount.trim() ? data.guestCount.trim() : 'Not specified'}`,
-      `• *Package Preference:* ${data.packagePreference || 'Standard'}`,
-      `• *Photography Requirements:* ${reqs}`,
-      `• *Vision & Special Requests:* ${data.message && data.message.trim() ? data.message.trim() : 'None provided'}`,
+      `I would like to check availability for an upcoming event.`,
+      '',
+      `Name: ${data.name ? data.name.trim() : 'Not specified'}`,
+      `WhatsApp: ${data.phone ? data.phone.trim() : 'Not specified'}`,
+      `Event Type: ${data.eventType || 'Wedding'}`,
+      `Event Date: ${data.date || 'TBD'}`,
+      `Location: ${data.location ? data.location.trim() : 'Chennai'}`,
+      `Service Required: ${data.packagePreference || 'Wedding Photography'}`,
+      '',
+      `Additional Requirements:`,
+      `${data.message && data.message.trim() ? data.message.trim() : reqs}`,
+      '',
+      `Please share availability, packages, and further details.`,
+      '',
+      `Thank you.`,
     ]
 
     return lines.join('\n')
@@ -513,7 +517,7 @@ export default function CheckAvailability() {
                     type="button"
                     onClick={handleWhatsAppButtonClick}
                     disabled={loading}
-                    className="w-full sm:w-auto px-6 py-4 bg-[#25D366] text-deep-black font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#20ba5a] transition-all flex items-center justify-center gap-2 shadow-sm"
+                    className="w-full sm:w-auto px-6 py-4 bg-[#25D366] text-white font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#20ba5a] transition-all flex items-center justify-center gap-2 shadow-sm"
                   >
                     <WhatsAppIcon className="w-4 h-4 fill-current" />
                     <span>WhatsApp (7639785915)</span>
@@ -523,7 +527,7 @@ export default function CheckAvailability() {
                     href={getWhatsAppUrl('919585753365', formatAvailabilityMessage(formData, studioName))}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto px-6 py-4 border border-[#25D366] text-charcoal font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#25D366] hover:text-deep-black transition-all flex items-center justify-center gap-2 shadow-sm"
+                    className="w-full sm:w-auto px-6 py-4 bg-[#25D366] text-white font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#20ba5a] transition-all flex items-center justify-center gap-2 shadow-sm"
                   >
                     <WhatsAppIcon className="w-4 h-4 fill-current" />
                     <span>WhatsApp (9585753365)</span>

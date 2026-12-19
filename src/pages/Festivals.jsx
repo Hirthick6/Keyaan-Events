@@ -43,7 +43,7 @@ export default function Festivals() {
       <section className="relative min-h-[88vh] lg:min-h-[94vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/photographys/festival-cultural-celebrations/1.jpg"
+            src="/images/optimized/festival-cultural-celebrations/1.jpg"
             alt="Warm glowing British Christmas festival market stalls illuminated by golden lights"
             className="w-full h-full object-cover scale-105 animate-ken-burns"
           />
@@ -144,7 +144,7 @@ export default function Festivals() {
             <div className="relative">
               <div className="relative z-10 overflow-hidden shadow-luxury border-4 border-[#F8F3EA]">
                 <img
-                  src="/images/photographys/festival-cultural-celebrations/2.jpg"
+                  src="/images/optimized/festival-cultural-celebrations/2.jpg"
                   alt="Carved Jack-o’-Lanterns glowing at dusk on autumn leaves"
                   className="w-full h-[520px] object-cover"
                 />

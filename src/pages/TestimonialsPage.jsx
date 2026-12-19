@@ -3,51 +3,9 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Star, Quote, Sparkles, Heart, MessageSquare, ArrowRight, Calendar, CheckCircle2 } from 'lucide-react'
 import { testimonials as fallbackTestimonials } from '../data/testimonials'
-import { useWebsiteData } from '../hooks/useWebsiteData'
-
-const additionalTestimonials = [
-  {
-    id: 7,
-    name: 'Harrison & Victoria',
-    event: 'Countryside Manor Wedding',
-    location: 'Cotswolds Estate, UK',
-    rating: 5,
-    review:
-      'From our morning preparations to the candlelight sparkler exit, Josh captured every fleeting glance and emotion with sheer editorial mastery. The gallery brought our entire family to tears.',
-    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80',
-    date: 'Autumn Celebration',
-  },
-  {
-    id: 8,
-    name: 'Siddharth & Priya',
-    event: 'Grand Engagement & Sangeet',
-    location: 'Chennai Luxury Venue',
-    rating: 5,
-    review:
-      'We wanted energetic documentary coverage for our celebrations without intrusive lights or posing. Josh and the team were discreet, punctual, and delivered photos that exceeded all our expectations.',
-    image: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80',
-    date: 'Summer Jubilee',
-  },
-  {
-    id: 9,
-    name: 'Dr. Rebecca & Marcus',
-    event: 'University Graduation & Family Feast',
-    location: 'Oxfordshire, UK',
-    rating: 5,
-    review:
-      'An exceptional eye for natural composition and genuine warmth. Graduating with my doctorate was a monumental family milestone, and the heirloom prints we received are priceless.',
-    image: '/images/graduation-ceremony-regalia.jpg',
-    date: 'Spring Milestone',
-  },
-]
-
-const fallbackAll = fallbackTestimonials
 
 export default function TestimonialsPage() {
-  const { testimonials: dynamicTestimonials } = useWebsiteData()
-  const filteredTestimonials = (dynamicTestimonials && dynamicTestimonials.length > 0)
-    ? dynamicTestimonials
-    : fallbackAll
+  const filteredTestimonials = fallbackTestimonials
 
   return (
     <div className="bg-[#F8F3EA] min-h-screen">
@@ -71,7 +29,7 @@ export default function TestimonialsPage() {
             className="inline-flex items-center gap-2 text-caption uppercase tracking-[0.25em] text-[#E5BA78] font-sans font-semibold mb-3.5 drop-shadow-[0_1px_8px_rgba(229,186,120,0.35)]"
           >
             <Sparkles className="w-3.5 h-3.5 text-[#E5BA78]" />
-            <span>KIND WORDS & HEIRLOOM MEMORIES</span>
+            <span>WHAT OUR CLIENTS SAY</span>
           </motion.div>
 
           <motion.h1

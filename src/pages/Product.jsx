@@ -44,7 +44,7 @@ export default function Product() {
         'Creative prop sourcing, bespoke backdrops, and brand identity styling',
       ]}
       quote={{
-        text: 'The imagery Josh delivered increased our e-commerce conversion rate noticeably. The clarity of glass reflections and label embossing is world-class.',
+        text: 'The imagery Keyaan Events delivered increased our e-commerce conversion rate noticeably. The clarity of glass reflections and label embossing is world-class.',
         author: 'Julian Thorne — Luxury Botanical Founder',
       }}
       quoteImage="/images/product_shoot_1.jpg"

@@ -96,7 +96,7 @@ export default function BrandStory() {
               {/* Main Image */}
               <div className="image-reveal aspect-[3/4] overflow-hidden">
                 <img
-                  src="/images/photographys/wedding-photography/2.jpg"
+                  src="/images/optimized/wedding-photography/2.jpg"
                   alt="Keyaan Events wedding photography"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -112,7 +112,7 @@ export default function BrandStory() {
               >
                 <div className="image-reveal w-full h-full overflow-hidden">
                   <img
-                    src="/images/photographys/wedding-photography/3.jpg"
+                    src="/images/optimized/wedding-photography/3.jpg"
                     alt="Keyaan Events wedding celebration"
                     className="w-full h-full object-cover"
                     loading="lazy"

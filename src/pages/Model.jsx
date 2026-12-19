@@ -44,10 +44,10 @@ export default function Model() {
         'Multiple wardrobe changes, styling assistance, and studio or location options',
       ]}
       quote={{
-        text: 'Josh understands model posing and lighting like few photographers I’ve worked with. The images signed me with a top Chennai agency within two weeks.',
+        text: 'Keyaan Events understands model posing and lighting like few photographers I’ve worked with. The images signed me with a top Chennai agency within two weeks.',
         author: 'Aria Sterling — Fashion Model',
       }}
-      quoteImage="/images/photographys/model-fashion-photography/2.jpg"
+      quoteImage="/images/optimized/model-fashion-photography/2.jpg"
     />
   )
 }

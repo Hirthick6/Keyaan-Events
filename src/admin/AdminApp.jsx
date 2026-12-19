@@ -102,7 +102,7 @@ function Login({ onLogin }) {
       const isDefaultPass = password === 'Keyaan Eventsjose@studio123' || (cleanUser === 'admin' && password === 'admin123')
 
       if (isDefaultUser && isDefaultPass) {
-        const fallbackToken = 'josh-admin-token-' + Date.now()
+        const fallbackToken = 'Keyaan Events-admin-token-' + Date.now()
         try { sessionStorage.setItem('adminToken', fallbackToken) } catch (_) { }
         onLogin(fallbackToken)
         return
@@ -1340,7 +1340,7 @@ function AboutEditor({ data, onSave, saving, token }) {
 
         {/* 02: Meet the Photographer */}
         <h3 style={{ fontSize: '1rem', color: 'var(--admin-accent)', marginTop: '2rem', marginBottom: '1rem' }}>
-          02 — Meet the Photographer (Josh)
+          02 — Meet the Photographer (Keyaan Events)
         </h3>
         <div className="admin-grid">
           <div className="admin-input-group">
@@ -1637,7 +1637,7 @@ function TestimonialsEditor({ data, onSave, saving, token }) {
         event: 'Wedding Celebration',
         location: 'Chennai, UK',
         rating: 5,
-        review: 'Josh captured every emotion with sheer editorial mastery.',
+        review: 'Keyaan Events captured every emotion with sheer editorial mastery.',
         image: '',
         date: 'Recent Celebration',
         published: true

@@ -43,7 +43,7 @@ export default function BirthdayPhotography() {
       <section className="relative min-h-[85vh] lg:min-h-[92vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/photographys/birthday-celebrations/1.jpg"
+            src="/images/optimized/birthday-celebrations/1.jpg"
             alt="Joyful birthday celebration with colorful confetti and happy party atmosphere"
             className="w-full h-full object-cover scale-105 animate-ken-burns"
           />
@@ -143,7 +143,7 @@ export default function BirthdayPhotography() {
             <div className="relative">
               <div className="relative z-10 overflow-hidden shadow-luxury border-4 border-[#F8F3EA]">
                 <img
-                  src="/images/photographys/birthday-celebrations/2.jpg"
+                  src="/images/optimized/birthday-celebrations/2.jpg"
                   alt="Artisanal floral birthday cake with sparklers and macarons"
                   className="w-full h-[520px] object-cover"
                 />
@@ -151,7 +151,7 @@ export default function BirthdayPhotography() {
 
               <div className="absolute -bottom-6 -left-6 z-20 bg-[#FAF6EE] p-6 shadow-luxury max-w-xs border border-[#D8B77A]/60 hidden sm:block">
                 <p className="font-serif italic text-base text-[#292522] mb-2 leading-relaxed">
-                  "Josh captured the pure spirit of our son's party. Looking at the photos brings all that joy right back."
+                  "Keyaan Events captured the pure spirit of our son's party. Looking at the photos brings all that joy right back."
                 </p>
                 <p className="text-caption text-[#B9975B] uppercase tracking-widest font-nav font-semibold">
                   Emily & James — Birthday Clients

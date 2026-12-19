@@ -12,7 +12,7 @@ const filmShowcases = [
     category: 'Wedding Film',
     location: 'Countryside Estate & Historic Chapel',
     duration: '4:45 min',
-    thumbnail: '/images/photographys/wedding-photography/1.jpg',
+    thumbnail: '/images/optimized/wedding-photography/1.jpg',
     synopsis: 'An intimate countryside wedding combining historic stone chapel vows, acoustic melodies, and a joyful twilight lantern celebration.',
   },
   {
@@ -21,7 +21,7 @@ const filmShowcases = [
     category: 'Pre-Wedding Cinema',
     location: 'River Promenade & Classic Colonnades',
     duration: '3:15 min',
-    thumbnail: '/images/photographys/engagement-photography/1.jpg',
+    thumbnail: '/images/optimized/engagement-photography/1.jpg',
     synopsis: 'Windblown hair, golden river reflections, and historic architecture. An intimate visual poem exploring their love story.',
   },
   {
@@ -30,7 +30,7 @@ const filmShowcases = [
     category: 'Celebration Film',
     location: 'Private Garden Estate',
     duration: '2:50 min',
-    thumbnail: '/images/photographys/birthday-celebrations/1.jpg',
+    thumbnail: '/images/optimized/birthday-celebrations/1.jpg',
     synopsis: 'Laughter, clapping hands, grandparents wiping tears of joy, and a baby discovering the delight of smashing his first birthday cake.',
   },
   {
@@ -39,7 +39,7 @@ const filmShowcases = [
     category: 'Family Film',
     location: 'Historic Private Residence',
     duration: '4:10 min',
-    thumbnail: '/images/photographys/baby-newborn-photography/1.jpg',
+    thumbnail: '/images/optimized/baby-newborn-photography/1.jpg',
     synopsis: 'A tribute to a quarter century of unwavering partnership, told through vintage family photographs and heartfelt toasts from three generations.',
   },
 ]

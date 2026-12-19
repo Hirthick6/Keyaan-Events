@@ -1,9 +1,12 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Monitor, Tv, Package, ArrowRight, CheckCircle2 } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { ledWallServices, rentalEquipment, realityShowCapabilities } from '../../data/productionServices'
-import { getWhatsAppUrl } from '../../utils/whatsapp'
+import { getServiceWhatsAppUrl } from '../../utils/whatsapp'
 import { siteConfig } from '../../data/siteConfig'
+import { WhatsAppIcon } from '../common/Icons'
+import SlideshowImage from '../common/SlideshowImage'
 
 export default function ProductionHighlights() {
   return (
@@ -82,34 +85,9 @@ export default function ProductionHighlights() {
             </div>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {rentalEquipment.slice(0, 5).map((item) => (
-              <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} key={item.id}>
-                <div className="bg-white/80 border border-[#D8B77A]/35 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full">
-                  <div className="aspect-[16/10] overflow-hidden bg-deep-charcoal">
-                    <img
-                      src={item.image}
-                      alt={item.title}
-                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div className="p-6 flex flex-col flex-1">
-                    <h3 className="font-serif text-2xl text-charcoal mb-2">{item.title}</h3>
-                    <p className="text-body-sm text-charcoal/75 leading-relaxed mb-5 flex-1">
-                      {item.shortDescription}
-                    </p>
-                    <a
-                      href={getWhatsAppUrl(siteConfig.whatsapp, `Hello Keyaan Events! I would like to enquire about ${item.title}.`)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-[#25D366] text-white font-nav text-xs uppercase tracking-[0.14em] hover:bg-[#22c55e] transition-colors"
-                    >
-                      WhatsApp Enquiry
-                    </a>
-                  </div>
-                </div>
-              </motion.div>
+              <HomepageRentalCard key={item.id} item={item} />
             ))}
           </div>
         </div>
@@ -123,7 +101,7 @@ export default function ProductionHighlights() {
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
                 <div className="border border-gold/40 p-2 bg-black/30">
                   <img
-                    src="/images/photographys/live-media-camera-production/2.jpg"
+                    src="/images/optimized/live-media-camera-production/2.jpg"
                     alt="Multi-camera television and reality show production setup"
                     width="1200"
                     height="900"
@@ -166,5 +144,48 @@ export default function ProductionHighlights() {
         </div>
       </section>
     </>
+  )
+}
+
+function HomepageRentalCard({ item }) {
+  const [hovered, setHovered] = useState(false)
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.5 }}
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      className="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex"
+    >
+      <div className="bg-white/80 border border-[#D8B77A]/35 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col w-full">
+        <div className="aspect-[16/10] overflow-hidden bg-deep-charcoal">
+          <SlideshowImage
+            images={item.images}
+            fallbackImage={item.image}
+            alt={item.title}
+            paused={hovered}
+            className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+          />
+        </div>
+        <div className="p-6 flex flex-col flex-1">
+          <h3 className="font-serif text-2xl text-charcoal mb-2">{item.title}</h3>
+          <p className="text-body-sm text-charcoal/75 leading-relaxed mb-5 flex-1">
+            {item.shortDescription}
+          </p>
+          <a
+            href={getServiceWhatsAppUrl(item.title, siteConfig.whatsapp)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-[#25D366] text-white font-nav text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#22c55e] transition-colors rounded-sm shadow-sm"
+          >
+            <WhatsAppIcon className="w-4 h-4 fill-current" />
+            <span>WHATSAPP ENQUIRY</span>
+          </a>
+        </div>
+      </div>
+    </motion.div>
   )
 }

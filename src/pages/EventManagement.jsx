@@ -12,10 +12,10 @@ export default function EventManagement() {
       {/* Dark Hero */}
       <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
         <div
-          className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('/images/photographys/event-management-india/1.jpg')" }}
+          className="absolute inset-0 bg-cover bg-center opacity-55"
+          style={{ backgroundImage: "url('/images/optimized/event-management-india/4.jpg')" }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/80 via-deep-charcoal/70 to-deep-charcoal" />
+        <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/70 via-deep-charcoal/45 to-deep-charcoal/80" />
 
         <div className="relative container-luxury px-6 lg:px-10 text-center max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 border border-gold/40 bg-gold/10 text-gold text-xs uppercase tracking-[0.25em] mb-6">
@@ -25,8 +25,8 @@ export default function EventManagement() {
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light tracking-wide text-ivory mb-6">
             Complete Event Management
           </h1>
-          <p className="text-body-lg text-ivory/75 max-w-2xl mx-auto leading-relaxed mb-8">
-            End-to-end planning, stage decoration, technical production, and celebration coordination for weddings, family milestones, cultural programmes, and corporate events.
+          <p className="text-body-lg text-ivory/90 max-w-2xl mx-auto leading-relaxed mb-8">
+            From thoughtful planning and beautiful stage decoration to professional technical production and seamless coordination, Keyaan Events brings every celebration together with creativity and care.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
@@ -50,8 +50,8 @@ export default function EventManagement() {
 
       <AlternatingShowcase
         items={eventManagementServices}
-        sectionLabel="Making Every Event Memorable"
-        intro="Thoughtful design, reliable execution, and seamless coordination across every stage of your event."
+        sectionLabel="Creating Seamless Events, From Planning to Celebration"
+        intro="At Keyaan Events, we bring every celebration together through thoughtful planning, creative stage decoration, professional event arrangements, and coordinated execution. From venue preparation to event-day management, we focus on every detail to deliver a smooth and memorable experience."
       />
     </div>
   )

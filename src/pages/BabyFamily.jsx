@@ -42,10 +42,10 @@ export default function BabyFamily() {
         'Multi-generational family groupings welcoming grandparents and siblings',
       ]}
       quote={{
-        text: 'From our newborn session to our son’s first birthday, Josh handled everything with such immense patience and warmth. The photos are pure magic.',
+        text: 'From our newborn session to our son’s first birthday, Keyaan Events handled everything with such immense patience and warmth. The photos are pure magic.',
         author: 'Sophie & Mark — Family Clients',
       }}
-      quoteImage="/images/photographys/baby-newborn-photography/2.jpg"
+      quoteImage="/images/optimized/baby-newborn-photography/2.jpg"
     />
   )
 }

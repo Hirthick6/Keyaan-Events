@@ -12,7 +12,7 @@ export default function LedWallServices() {
       <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('/images/photographys/led-wall-rental/1.png')" }}
+          style={{ backgroundImage: "url('/images/optimized/led-wall-services/1.png')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/80 via-deep-charcoal/70 to-deep-charcoal" />
 

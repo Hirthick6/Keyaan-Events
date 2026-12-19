@@ -23,10 +23,10 @@ export default function Rentals() {
       {/* Dark Hero */}
       <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
         <div
-          className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('/images/photographys/flex-frame-rental/1.jpg')" }}
+          className="absolute inset-0 bg-cover bg-center opacity-55"
+          style={{ backgroundImage: "url('/images/optimized/360-rotating-camera-rental/1.jpg')" }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/80 via-deep-charcoal/70 to-deep-charcoal" />
+        <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/70 via-deep-charcoal/45 to-deep-charcoal/80" />
 
         <div className="relative container-luxury px-6 lg:px-10 text-center max-w-4xl mx-auto">
           <p className="text-xs uppercase tracking-[0.25em] text-gold mb-4">
@@ -35,8 +35,8 @@ export default function Rentals() {
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light tracking-wide text-ivory mb-6">
             Event Equipment Rentals
           </h1>
-          <p className="text-body-lg text-ivory/75 max-w-2xl mx-auto leading-relaxed mb-8">
-            Flex frames, 360° rotating cameras, stage pyrotechnics, paper blast cannons, and modular LED walls — delivered and operated by our experienced technical crew.
+          <p className="text-body-lg text-ivory/90 max-w-2xl mx-auto leading-relaxed mb-8">
+            From flex frames and 360° rotating cameras to professional LED walls, special effects, and event equipment, we provide rental solutions to support memorable celebrations and professional events across Tamil Nadu.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link

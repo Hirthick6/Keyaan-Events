@@ -4,25 +4,25 @@
 export const heroSlides = [
   {
     id: 1,
-    image: '/images/photographys/wedding-photography/1.jpg',
+    image: '/images/optimized/wedding-photography/1.jpg',
     title: 'Timeless',
     subtitle: 'Memories'
   },
   {
     id: 2,
-    image: '/images/photographys/wedding-photography/2.jpg',
+    image: '/images/optimized/wedding-photography/2.jpg',
     title: 'Your Story',
     subtitle: 'Beautifully Told'
   },
   {
     id: 3,
-    image: '/images/photographys/wedding-photography/3.jpg',
+    image: '/images/optimized/wedding-photography/3.jpg',
     title: 'Every Frame',
     subtitle: 'A Masterpiece'
   },
   {
     id: 4,
-    image: '/images/photographys/engagement-photography/1.jpg',
+    image: '/images/optimized/engagement-photography/1.jpg',
     title: 'Love',
     subtitle: 'Captured Forever'
   }
@@ -31,16 +31,16 @@ export const heroSlides = [
 export const portfolioImages = [
   {
     id: 1,
-    src: '/images/photographys/wedding-photography/1.jpg',
-    srcLarge: '/images/photographys/wedding-photography/1.jpg',
+    src: '/images/optimized/wedding-photography/1.jpg',
+    srcLarge: '/images/optimized/wedding-photography/1.jpg',
     title: 'Cathedral Church Vows',
     category: 'wedding',
     aspect: 'landscape'
   },
   {
     id: 2,
-    src: '/images/photographys/model-fashion-photography/1.jpg',
-    srcLarge: '/images/photographys/model-fashion-photography/1.jpg',
+    src: '/images/optimized/model-fashion-photography/1.jpg',
+    srcLarge: '/images/optimized/model-fashion-photography/1.jpg',
     title: 'Editorial Portrait',
     category: 'portrait',
     aspect: 'portrait'
@@ -55,16 +55,16 @@ export const portfolioImages = [
   },
   {
     id: 4,
-    src: '/images/photographys/corporate-event-photography/1.jpg',
-    srcLarge: '/images/photographys/corporate-event-photography/1.jpg',
+    src: '/images/optimized/corporate-event-photography/1.jpg',
+    srcLarge: '/images/optimized/corporate-event-photography/1.jpg',
     title: 'Corporate Gala',
     category: 'event',
     aspect: 'landscape'
   },
   {
     id: 5,
-    src: '/images/photographys/wedding-photography/2.jpg',
-    srcLarge: '/images/photographys/wedding-photography/2.jpg',
+    src: '/images/optimized/wedding-photography/2.jpg',
+    srcLarge: '/images/optimized/wedding-photography/2.jpg',
     title: 'Church Ceremony Vows',
     category: 'wedding',
     aspect: 'portrait'
@@ -95,8 +95,8 @@ export const portfolioImages = [
   },
   {
     id: 9,
-    src: '/images/photographys/wedding-photography/3.jpg',
-    srcLarge: '/images/photographys/wedding-photography/3.jpg',
+    src: '/images/optimized/wedding-photography/3.jpg',
+    srcLarge: '/images/optimized/wedding-photography/3.jpg',
     title: 'Wedding Kiss',
     category: 'wedding',
     aspect: 'landscape'
@@ -119,8 +119,8 @@ export const portfolioImages = [
   },
   {
     id: 12,
-    src: '/images/photographys/birthday-celebrations/1.jpg',
-    srcLarge: '/images/photographys/birthday-celebrations/1.jpg',
+    src: '/images/optimized/birthday-celebrations/1.jpg',
+    srcLarge: '/images/optimized/birthday-celebrations/1.jpg',
     title: 'Birthday Bash',
     category: 'event',
     aspect: 'landscape'

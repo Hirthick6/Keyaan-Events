@@ -128,16 +128,18 @@ export default function Portfolio() {
         </div>
       </header>
 
-      {/* ── 3. All 12 Informative Photography Collections ── */}
+      {/* ── 3. All Active Photography Collections (Dynamically Numbered) ── */}
       <main className="divide-y divide-[#D8B77A]/30">
-        {photographyCategories.map((cat, index) => (
-          <EditorialCollectionSection
-            key={cat.id}
-            category={cat}
-            index={index}
-            showCards={false}
-          />
-        ))}
+        {photographyCategories
+          .filter((cat) => !['graduations', 'sports-photography', 'product-photography', 'car-photography'].includes(cat.id))
+          .map((cat, index) => (
+            <EditorialCollectionSection
+              key={cat.id}
+              category={cat}
+              index={index}
+              showCards={false}
+            />
+          ))}
       </main>
 
       {/* ── 4. Luxury Commissions & Studio Booking Footer Strip ── */}

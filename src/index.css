@@ -301,44 +301,7 @@
   object-fit: contain;
 }
 
-/* ============================================================
-   WHATSAPP FLOATING BUTTON
-   Desktop (>= 768px): Visible at bottom-right
-   Mobile (< 768px): Hidden completely (represented in mobile header)
-   ============================================================ */
-.whatsapp-float {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  z-index: 900;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: #25D366;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.25);
-  transition: all 0.3s ease;
-  cursor: pointer;
-}
-
-@media (max-width: 767px) {
-  .whatsapp-float {
-    display: none !important;
-  }
-}
-
-.whatsapp-float:hover {
-  transform: scale(1.08);
-  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
-}
-
-.whatsapp-float svg {
-  width: 26px;
-  height: 26px;
-  fill: white;
-}
+/* Floating social buttons are rendered by WhatsAppFloat component */
 
 /* ============================================================
    HIDE SCROLLBAR UTILITY

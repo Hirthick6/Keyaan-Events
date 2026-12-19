@@ -9,7 +9,7 @@ export const OFFER_CATEGORIES = [
     id: 'weddings',
     label: 'Wedding Photography',
     defaultPath: '/weddings',
-    defaultHeroImage: '/images/photographys/wedding-photography/1.jpg',
+    defaultHeroImage: '/images/optimized/wedding-photography/1.jpg',
     icon: '💍',
     isPrimaryCategory: true,
   },
@@ -99,7 +99,7 @@ export const OFFER_CATEGORIES = [
 
   {
     id: 'model-shoot',
-    label: 'Model & Fashion Photography',
+    label: 'Model & Fashion Shoot',
     defaultPath: '/model-photography',
     defaultHeroImage: '/images/model_shoot_1.jpg',
     icon: '📸',

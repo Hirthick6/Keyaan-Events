@@ -1,63 +1,68 @@
 // ============================================================
-// TESTIMONIALS DATA — Keyaan Events
-// Client feedback & reviews
+// SAMPLE TESTIMONIALS DATA — Keyaan Events (Chennai & Madurai)
+// NOTE: Illustrative sample content for layout & promotional preview.
+// Publish as verified reviews only after customer approval.
 // ============================================================
 
 export const testimonials = [
   {
     id: 1,
-    name: 'Eleanor & James',
-    event: 'Church Wedding',
-    location: 'Church & Countryside Manor',
-    rating: 5,
+    name: 'Suresh',
+    event: 'Wedding Photography',
+    location: 'Madurai',
     review:
-      'Josh documented our church ceremony and manor reception with such breathtaking sensitivity. Looking through the gallery feels like reliving every vow, every tear, and every burst of laughter with our family.',
-    image: '/images/church-wedding-ceremony.jpg',
-    isPlaceholder: false,
+      'Keyaan Events made our wedding memories even more special. The team captured the important rituals, family moments, and beautiful emotions with great attention to detail. We loved the photography and overall experience.',
+    image: '/images/optimized/wedding-photography/2.jpg',
+    isPlaceholder: true,
   },
   {
     id: 2,
-    name: 'Eleanor & Oliver',
-    event: 'Church Wedding & Countryside Reception',
-    location: 'Cathedral & Country Estate',
-    rating: 5,
+    name: 'Shiva',
+    event: 'LED Wall & Event Production',
+    location: 'Chennai',
     review:
-      'Finding a photographer who understands both fine-art aesthetics and the quiet reverence of a traditional church ceremony was essential. Josh and his team captured every holy moment and candid glance flawlessly.',
-    image: '/images/church-wedding-ceremony.jpg',
-    isPlaceholder: false,
+      'The LED display arrangements and event setup looked impressive. The team coordinated the installation and technical arrangements professionally. Everything was presented beautifully.',
+    image: '/images/optimized/led-wall-services/1.png',
+    isPlaceholder: true,
   },
   {
     id: 3,
-    name: 'Charlotte & Family',
-    event: 'First Birthday & Cake Smash',
-    location: 'First Milestone Celebration',
-    rating: 5,
+    name: 'Janaki',
+    event: 'Event Management',
+    location: 'Madurai',
     review:
-      'They captured our son’s first birthday with such patience. Not just the cake cutting, but the grandparents laughing, cousins playing on the lawn, and the little expressions we never want to forget.',
-    image: '/images/birthday_01.png',
-    isPlaceholder: false,
+      'The planning, stage decoration, and event arrangements were well organized. The team was helpful throughout the preparation and made the celebration feel special.',
+    image: '/images/optimized/event-management-india/4.jpg',
+    isPlaceholder: true,
   },
-
+  {
+    id: 4,
+    name: 'Karthik',
+    event: 'Multi-Camera Live Production',
+    location: 'Chennai',
+    review:
+      'The multi-camera event coverage captured our important moments from different angles. The team handled the camera coordination and live production arrangements professionally.',
+    image: '/images/optimized/live-media-camera-production/1.jpg',
+    isPlaceholder: true,
+  },
   {
     id: 5,
-    name: 'Harrison & Victoria',
-    event: 'Countryside Manor Wedding',
-    location: 'Cotswolds Estate, UK',
-    rating: 5,
+    name: 'Meena',
+    event: 'Event Equipment Rentals',
+    location: 'Madurai',
     review:
-      'From our morning preparations to the candlelight sparkler exit, Josh captured every fleeting glance and emotion with sheer editorial mastery. The gallery brought our entire family to tears.',
-    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80',
-    isPlaceholder: false,
+      'The equipment arrangements and support made our event preparation easier. The team helped coordinate the rental requirements and setup professionally.',
+    image: '/images/optimized/360-rotating-camera-rental/1.jpg',
+    isPlaceholder: true,
   },
   {
     id: 6,
-    name: 'Sophie & Alexander',
-    event: 'Secret Proposal & Golden Hour Engagement',
-    location: 'Surrey Hills Estate, UK',
-    rating: 5,
+    name: 'Arun',
+    event: 'Corporate Event Production',
+    location: 'Chennai',
     review:
-      'Josh helped coordinate the surprise proposal timing and secret vantage point flawlessly. The raw emotion captured in the golden hour light is beyond anything we imagined. Truly unforgettable artistry.',
-    image: '/images/engagement-img-1.jpg',
-    isPlaceholder: false,
+      'The stage arrangements, LED display, and technical production created a professional atmosphere for our event. We appreciated the team’s coordination and attention to detail.',
+    image: '/images/optimized/corporate-event-production/3.jpg',
+    isPlaceholder: true,
   },
 ]

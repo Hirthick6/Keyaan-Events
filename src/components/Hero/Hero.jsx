@@ -1,48 +1,74 @@
-import { useState, useEffect, useCallback, useRef } from 'react'
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, AnimatePresence } from 'framer-motion'
-import { ChevronLeft, ChevronRight, ArrowRight, Sparkles } from 'lucide-react'
+import { motion } from 'framer-motion'
+import { ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react'
 import { heroSlides as staticHeroSlides } from '../../data/stories'
 import { useWebsiteData } from '../../hooks/useWebsiteData'
 
-const SLIDE_DURATION = 4500 // Automatically changes every 4.5 seconds
+const SLIDE_DURATION = 2500 // Automatically changes every 2.5 seconds
+
+const hasValidImage = (slide) => typeof slide?.image === 'string' && slide.image.trim().length > 0
+const slideKey = (slide, index) => String(slide?.id ?? slide?.image ?? index)
 
 export default function Hero() {
   const { heroSlides: dynamicSlides, settings = {} } = useWebsiteData()
-  const heroSlides = (Array.isArray(dynamicSlides) && dynamicSlides.length > 0) ? dynamicSlides : staticHeroSlides
+  const sourceSlides = (Array.isArray(dynamicSlides) && dynamicSlides.length > 0) ? dynamicSlides : staticHeroSlides
+  const [broken, setBroken] = useState({})
   const [current, setCurrent] = useState(0)
+
   const touchStartX = useRef(null)
 
-  const safeCurrent = (current < heroSlides.length && current >= 0) ? current : 0
-  const slide = heroSlides[safeCurrent] || heroSlides[0] || {}
+  const heroSlides = useMemo(
+    () => sourceSlides.filter((slide, index) => hasValidImage(slide) && !broken[slideKey(slide, index)]),
+    [sourceSlides, broken]
+  )
 
-  // Preload all slideshow images on mount and whenever slides change
+  const safeCurrent = heroSlides.length === 0 ? 0 : ((current % heroSlides.length) + heroSlides.length) % heroSlides.length
+  const slide = heroSlides[safeCurrent] || null
+
+  // Preload first, second, and next slide images so transitions never stall or flash
   useEffect(() => {
-    heroSlides.forEach((s) => {
-      if (s && s.image) {
+    if (heroSlides.length <= 1) return
+    const preloadIndexes = new Set([0, 1, (safeCurrent + 1) % heroSlides.length])
+    preloadIndexes.forEach((idx) => {
+      const src = heroSlides[idx]?.image
+      if (src) {
         const img = new Image()
-        img.src = s.image
+        img.src = src
       }
     })
-  }, [heroSlides])
+  }, [heroSlides, safeCurrent])
+
+  useEffect(() => {
+    if (current !== safeCurrent) setCurrent(safeCurrent)
+  }, [current, safeCurrent])
 
   const nextSlide = useCallback(() => {
-    setCurrent((prev) => (prev + 1) % heroSlides.length)
+    setCurrent((prev) => {
+      if (heroSlides.length <= 1) return 0
+      return (prev + 1) % heroSlides.length
+    })
   }, [heroSlides.length])
 
   const prevSlide = useCallback(() => {
-    setCurrent((prev) => (prev - 1 + heroSlides.length) % heroSlides.length)
+    setCurrent((prev) => {
+      if (heroSlides.length <= 1) return 0
+      return (prev - 1 + heroSlides.length) % heroSlides.length
+    })
   }, [heroSlides.length])
 
-  // Continuous automatic slideshow loop
+  // Continuous automatic slideshow loop (2.5s)
   useEffect(() => {
-    if (heroSlides.length <= 1) return
-    const timer = setInterval(() => {
-      nextSlide()
+    if (heroSlides.length <= 1) return undefined
+    const timer = window.setInterval(() => {
+      setCurrent((prev) => (prev + 1) % heroSlides.length)
     }, SLIDE_DURATION)
+    return () => window.clearInterval(timer)
+  }, [heroSlides.length])
 
-    return () => clearInterval(timer)
-  }, [nextSlide, heroSlides.length])
+  const markBroken = useCallback((key) => {
+    setBroken((prev) => (prev[key] ? prev : { ...prev, [key]: true }))
+  }, [])
 
   // Mobile Touch Swipe Handling
   const handleTouchStart = (e) => {
@@ -50,7 +76,7 @@ export default function Hero() {
   }
 
   const handleTouchEnd = (e) => {
-    if (touchStartX.current === null) return
+    if (touchStartX.current === null || heroSlides.length <= 1) return
     const touchEndX = e.changedTouches[0].clientX
     const diffX = touchStartX.current - touchEndX
     if (Math.abs(diffX) > 40) {
@@ -63,6 +89,9 @@ export default function Hero() {
     touchStartX.current = null
   }
 
+  // Never render an empty hero or text-only slide.
+  if (heroSlides.length === 0 || !slide) return null
+
   return (
     <section
       id="hero"
@@ -74,29 +103,35 @@ export default function Hero() {
       {/* Background Stack with Continuous Automatic Crossfade */}
       <div className="absolute inset-0 pointer-events-none">
         {heroSlides.map((s, index) => {
+          const key = slideKey(s, index)
           const isActive = index === safeCurrent
           return (
             <motion.div
-              key={s.id || `slide-${index}`}
+              key={key}
               initial={false}
               animate={{
                 opacity: isActive ? 1 : 0,
                 scale: isActive ? 1.05 : 1,
               }}
               transition={{
-                opacity: { duration: 1.2, ease: [0.4, 0, 0.2, 1] },
-                scale: { duration: 5.5, ease: 'easeOut' },
+                opacity: { duration: 0.6, ease: [0.4, 0, 0.2, 1] },
+                scale: { duration: 2.5, ease: 'easeOut' },
               }}
               className="absolute inset-0 overflow-hidden"
               style={{
                 zIndex: isActive ? 2 : 1,
               }}
+              aria-hidden={!isActive}
             >
               <img
                 src={s.image}
                 alt={s.alt || s.title || 'Keyaan Events showcase'}
                 className="w-full h-full object-cover object-center"
-                loading="eager"
+                style={{ objectPosition: s.objectPosition || 'center center' }}
+                loading={index === 0 ? 'eager' : 'lazy'}
+                decoding="async"
+                {...(index === 0 ? { fetchpriority: 'high' } : {})}
+                onError={() => markBroken(key)}
               />
             </motion.div>
           )
@@ -113,46 +148,29 @@ export default function Hero() {
       />
 
       {/* Manual Navigation Arrows */}
-      <button
-        onClick={prevSlide}
-        aria-label="Previous slide"
-        className="hidden md:flex absolute left-4 lg:left-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 rounded-full items-center justify-center bg-black/35 hover:bg-black/60 text-ivory/80 hover:text-champagne border border-champagne/30 hover:border-champagne backdrop-blur-md transition-all duration-300 shadow-luxury group"
-      >
-        <ChevronLeft className="w-6 h-6 transition-transform duration-300 group-hover:-translate-x-0.5" />
-      </button>
+      {heroSlides.length > 1 && (
+        <>
+          <button
+            onClick={prevSlide}
+            aria-label="Previous slide"
+            className="hidden md:flex absolute left-4 lg:left-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 rounded-full items-center justify-center bg-black/35 hover:bg-black/60 text-ivory/80 hover:text-champagne border border-champagne/30 hover:border-champagne backdrop-blur-md transition-all duration-300 shadow-luxury group"
+          >
+            <ChevronLeft className="w-6 h-6 transition-transform duration-300 group-hover:-translate-x-0.5" />
+          </button>
 
-      <button
-        onClick={nextSlide}
-        aria-label="Next slide"
-        className="hidden md:flex absolute right-4 lg:right-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 rounded-full items-center justify-center bg-black/35 hover:bg-black/60 text-ivory/80 hover:text-champagne border border-champagne/30 hover:border-champagne backdrop-blur-md transition-all duration-300 shadow-luxury group"
-      >
-        <ChevronRight className="w-6 h-6 transition-transform duration-300 group-hover:translate-x-0.5" />
-      </button>
+          <button
+            onClick={nextSlide}
+            aria-label="Next slide"
+            className="hidden md:flex absolute right-4 lg:right-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 rounded-full items-center justify-center bg-black/35 hover:bg-black/60 text-ivory/80 hover:text-champagne border border-champagne/30 hover:border-champagne backdrop-blur-md transition-all duration-300 shadow-luxury group"
+          >
+            <ChevronRight className="w-6 h-6 transition-transform duration-300 group-hover:translate-x-0.5" />
+          </button>
+        </>
+      )}
 
       {/* Main Content Area */}
       <div className="relative h-full flex flex-col items-center justify-center text-center px-6 z-20">
-        <AnimatePresence mode="wait" initial={false}>
-          <motion.div
-            key={`content-${slide.id || safeCurrent}`}
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -15 }}
-            transition={{ duration: 0.55, ease: [0.25, 0.1, 0.25, 1] }}
-            className="w-full max-w-4xl mx-auto px-2 sm:px-4"
-          >
-            {/* Category / Badge */}
-            {slide.badge && (
-              <motion.div
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.5 }}
-                className="inline-flex items-center gap-2 px-4 py-1.5 mb-5 sm:mb-6 rounded-full bg-deep-charcoal/65 backdrop-blur-md border border-champagne/40 text-champagne text-[11px] sm:text-xs font-nav font-semibold tracking-[0.22em] uppercase shadow-md"
-              >
-                <Sparkles className="w-3.5 h-3.5 text-champagne" />
-                <span>{slide.badge}</span>
-              </motion.div>
-            )}
-
+        <div className="w-full max-w-4xl mx-auto px-2 sm:px-4">
             {/* Decorative Gold Accent Line */}
             <motion.div
               initial={{ width: 0 }}
@@ -162,24 +180,28 @@ export default function Hero() {
             />
 
             {/* Slide Title */}
-            <motion.h1
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="font-serif text-[2rem] sm:text-5xl md:text-6xl lg:text-7xl font-light text-ivory tracking-wide leading-[1.18] mb-4 sm:mb-6 max-w-3xl mx-auto break-words drop-shadow-[0_2px_14px_rgba(0,0,0,0.7)]"
-            >
-              {slide.title}
-            </motion.h1>
+            {slide.title && (
+              <motion.h1
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.1 }}
+                className="font-serif text-[2rem] sm:text-5xl md:text-6xl lg:text-7xl font-light text-ivory tracking-wide leading-[1.18] mb-4 sm:mb-6 max-w-3xl mx-auto break-words drop-shadow-[0_2px_14px_rgba(0,0,0,0.7)]"
+              >
+                {slide.title}
+              </motion.h1>
+            )}
 
             {/* Subtitle */}
-            <motion.p
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-              className="font-sans text-xs sm:text-sm md:text-base text-ivory/95 tracking-[0.14em] sm:tracking-[0.2em] uppercase font-light mb-8 sm:mb-10 max-w-2xl mx-auto drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]"
-            >
-              {slide.subtitle}
-            </motion.p>
+            {slide.subtitle && (
+              <motion.p
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.2 }}
+                className="font-sans text-xs sm:text-sm md:text-base text-ivory/95 tracking-[0.14em] sm:tracking-[0.2em] uppercase font-light mb-8 sm:mb-10 max-w-2xl mx-auto drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]"
+              >
+                {slide.subtitle}
+              </motion.p>
+            )}
 
             {/* Call To Actions */}
             <motion.div
@@ -202,9 +224,27 @@ export default function Hero() {
                 {slide.exploreText || 'Explore Photography'}
               </Link>
             </motion.div>
-          </motion.div>
-        </AnimatePresence>
+        </div>
       </div>
+
+      {/* Subtle Slide Indicators */}
+      {heroSlides.length > 1 && (
+        <div className="absolute bottom-14 left-1/2 -translate-x-1/2 flex items-center gap-2 z-30">
+          {heroSlides.map((s, idx) => (
+            <button
+              key={slideKey(s, idx)}
+              type="button"
+              onClick={() => setCurrent(idx)}
+              aria-label={`Go to slide ${idx + 1}`}
+              className={`h-1.5 rounded-full transition-all duration-300 ${
+                idx === safeCurrent
+                  ? 'w-6 bg-[#D8B77A]'
+                  : 'w-1.5 bg-ivory/40 hover:bg-ivory/75'
+              }`}
+            />
+          ))}
+        </div>
+      )}
 
       {/* Scroll Indicator */}
       <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 pointer-events-none z-20 text-ivory/50">
@@ -214,11 +254,6 @@ export default function Hero() {
         <div className="w-[1px] h-4 bg-gradient-to-b from-[#D8B77A] to-transparent animate-pulse" />
       </div>
 
-      {/* Decorative Corner Accents */}
-      <div className="hidden md:block absolute top-8 left-8 w-16 h-16 border-l border-t border-ivory/20 pointer-events-none z-10" />
-      <div className="hidden md:block absolute top-8 right-8 w-16 h-16 border-r border-t border-ivory/20 pointer-events-none z-10" />
-      <div className="hidden md:block absolute bottom-8 left-8 w-16 h-16 border-l border-b border-ivory/20 pointer-events-none z-10" />
-      <div className="hidden md:block absolute bottom-8 right-8 w-16 h-16 border-r border-b border-ivory/20 pointer-events-none z-10" />
     </section>
   )
 }

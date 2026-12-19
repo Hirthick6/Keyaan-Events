@@ -44,7 +44,7 @@ export default function Sports() {
         'Fine-art metallic prints and personalized athlete showcase portfolios',
       ]}
       quote={{
-        text: 'Josh captured our tournament with unreal energy and sharpness. You can feel the adrenaline and heart in every single frame.',
+        text: 'Keyaan Events captured our tournament with unreal energy and sharpness. You can feel the adrenaline and heart in every single frame.',
         author: 'Marcus Davies — Athletic Director',
       }}
       quoteImage="/images/sports_shoot_2.jpg"

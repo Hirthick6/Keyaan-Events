@@ -5,10 +5,7 @@ import { testimonials as fallbackTestimonials } from '../../data/testimonials'
 import { useWebsiteData } from '../../hooks/useWebsiteData'
 
 export default function TestimonialsSection() {
-  const { testimonials: dynamicTestimonials } = useWebsiteData()
-  const testimonials = (Array.isArray(dynamicTestimonials) && dynamicTestimonials.length > 0)
-    ? dynamicTestimonials
-    : fallbackTestimonials
+  const testimonials = fallbackTestimonials
   const list = testimonials
   const [current, setCurrent] = useState(0)
   const ref = useRef(null)

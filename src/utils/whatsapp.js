@@ -93,6 +93,34 @@ export function formatBookingInquiryMessage({
   return lines.join('\n')
 }
 
+export function getServiceWhatsAppUrl(serviceName, rawNumber = DEFAULT_WHATSAPP_DIGITS) {
+  const s = String(serviceName || '').trim()
+  const lower = s.toLowerCase()
+  let message
+
+  if (lower.includes('wedding photography')) {
+    message = 'Hi Keyaan Events, I am interested in your Wedding Photography services. Could you please share the packages, availability, and further details?'
+  } else if (lower.includes('birthday')) {
+    message = 'Hi Keyaan Events, I would like to enquire about Birthday Photography. Please share your photography packages and availability.'
+  } else if (lower.includes('event management') || lower.includes('planning') || lower.includes('stage design') || lower.includes('production & execution')) {
+    message = `Hi Keyaan Events, I am interested in your ${s || 'Event Management'} services. I would like to know about event planning, stage decoration, coordination, and available packages.`
+  } else if (lower.includes('led wall') && !lower.includes('rental')) {
+    message = `Hi Keyaan Events, I would like to enquire about ${s || 'LED Wall installation and event display'} services. Please share the available options and pricing details.`
+  } else if (lower.includes('multi-camera') || lower.includes('live')) {
+    message = `Hi Keyaan Events, I am interested in your ${s || 'Multi-Camera Live Event Production'} services. Please share the coverage options and pricing details.`
+  } else if (lower.includes('rental') || lower.includes('frame') || lower.includes('360') || lower.includes('pyro') || lower.includes('paper blast')) {
+    message = `Hi Keyaan Events, I would like to enquire about ${s || 'equipment rentals'}. Please share the availability, rental charges, and booking details for the selected equipment.`
+  } else {
+    message = `Hi Keyaan Events, I am interested in ${s || 'your event services'}. Please share availability and pricing details.`
+  }
+
+  return getWhatsAppUrl(rawNumber, message)
+}
+
+export function openWhatsAppEnquiry(serviceName, phoneNumber = DEFAULT_WHATSAPP_DIGITS) {
+  openWhatsAppChat(getServiceWhatsAppUrl(serviceName, phoneNumber))
+}
+
 /**
  * Cross-platform WhatsApp opener (desktop browser & mobile apps).
  * Attempts to open in a new tab first; falls back to window.location

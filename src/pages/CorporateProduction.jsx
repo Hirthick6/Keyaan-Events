@@ -10,7 +10,7 @@ const corporateServices = [
     title: 'Corporate Stage & Backdrop Production',
     subtitle: 'Conference, Annual Day & Launch Design',
     description: 'Professional stage architecture, branded backdrops, presentation zones, and venue-ready production design for conferences, annual celebrations, launches, seminars, and award ceremonies.',
-    image: '/images/photographys/corporate-event-production/1.jpg',
+    image: '/images/optimized/corporate-event-production/1.jpg',
     features: ['Branded stage and backdrop production', 'Venue-specific layouts', 'Complete setup and execution'],
   },
   {
@@ -18,7 +18,7 @@ const corporateServices = [
     title: 'LED Wall & Presentation Displays',
     subtitle: 'Clear Visual Communication',
     description: 'High-quality LED walls and presentation displays keep keynote content, brand films, speaker visuals, and live event moments clear for every attendee.',
-    image: '/images/photographys/corporate-event-production/2.jpg',
+    image: '/images/optimized/corporate-event-production/2.jpg',
     features: ['LED wall and presentation playback', 'Speaker and content coordination', 'Technical backup planning'],
   },
   {
@@ -26,7 +26,7 @@ const corporateServices = [
     title: 'Professional Audio & Lighting',
     subtitle: 'Sound, Light & Stage Control',
     description: 'Our technical crew coordinates microphones, room sound, stage lighting, show cues, and operator support so every speech, panel, award, and performance runs smoothly.',
-    image: '/images/photographys/corporate-event-production/3.jpg',
+    image: '/images/optimized/corporate-event-production/3.jpg',
     features: ['Professional audio systems', 'Stage and ambient lighting', 'On-site technical operators'],
   },
   {
@@ -34,7 +34,7 @@ const corporateServices = [
     title: 'Multi-Camera Coverage & Live Coordination',
     subtitle: 'End-to-End Event Execution',
     description: 'From multi-camera coverage to live switching and event-day coordination, we connect the creative, technical, and operational details into one dependable production plan.',
-    image: '/images/photographys/corporate-event-production/4.jpg',
+    image: '/images/optimized/corporate-event-production/4.jpg',
     features: ['Multi-camera event coverage', 'Live production coordination', 'Complete event setup and execution'],
   },
 ]
@@ -45,7 +45,7 @@ export default function CorporateProduction() {
       <section className="relative pt-36 pb-20 lg:pt-44 lg:pb-28 bg-deep-charcoal text-ivory overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('/images/photographys/corporate-event-production/1.jpg')" }}
+          style={{ backgroundImage: "url('/images/optimized/corporate-event-production/1.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-deep-charcoal/85 via-deep-charcoal/75 to-deep-charcoal" />
         <div className="relative container-luxury px-6 lg:px-10 text-center max-w-4xl mx-auto">
