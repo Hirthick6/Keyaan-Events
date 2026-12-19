@@ -378,7 +378,7 @@ const contentData = {
   settings: {
     siteName: 'Keyaan Events',
     tagline: 'Luxury Wedding & Celebration Photography',
-    logo: '/logo.png',
+    logo: '/Logo.webp',
     logoBlack: '/logo-black.png',
     ctaButtonText: 'Check Availability',
     ctaButtonLink: '/check-availability',

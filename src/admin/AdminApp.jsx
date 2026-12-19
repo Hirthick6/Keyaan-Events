@@ -124,7 +124,7 @@ function Login({ onLogin }) {
         animate={{ opacity: 1, y: 0 }}
       >
         <div className="admin-login__header">
-          <img src="/logo.png" alt="Keyaan Events" className="admin-login__icon" />
+          <img src="/Logo.webp" alt="Keyaan Events" className="admin-login__icon" />
           <h1>Keyaan Events</h1>
           <p>Admin Content Management System - Keyaan Events</p>
         </div>
@@ -2828,7 +2828,7 @@ function SettingsEditor({ data, onSave, saving, token }) {
             <label>Brand Logo Path / URL</label>
             <input
               type="text"
-              value={settings.logo || settings.lightLogo || '/logo.png'}
+              value={settings.logo || settings.lightLogo || '/Logo.webp'}
               onChange={(e) => setSettings((p) => ({ ...p, logo: e.target.value, lightLogo: e.target.value }))}
             />
           </div>
@@ -4374,7 +4374,7 @@ function Dashboard({ token, onLogout }) {
       {/* Sidebar */}
       <aside className="admin-sidebar">
         <div className="admin-sidebar__header">
-          <img src="/logo.png" alt="Keyaan Events" className="admin-sidebar__icon" />
+          <img src="/Logo.webp" alt="Keyaan Events" className="admin-sidebar__icon" />
           <span>Keyaan Events</span>
         </div>
 

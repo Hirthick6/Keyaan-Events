@@ -13,10 +13,10 @@ const __dirname = dirname(__filename)
 const publicUploadsPath = join(__dirname, '../../public/uploads')
 const serverUploadsPath = join(__dirname, '../uploads')
 
-if (!existsSync(publicUploadsPath)) {
+if (process.env.VERCEL !== '1' && !existsSync(publicUploadsPath)) {
   mkdirSync(publicUploadsPath, { recursive: true })
 }
-if (!existsSync(serverUploadsPath)) {
+if (process.env.VERCEL !== '1' && !existsSync(serverUploadsPath)) {
   mkdirSync(serverUploadsPath, { recursive: true })
 }
 
@@ -126,4 +126,3 @@ export function removeLocalUpload(filenameOrUrl) {
     } catch (_) {}
   })
 }
-

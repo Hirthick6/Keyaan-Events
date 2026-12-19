@@ -48,7 +48,7 @@ export default function Footer() {
             <div className="lg:col-span-1">
               <Link to="/" className="inline-flex items-center gap-3 mb-6 group">
                 <img
-                  src={settings.logo || "/logo.png"}
+                  src={settings.logo || "/Logo.webp"}
                   alt={studioName}
                   className="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
                 />

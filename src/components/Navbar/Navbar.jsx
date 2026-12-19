@@ -45,8 +45,6 @@ const DARK_HERO_ROUTES = [
 export default function Navbar() {
   const { studio = {}, settings = {} } = useWebsiteData()
   const studioName = settings.siteName || studio.name || siteConfig.studioName
-  const lightLogo = settings.logoBlack || "/logo-black.png"
-  const darkLogo = settings.logo || "/logo.png"
   const ctaText = settings.ctaButtonText || settings.bookingButtonText || 'Check Availability'
   const ctaLink = settings.ctaButtonLink || settings.bookingButtonLink || '/check-availability' 
   const whatsappMobileUrl = getWhatsAppUrl(studio.whatsapp || siteConfig.whatsapp, `Hello ${studioName || 'Keyaan Events'}! I would like to inquire about your photography services.`)
@@ -152,7 +150,7 @@ export default function Navbar() {
               aria-label={`${studioName} - Home`}
             >
               <img
-                src="/Logo.png"
+                src="/Logo.webp"
                 alt={studioName}
                 className="h-10 sm:h-11 xl:h-12 w-auto object-contain transition-all duration-300 group-hover:scale-105 shrink-0"
               />
@@ -340,7 +338,7 @@ export default function Navbar() {
             <div className="flex items-center justify-between px-6 py-5 border-b border-[#D8B77A]/30">
               <div className="flex items-center gap-2.5 sm:gap-3">
                 <img
-                  src="/Logo.png"
+                  src="/Logo.webp"
                   alt={studioName}
                   className="h-12 w-auto object-contain"
                 />

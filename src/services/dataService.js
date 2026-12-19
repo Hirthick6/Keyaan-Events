@@ -14,6 +14,7 @@ class DataService {
   constructor() {
     this.memoryCache = null
     this.listeners = new Set()
+    this.refreshPromise = null
     this.init()
   }
 
@@ -132,11 +133,22 @@ class DataService {
 
   // Fetch latest data from backend API with cache update
   async refreshAllData() {
+    if (this.refreshPromise) return this.refreshPromise
+
+    this.refreshPromise = this._refreshAllData()
+    try {
+      return await this.refreshPromise
+    } finally {
+      this.refreshPromise = null
+    }
+  }
+
+  async _refreshAllData() {
     try {
       const [contentRes, photosRes, offersRes] = await Promise.all([
-        fetch(`${API_BASE}/content?t=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
-        fetch(`${API_BASE}/photos?t=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
-        fetch(`${API_BASE}/offers?t=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
+        fetch(`${API_BASE}/content`, { cache: 'no-store' }).catch(() => null),
+        fetch(`${API_BASE}/photos`, { cache: 'no-store' }).catch(() => null),
+        fetch(`${API_BASE}/offers`, { cache: 'no-store' }).catch(() => null),
       ])
 
       let content = null

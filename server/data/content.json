@@ -41,8 +41,8 @@
     "settings": {
       "siteName": "Keyaan Events",
       "tagline": "MAKING EVERY EVENT MEMORABLE",
-      "logo": "/Logo.png",
-      "logoBlack": "/Logo.png",
+      "logo": "/Logo.webp",
+      "logoBlack": "/Logo.webp",
       "ctaButtonText": "Check Availability",
       "ctaButtonLink": "/check-availability",
       "copyrightText": "© 2026 Keyaan Events. All rights reserved.",
@@ -407,8 +407,8 @@
   "settings": {
     "siteName": "Keyaan Events",
     "tagline": "MAKING EVERY EVENT MEMORABLE",
-    "logo": "/Logo.png",
-    "logoBlack": "/Logo.png",
+    "logo": "/Logo.webp",
+    "logoBlack": "/Logo.webp",
     "ctaButtonText": "Check Availability",
     "ctaButtonLink": "/check-availability",
     "copyrightText": "© 2026 Keyaan Events. All rights reserved.",
@@ -416,7 +416,7 @@
     "seoDefaultTitle": "Keyaan Events | Event Management, LED Wall & Production — Chennai & Madurai",
     "seoDescription": "Professional Event Management, LED Wall Rental, 360° Camera & Equipment Rentals, Wedding Photography, and Multi-Camera Reality Show Production in Chennai, Madurai & Tamil Nadu.",
     "studioName": "Keyaan Events",
-    "lightLogo": "/Logo.png",
+    "lightLogo": "/Logo.webp",
     "bookingButtonText": "Check Availability",
     "bookingButtonLink": "/check-availability",
     "seoTitle": "Keyaan Events | Event Management, LED Wall & Production — Chennai & Madurai"

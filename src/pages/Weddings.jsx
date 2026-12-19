@@ -30,11 +30,11 @@ export default function Weddings() {
 
   const highlights = [
     'Unobtrusive candid storytelling capturing real, unposed tears, laughter, and authentic emotion',
-    'Specialized expertise in traditional church ceremonies and historic countryside weddings',
-    'Custom color grading calibrated for delicate lace, fine tailoring, and natural skin tones',
+    'Experienced coverage of Tamil wedding rituals, muhurtham ceremonies, and family celebrations',
+    'Careful color grading that preserves natural skin tones, silk sarees, and wedding details',
     'Dual-angle coverage ensuring no sacred exchange or emotional glance is overlooked',
-    'Teaser preview gallery of 25–30 hand-graded photographs delivered within 48 to 72 hours',
-    'Handcrafted fine-art heirloom albums bound with archival European materials',
+    'Thoughtful portraits of the couple, families, ceremony, and celebration',
+    'Professional photography coverage planned around your wedding schedule',
   ]
 
   return (
@@ -44,7 +44,7 @@ export default function Weddings() {
         <div className="absolute inset-0 z-0">
           <img
             src="/images/optimized/wedding-photography/1.jpg"
-            alt="Traditional British church wedding ceremony with bride in white gown and groom at the altar"
+            alt="Tamil wedding ceremony with the couple and family gathered for the rituals"
             className="w-full h-full object-cover object-center scale-105 animate-ken-burns"
           />
           <div
@@ -81,7 +81,7 @@ export default function Weddings() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="text-[#F8F3EA]/90 text-base sm:text-lg md:text-xl font-light max-w-3xl mx-auto leading-relaxed mb-10 drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]"
           >
-            Every wedding is an unrepeatable tapestry of sacred traditions and quiet emotions — from church ceremonies and cathedral aisles to historic countryside manor celebrations.
+            Every wedding is a unique blend of meaningful rituals, family traditions, and joyful celebration. We document Tamil weddings across Chennai, Madurai, and Tamil Nadu with care and attention to every moment.
           </motion.p>
 
           <motion.div
@@ -128,10 +128,10 @@ export default function Weddings() {
                 Capturing the Sacred, the Unplanned, and the Unforgettable
               </h2>
               <p className="text-[#51443A]/85 text-body-md leading-relaxed mb-5 font-light">
-                We believe that the most powerful wedding photographs are never orchestrated. They live in the quiet breath before the church doors open, the tremor in a father's voice during his toast, the radiant smile after sacred vows, and the unspoken glance exchanged across a crowded room.
+                We believe that the most powerful wedding photographs are never orchestrated. They live in a parent’s blessing, a shared smile during the rituals, the joy of the muhurtham, and the glances exchanged across a crowded celebration.
               </p>
               <p className="text-[#51443A]/85 text-body-md leading-relaxed mb-8 font-light">
-                With a blend of editorial elegance and sensitive photojournalism, we document your wedding day as an unfolding story — honoring sacred church traditions and English countryside venues with equal reverence and mastery.
+                With a blend of editorial elegance and candid storytelling, we document your wedding day as it unfolds — from traditional ceremonies and family blessings to couple portraits and reception celebrations.
               </p>
 
               <div className="space-y-3.5">
@@ -150,19 +150,11 @@ export default function Weddings() {
               <div className="relative z-10 overflow-hidden shadow-luxury border-4 border-[#F8F3EA]">
                 <img
                   src="/images/optimized/wedding-photography/2.jpg"
-                  alt="Bride and groom romantic wedding kiss"
+                  alt="Tamil newlyweds sharing a joyful moment during their wedding"
                   className="w-full h-[520px] object-cover"
                 />
               </div>
 
-              <div className="absolute -bottom-6 -left-6 z-20 bg-[#FAF6EE] p-6 shadow-luxury max-w-xs border border-[#D8B77A]/60 hidden sm:block">
-                <p className="font-serif italic text-base text-[#292522] mb-2 leading-relaxed">
-                  "They captured every moment we were too overwhelmed to notice."
-                </p>
-                <p className="text-caption text-[#B9975B] uppercase tracking-widest font-nav font-semibold">
-                  Eleanor & Oliver — Wedding Couple
-                </p>
-              </div>
             </div>
           </div>
         </div>
@@ -211,7 +203,7 @@ export default function Weddings() {
           </h2>
           <div className="w-16 h-[1.5px] bg-[#D8B77A] mx-auto mb-5" />
           <p className="text-[#51443A]/85 text-sm sm:text-base font-light mb-8 leading-relaxed">
-            We accept a limited number of church and countryside wedding commissions each season to ensure uncompromising devotion to every couple.
+              We photograph weddings across Chennai, Madurai, and Tamil Nadu, with thoughtful coverage planned around your traditions and schedule.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link

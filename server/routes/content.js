@@ -15,10 +15,10 @@ const contentPath = join(__dirname, '../data/content.json')
 const uploadsPath = join(__dirname, '../uploads')
 const publicUploadsPath = join(__dirname, '../../public/uploads')
 
-if (!existsSync(uploadsPath)) {
+if (process.env.VERCEL !== '1' && !existsSync(uploadsPath)) {
   mkdirSync(uploadsPath, { recursive: true })
 }
-if (!existsSync(publicUploadsPath)) {
+if (process.env.VERCEL !== '1' && !existsSync(publicUploadsPath)) {
   mkdirSync(publicUploadsPath, { recursive: true })
 }
 
